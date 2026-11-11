@@ -35,3 +35,23 @@ This writes `data/shots_<season>.json`. Finished games are cached in `cache/espn
 (not committed), so a refresh only downloads new games. ESPN's feed is unofficial and
 could change. Games ESPN has no play-by-play for are listed under
 "Where does this shot data come from?" on the Shot Charts page.
+
+## 2026-27 played-game stats
+
+Real 2026-27 stats for the Big West teams come from the ESPN scrape above (play-by-play,
+box scores, substitutions), not from per-school sites.
+
+    python3 espn_scraper.py 2026-27 --refresh      # completed games -> ./2026-27/
+    python3 build_season_2026_27.py                # zero-filled base + rosters
+    python3 build_season_games_2026_27.py          # overlay real stats for teams with games
+
+- Exhibitions are not in ESPN's completed-game list, so they are never counted.
+- ESPN's play-by-play wording is translated into the event types the lineup builder uses
+  (`espn_normalize` in `build_lineup_data.py`).
+- A game is used for a team's lineups and player scoring only if its play-by-play rebuilds
+  both final scores and reproduces the team's own box score shots. Quarter splits also
+  require the splits to add up to the final score. Skipped games and the reason are listed
+  in each team's `data_quality` (shown in the app under "How reliable is this team's data?").
+- TS%, eFG% and USG% for 2026-27 are computed from box scores; ORtg, DRtg and BPM come from a
+  national model and are not available for 2026-27.
+- `python3 tools/compare_sources.py <dirA> <dirB>` cross-checks two scrapes of the same season.

@@ -603,3 +603,7 @@ body[data-view="matchup"] #teamSel, body[data-view="matchup"] label[for="teamSel
 .sh-modal{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:16px; align-items:start; }
 .sh-modal .btn{ margin-top:10px; }
 @media (max-width:640px){ .sh-modal{ grid-template-columns:1fr; } }
+
+.season-progress-note{ display:none; background:var(--accent-soft); border:1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  border-radius:var(--radius); padding:10px 14px; font-size:12.5px; color:var(--ink-muted); line-height:1.5; }
+.season-progress-note b{ color:var(--ink); }

@@ -83,7 +83,9 @@
     var tag = t.kind === 'opponent' ? 'Non-conference opponent' : 'Big West 2026–27 member';
     var v = VIEW_TITLES[state.view];
     $('#topTitle').textContent = v[0];
-    $('#topbarSub').textContent = v[1] + ' · ' + t.name + ' (' + tag + ')';
+    var sub = v[1];
+    if (state.view === 'conference' && state.season === '2026-27') sub = seasonHasGames('2026-27') ? '2026\u201327 results so far for the 12 Big West teams (through ' + prettyDate(DATA27.meta.games_through) + ')' : 'No 2026\u201327 games have been played yet';
+    $('#topbarSub').textContent = sub + ' · ' + t.name + ' (' + tag + ')';
     applySeason();
   }
   /* Season is its own setting, independent of the active tab. Tabs that show
@@ -91,10 +93,24 @@
      so they get an empty-state card instead of switching the user elsewhere. */
   var SEASON_LABEL = { '2025-26':'2025\u201326', '2026-27':'2026\u201327' };
   var DATA_VIEWS = ['overview','players','lineups','matchup','conference'];
-  function seasonHasGames(season){ return season === '2025-26'; }
+  function seasonHasGames(season){
+    if (season === '2025-26') return true;
+    return !!(DATA27 && DATA27.meta && !DATA27.meta.no_games_yet);
+  }
+  function teamHasGames(key){
+    var t = seasonTeams()[key];
+    return !!t && !t.no_games && (state.season === '2025-26' || seasonHasGames(state.season));
+  }
+  function prettyDate(iso){
+    if (!iso) return '';
+    var m = /(\d{4})-(\d{2})-(\d{2})/.exec(iso);
+    return m ? ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m[2]-1]+' '+(+m[3]) : iso;
+  }
   function applySeason(){
-    var empty = !seasonHasGames(state.season);
+    var has = teamHasGames(state.team), live = state.season === '2026-27' && seasonHasGames('2026-27');
     $('#seasonSel').value = state.season;
+    var mo = $('#minSel option[value="0"]');
+    if (mo) mo.textContent = 'All lineups (' + (live ? 3 : 6) + '+ min)';
     DATA_VIEWS.forEach(function(id){
       var sec = $('#view-'+id);
       if (!sec) return;
@@ -104,10 +120,25 @@
         note.className = 'card season-empty-note';
         sec.insertBefore(note, sec.firstChild);
       }
-      note.innerHTML = '<b>No ' + SEASON_LABEL[state.season] + ' games have been played yet.</b> ' +
-        'Every stat on this page shows 0 until the season starts. Rosters are real. Switch the season to ' +
-        SEASON_LABEL['2025-26'] + ' for last season\u2019s numbers.';
-      note.classList.toggle('show', empty);
+      if (live){
+        note.innerHTML = '<b>No ' + SEASON_LABEL[state.season] + ' game data is loaded for ' + esc(teamData(state.team).name) + ' yet.</b> ' +
+          'Games are loaded for the 12 Big West teams (through ' + prettyDate(DATA27.meta.games_through) + '); this team\u2019s stats show 0. The roster is real.';
+      } else {
+        note.innerHTML = '<b>No ' + SEASON_LABEL[state.season] + ' games have been played yet.</b> ' +
+          'Every stat on this page shows 0 until the season starts. Rosters are real. Switch the season to ' +
+          SEASON_LABEL['2025-26'] + ' for last season\u2019s numbers.';
+      }
+      note.classList.toggle('show', !has);
+      var prog = $('.season-progress-note', sec);
+      if (!prog){
+        prog = document.createElement('div');
+        prog.className = 'season-progress-note';
+        sec.insertBefore(prog, note.nextSibling);
+      }
+      var n = has && live ? (teamData(state.team).games || []).length : 0;
+      prog.innerHTML = n ? '<b>2026\u201327 season in progress.</b> ' + n + ' game' + (n===1?'':'s') + ' played through ' + prettyDate(DATA27.meta.games_through) +
+        '. Averages, ranks and lineup ratings come from very few games and will swing a lot. Exhibitions are not counted.' : '';
+      prog.style.display = n ? 'block' : 'none';
     });
   }
   function changeSeason(v){
@@ -120,6 +151,8 @@
     state.lc = { A:{ team:state.team, id:null }, B:{ team:'', id:null } };
     state.gameSample = 'season'; state.selectedPlayer = null;
     state.sh.game = ''; state.sh.player = '';
+    state.minLineupMinutes = (v === '2026-27' && seasonHasGames(v)) ? 0 : 15;
+    $('#minSel').value = String(state.minLineupMinutes);
     populateTeamSelector(); populateGameSelector();
     renderAll(); applySeason();
   }
@@ -162,8 +195,9 @@
   function eligibleLineups(teamKey, minMin){
     return teamData(teamKey).lineups.filter(function(l){ return l.min >= minMin; });
   }
+  function bestMin(){ return (state.season === '2026-27' && seasonHasGames('2026-27')) ? 10 : 20; }
   function bestWorstLineups(teamKey){
-    var eligible = eligibleLineups(teamKey, 20);
+    var eligible = eligibleLineups(teamKey, bestMin());
     if (!eligible.length) return { best:null, worst:null };
     var sorted = eligible.slice().sort(function(a,b){ return b.net_per40-a.net_per40; });
     return { best: sorted[0], worst: sorted[sorted.length-1] };
@@ -276,10 +310,12 @@
     return rows;
   }
 
+  function liveSeason(){ return state.season === '2026-27' && seasonHasGames('2026-27'); }
   function retPill(l){
     if (l.returning == null) return '<span class="muted">—</span>';
     var cls = l.returning>=4 ? 'ret-high' : (l.returning>=3 ? 'ret-mid' : 'ret-low');
-    return '<span class="pill '+cls+'" title="'+esc(l.returning_names.join(', ') || 'none')+' return">'+l.returning+' of 5</span>';
+    var tip = liveSeason() ? (l.returning_names.join(', ') || 'none') + ' also played for this team in 2025\u201326' : (l.returning_names.join(', ') || 'none') + ' return';
+    return '<span class="pill '+cls+'" title="'+esc(tip)+'">'+l.returning+' of 5</span>';
   }
 
   function lineupTableHtml(teamKey, idPrefix){
@@ -311,7 +347,7 @@
         '<th class="num"><button class="th-sort" data-key="against_pts">Against</button></th>' +
         '<th class="num"><button class="th-sort" data-key="net">Net</button></th>' +
         '<th class="num"><button class="th-sort" data-key="net_per40">Net/40</button></th>' +
-        '<th class="num"><button class="th-sort" data-key="returning" title="How many of these five players are on the 2026-27 roster">Back \u201926-27</button></th>' +
+        '<th class="num"><button class="th-sort" data-key="returning" title="'+(liveSeason() ? 'How many of these five also played for the team in 2025-26' : 'How many of these five players are on the 2026-27 roster')+'">'+(liveSeason() ? 'Returners' : 'Back \u201926-27')+'</button></th>' +
       '</tr></thead><tbody>'+body+'</tbody></table></div>' +
     '</div>';
   }
@@ -338,7 +374,7 @@
     var t0 = teamData(state.team), q0 = t0.data_quality;
     $('#lineupNote').textContent = 'Built from ' + q0.games_lineup_used + ' of ' + q0.games_total + ' games (' + t0.lineup_total_minutes_considered.toFixed(0) +
       ' on-court minutes). ' + (q0.games_lineup_used < q0.games_total ? 'Games that could not be verified against the box score are left out. ' : '') +
-      '"Back \u201926-27" counts how many of the five are on the 2026\u201327 roster. Click a lineup for its full breakdown.';
+      (liveSeason() ? '"Returners" counts how many of the five also played for the team in 2025\u201326. Lineups under 20 minutes are small samples. ' : '"Back \u201926-27" counts how many of the five are on the 2026\u201327 roster. ') + 'Click a lineup for its full breakdown.';
   }
 
   function renderCompareCards(){
@@ -386,6 +422,11 @@
 
   function outlookHtml(l){
     if (l.returning == null) return '';
+    if (liveSeason()){
+      var rb = l.returning_names.map(function(n){ return '<span class="pill ret-high">'+esc(n)+'</span>'; }).join('');
+      var nw = (l.new_names || []).map(function(n){ return '<span class="pill new">'+esc(n)+'</span>'; }).join('');
+      return '<div class="modal-section-title">Experience \u2014 '+l.returning+' of 5 also played for the team in 2025\u201326 (green); the rest are new</div><div class="outlook">'+rb+nw+'</div>';
+    }
     var back = l.returning_names.map(function(n){ return '<span class="pill ret-high">'+esc(n)+'</span>'; }).join('');
     var gone = l.departed_names.map(function(n){ return '<span class="pill gone">'+esc(n)+'</span>'; }).join('');
     return '<div class="modal-section-title">2026–27 outlook — '+l.returning+' of 5 on the current roster</div>' +
@@ -446,12 +487,18 @@
   function closeModal(){ $('#modalBackdrop').classList.remove('open'); }
 
   /* ---------------- 2026-27 roster ---------------- */
+  /* this season's line for a roster player, from the 2026-27 file (shown in both seasons) */
+  function curFor(teamKey, name){
+    var t = DATA27 && DATA27.teams[teamKey];
+    var pl = t && t.roster_2026_27 && t.roster_2026_27.players.filter(function(x){ return x.name === name; })[0];
+    return pl && pl.cur ? pl.cur : null;
+  }
   function renderRoster(){
     var t = teamData(state.team), r = t.roster_2026_27;
     var tiles = $('#rosterTiles');
     if (!r){
       tiles.innerHTML = '';
-      $('#rosterBody').innerHTML = '<tr><td colspan="9" style="text-align:center;color:var(--ink-faint);padding:22px">No 2026–27 roster loaded for this team.</td></tr>';
+      $('#rosterBody').innerHTML = '<tr><td colspan="12" style="text-align:center;color:var(--ink-faint);padding:22px">No 2026–27 roster loaded for this team.</td></tr>';
       $('#departedBody').innerHTML = ''; $('#returningDist').innerHTML = ''; $('#rosterNote').textContent = '';
       return;
     }
@@ -479,6 +526,9 @@
         '<td>'+(pu ? '<span class="pill tag">No 2025–26 data</span>' : '<span class="pill '+(ret?'ret-high':'new')+'">'+(ret?'Returning':'New')+'</span>')+'</td>' +
         '<td class="num">'+(ret ? p.prev.mpg.toFixed(1) : '—')+'</td>' +
         '<td class="num">'+(ret ? p.prev.ppg.toFixed(1) : '—')+'</td>' +
+        (function(){ var c = curFor(state.team, p.name);
+          return c && c.gp ? '<td class="num">'+c.gp+'</td><td class="num">'+c.mpg.toFixed(1)+'</td><td class="num"><b>'+c.ppg.toFixed(1)+'</b></td>'
+                           : '<td class="num muted">'+(c ? '0' : '—')+'</td><td class="num muted">—</td><td class="num muted">—</td>'; })() +
       '</tr>';
     }).join('');
 
@@ -509,6 +559,7 @@
       : '<b class="dq-warn">'+pc.mismatches+' player(s)</b> differ from the box score by a basket: '+pc.examples.map(function(e){ return esc(e.player)+' ('+e.pbp+' vs '+e.box+')'; }).join(', ')+'. The sources disagree on who scored.');
     if (q.orientation_flipped) items.push('<b>'+q.orientation_flipped+'</b> game(s) had home/away scores flipped in the play-by-play; corrected using the final score.');
     if (q.inferred_missing_subs) items.push(q.inferred_missing_subs+' missing substitution(s) inferred from a player recording a play while fewer than five were tracked.');
+    if (q.quarters_excluded && q.quarters_excluded.length) items.push('Quarter-by-quarter scoring leaves out '+q.quarters_excluded.length+' game(s) whose play-by-play totals do not add up to the final score: '+q.quarters_excluded.map(esc).join(', ')+'.');
     if (q.unattributed_pct) items.push(q.unattributed_pct+'% of game time could not be assigned to a five-player lineup and is left out.');
     var html = '<ul><li>'+items.join('</li><li>')+'</li></ul>';
     if (q.excluded.length){
@@ -581,7 +632,7 @@
         o.min += l.min; o.net += l.net;
       });
     });
-    var best = ls.filter(function(l){ return l.min >= 20; }).sort(function(a,b){ return b.net_per40 - a.net_per40; })[0] || null;
+    var best = ls.filter(function(l){ return l.min >= bestMin(); }).sort(function(a,b){ return b.net_per40 - a.net_per40; })[0] || null;
     var res = {
       lineups: ls, count: ls.length, min: min, net40: min ? net/min*40 : null, best: best,
       mates: Object.keys(mates).map(function(k){ var o = mates[k]; o.net40 = o.min ? o.net/o.min*40 : 0; return o; })
@@ -635,7 +686,7 @@
   function renderPlayers(){
     var key = state.team, t = teamData(key), v = PL_VIEWS[state.plView];
     $('#plTitle').textContent = t.name + ' — player stats';
-    $('#plHint').textContent = v.hint;
+    $('#plHint').textContent = v.hint + ((state.plView === 'efficiency' && liveSeason()) ? ' For 2026\u201327, TS%, eFG% and USG% are computed from box scores; ORtg, DRtg and BPM come from a national model and are not available yet.' : '');
     $$('#plSeg button').forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-pl') === state.plView); });
 
     var sc = v.cols.filter(function(c){ return c.k === state.plSort.key; })[0];
@@ -681,7 +732,7 @@
     var box = $('#playerInsight');
     var roster = teamData(state.team).roster_players;
     var top = roster.slice().sort(function(a,b){ return b.q[2]-a.q[2]; })[0];
-    if (!seasonHasGames(state.season)){
+    if (!teamHasGames(state.team)){
       box.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><div><b>Read:</b> no games yet, so every player shows 0. The roster, class and position are real. Click a player to see their details.</div>';
       return;
     }
@@ -896,7 +947,7 @@
   /* ================= DRAFT ADDITIONS ================= */
   var DRAFT_GAMES = {};
   var _fCache = {};
-  function confKeys(){ return DATA.meta.conference_members.filter(function(k){ return seasonTeams()[k]; }); }
+  function confKeys(){ return DATA.meta.conference_members.filter(function(k){ return seasonTeams()[k] && !seasonTeams()[k].no_games; }); }
   function isConf(k){ return confKeys().indexOf(k) !== -1; }
   function factors(key){
     if (_fCache[key]) return _fCache[key];
@@ -920,7 +971,7 @@
   function pct1(v){ return (v*100).toFixed(1)+'%'; }
   function ord(n){ var s=['th','st','nd','rd'], v=n%100; return n+(s[(v-20)%10]||s[v]||s[0]); }
   function rankOf(key, value, getter, good){
-    if (!seasonHasGames(state.season)) return null;
+    if (!teamHasGames(key)) return null;
     var better = 0, n = 0;
     confKeys().forEach(function(k){
       if (k === key) return;
@@ -967,10 +1018,10 @@
       '<td class="num">'+(pa/n).toFixed(1)+'</td><td class="num" style="color:'+netColor(net)+'">'+netFmt(net)+'</td></tr>';
   }
   function renderProgression(){
-    var key = state.team, gs = seasonHasGames(state.season) ? (DRAFT_GAMES[key] || []) : [];
+    var key = state.team, gs = !teamHasGames(key) ? [] : (state.season === '2026-27' ? (teamData(key).games || []) : (DRAFT_GAMES[key] || []));
     var total = recordTotal(teamData(key).kpis.record);
     if (!gs.length){
-      $('#progChart').innerHTML = '<div class="muted" style="padding:30px 0;text-align:center">' + (seasonHasGames(state.season) ? 'No game list is available for this team yet.' : 'No games played yet.') + '</div>';
+      $('#progChart').innerHTML = '<div class="muted" style="padding:30px 0;text-align:center">' + (teamHasGames(key) ? 'No game list is available for this team yet.' : 'No games played yet.') + '</div>';
       $('#progInsight').style.display = 'none'; $('#splitsBody').innerHTML = ''; $('#progNote').textContent = '';
       return;
     }
@@ -1011,6 +1062,10 @@
     var seasonAvg = m.reduce(function(a,b){ return a+b; },0)/n;
     var last5 = m.slice(-5), l5 = last5.reduce(function(a,b){ return a+b; },0)/last5.length;
     var diff = l5-seasonAvg;
+    if (n < 6){
+      $('#progInsight').innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>' +
+        '<div><b>Read:</b> only '+n+' game'+(n===1?'':'s')+' so far, which is too few to say whether the team is trending up or down.</div>';
+    } else
     $('#progInsight').innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>' +
       '<div><b>Read:</b> last 5 games average a '+netFmt(l5)+' margin versus '+netFmt(seasonAvg)+' for the season, so the team is '+
       (Math.abs(diff)<1.5?'holding steady':(diff>0?'trending up':'trending down'))+' ('+netFmt(diff)+' vs. season).</div>';

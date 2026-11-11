@@ -151,15 +151,116 @@ def display_name(raw):
     return raw.strip()
 
 
+
+# --------------------------------------------------------------------------
+# ESPN play-by-play adapter
+# --------------------------------------------------------------------------
+# espn_scraper.py keeps ESPN's own sentence for each play ("Jane Doe makes layup
+# (Sam Lee assists)", "Jane Doe subbing in for UC Irvine"). The lineup builder
+# reasons about a small event vocabulary (GOOD/MISS shot kinds, REBOUND OFF/DEF,
+# ASSIST, TURNOVER, STEAL, BLOCK, SUB IN/OUT, FOUL), so ESPN rows are translated
+# into it here. Anything not recognised is passed through unchanged and ignored.
+ESPN_ASSIST = re.compile(r"\(([^()]+?) assists\)")
+
+
+def espn_event(text):
+    """Return the builder's event label for one ESPN play sentence."""
+    low = str(text).lower()
+    if "subbing in for" in low:
+        return "SUB IN"
+    if "subbing out for" in low:
+        return "SUB OUT"
+    if "deadball team rebound" in low or "team rebound" in low:
+        return "REBOUND DEADB"
+    if "offensive rebound" in low:
+        return "REBOUND OFF"
+    if "defensive rebound" in low:
+        return "REBOUND DEF"
+    if re.search(r"\bsteal\.?$", low):
+        return "STEAL"
+    if re.search(r"\bblock\.?$", low):
+        return "BLOCK"
+    if "turnover" in low:
+        return "TURNOVER"
+    m = re.search(r"\b(makes|misses)\b", low)
+    if m:
+        kind = "FT" if "free throw" in low else ("3PTR" if "three point" in low else "JUMPER")
+        return ("GOOD " if m.group(1) == "makes" else "MISS ") + kind
+    if low.startswith("foul on") or low.endswith(" foul.") or "technical foul" in low:
+        return "FOUL TECH" if "technical" in low else "FOUL"
+    return str(text)
+
+
+def espn_normalize(pbp):
+    """Rewrite an ESPN csv3 into the builder's vocabulary; adds an ASSIST row after
+    each assisted make (ESPN names the assister inside the made-shot sentence)."""
+    rows = []
+    for r in pbp.itertuples(index=False):
+        d = r._asdict()
+        text = str(d["play"])
+        ev = espn_event(text)
+        player_missing = pd.isna(d["player"])
+        if player_missing and ev in ("REBOUND DEADB", "REBOUND OFF", "REBOUND DEF", "TURNOVER"):
+            d["player"] = "TEAM"  # team rebound / team turnover: not credited to a player
+        d["play"] = ev
+        rows.append(d)
+        if ev.startswith("GOOD") and ESPN_ASSIST.search(text):
+            a = dict(d)
+            a["play"], a["player"] = "ASSIST", "TEAM"  # counted for the team on the floor; the assister's name is not needed
+            rows.append(a)
+    return pd.DataFrame(rows, columns=list(pbp.columns))
+
+
+def pbp_counts(pbp_rows):
+    """Per team [fgm, fga, 3pm, 3pa, ftm, fta] rebuilt from the translated play-by-play."""
+    cnt = {}
+    for r in pbp_rows.itertuples():
+        play = r.play
+        if not isinstance(play, str) or not (play.startswith("GOOD") or play.startswith("MISS")):
+            continue
+        t = cnt.setdefault(r.team, [0] * 6)
+        good = play.startswith("GOOD")
+        if "FT" in play:
+            t[4] += good
+            t[5] += 1
+        else:
+            t[1] += 1
+            t[0] += good
+            if "3PTR" in play:
+                t[3] += 1
+                t[2] += good
+    return cnt
+
+
+def pbp_box_problems(pbp_rows, box_rows):
+    """team -> (play-by-play counts, box counts) for every team whose shot counts disagree."""
+    cnt = pbp_counts(pbp_rows)
+    bad = {}
+    for team, tb in box_rows[box_rows.player != "TEAM"].groupby("team"):
+        want = [int(tb.fg_m.sum()), int(tb.fg_a.sum()), int(tb["3p_m"].sum()), int(tb["3p_a"].sum()), int(tb.ft_m.sum()), int(tb.ft_a.sum())]
+        got = cnt.get(team, [0] * 6)
+        if got != want:
+            bad[team] = (got, want)
+    return bad
+
+
+def pbp_event_points(pbp_rows):
+    """Points per team implied by the play-by-play events (2s, 3s, free throws)."""
+    return {t: 2 * (c[0] - c[2]) + 3 * c[2] + c[4] for t, c in pbp_counts(pbp_rows).items()}
+
+
 # --------------------------------------------------------------------------
 # Datasets and per-game preparation
 # --------------------------------------------------------------------------
 class Dataset:
-    def __init__(self, folder):
+    def __init__(self, folder, source="sidearm"):
         self.folder = folder
+        self.source = source
         self.idx = pd.read_csv(f"{folder}/csv1_game_index.csv")
         self.box = pd.read_csv(f"{folder}/csv2_boxscore_players.csv")
         self.pbp = pd.read_csv(f"{folder}/csv3_playbyplay.csv")
+        if source == "espn":
+            self.pbp = espn_normalize(self.pbp)
         self.qtr = pd.read_csv(f"{folder}/csv4_play_analysis.csv")
         self.games = {r.game_id: r for r in self.idx.itertuples()}
         self.box_by_game = {g: d for g, d in self.box.groupby("game_id")}
@@ -187,6 +288,13 @@ class Dataset:
         pb = self.pbp_by_game.get(gid)
         if bx is None or pb is None or pb.empty:
             return dict(info, status="excluded", reason="no play-by-play")
+        if self.source == "espn":
+            # Judged per tracked team in process_team: the event stream must rebuild each
+            # team's final score, and the tracked team's own box counts must match.
+            g = self.games[gid]
+            pts = pbp_event_points(pb)
+            info["event_problems"] = [f"{t}: events give {pts.get(t, 0)} pts, final {sc}" for t, sc in ((g.home_team, g.home_score), (g.away_team, g.away_score)) if pts.get(t, 0) != sc]
+            info["box_count_mismatch"] = pbp_box_problems(pb, bx)
         players = bx[bx.player != "TEAM"]
         cands = [(r.player, nm.parse(r.player)) for r in players.itertuples()]
         raw_team = {r.player: r.team for r in players.itertuples()}
@@ -199,7 +307,21 @@ class Dataset:
                 unresolved.append(name)
             else:
                 resolved[name] = got
-        if unresolved:
+        phantoms = set()
+        if self.source == "espn":
+            for name in unresolved:
+                evs = [(str(r.period), r.time_remaining, r.play) for r in pb.itertuples() if r.player == name]
+                pairs_ok = len(evs) % 2 == 0 and all(e[2] in ("SUB IN", "SUB OUT") for e in evs) and all(
+                    evs[i][:2] == evs[i + 1][:2] and evs[i][2] != evs[i + 1][2] for i in range(0, len(evs), 2))
+                if pairs_ok:
+                    phantoms.add(name)  # in and straight back out at the same instant: never on the floor
+            unresolved = [n for n in unresolved if n not in phantoms]
+            info["phantom_names"] = sorted(phantoms)
+        if unresolved and self.source == "espn":
+            # ESPN team labels are reliable, so an unmatched name only matters to the team it belongs to
+            info["unresolved_teams"] = {r.team for r in pb.itertuples() if r.player in unresolved}
+            info["unresolved_names"] = sorted(unresolved)
+        elif unresolved:
             return dict(info, status="excluded", reason=f"unmatched names: {sorted(unresolved)[:3]}")
 
         # map each csv3 team label to the true team (labels are swapped in some files)
@@ -231,6 +353,8 @@ class Dataset:
         last_p, last_t = None, None
         rows = []
         for r in pb.itertuples():
+            if r.player in phantoms:
+                continue
             period = str(r.period)
             secs = parse_clock(r.time_remaining)
             if secs is not None:
@@ -275,7 +399,7 @@ def team_games(ds, team_name):
     return [r for r in ds.idx.itertuples() if team_name in (r.home_team, r.away_team)]
 
 
-def process_team(key, cfg, ds, national_rows, only_games=None, debug=None):
+def process_team(key, cfg, ds, national_rows, only_games=None, debug=None, sample_all=False, player_rule=(1.5, 10), min_lineup_min=6):
     T = cfg["csv_name"]
     games = team_games(ds, T)
     if only_games:
@@ -309,10 +433,19 @@ def process_team(key, cfg, ds, national_rows, only_games=None, debug=None):
 
     us_tot, opp_tot, nq = [0] * 4, [0] * 4, 0
     samples = []
+    quality["quarters_excluded"] = []
     for g in games:
         rows = ds.qtr[ds.qtr.game_id == g.game_id]
         mine, theirs = rows[rows.team == T], rows[rows.team != T]
         if mine.empty or theirs.empty:
+            continue
+        # quarter splits rebuilt from play-by-play must add up to the final score
+        def total_pts(row):
+            fgm, tpm, ftm = made(row["total_fg"]), made(row["total_3p"]), made(row["total_ft"])
+            return 2 * (fgm - tpm) + 3 * tpm + ftm
+        final = {g.home_team: g.home_score, g.away_team: g.away_score}
+        if ds.source == "espn" and (total_pts(mine.iloc[0]) != final[T] or total_pts(theirs.iloc[0]) != final[theirs.iloc[0]["team"]]):
+            quality["quarters_excluded"].append(g.game_id)
             continue
         us_q = [qpts(mine.iloc[0], i) for i in range(1, 5)]
         opp_q = [qpts(theirs.iloc[0], i) for i in range(1, 5)]
@@ -330,8 +463,8 @@ def process_team(key, cfg, ds, national_rows, only_games=None, debug=None):
         "games": nq,
     }}
     for date, gid, opp, us_q, opp_q in sorted(samples):
-        if opp in NAME_TO_KEY and len(team_quarters) < 9:
-            team_quarters[gid] = {"label": f"vs {opp} — {date}", "us": us_q, "opp": opp_q, "opp_key": NAME_TO_KEY[opp]}
+        if sample_all or (opp in NAME_TO_KEY and len(team_quarters) < 9):
+            team_quarters[gid] = {"label": f"vs {opp} — {date}", "us": us_q, "opp": opp_q, "opp_key": NAME_TO_KEY.get(opp)}
 
     # ---- lineups + player quarters ----------------------------------
     # Lineup stats for a game are staged and only committed when the game's
@@ -353,6 +486,18 @@ def process_team(key, cfg, ds, national_rows, only_games=None, debug=None):
 
     for g in games:
         info = ds.prepare(g.game_id)
+        if info["status"] == "ok" and ds.source == "espn":
+            why = None
+            if info["event_problems"]:
+                why = "play-by-play does not rebuild the final score (" + "; ".join(info["event_problems"]) + ")"
+            elif T in info["box_count_mismatch"]:
+                got, want = info["box_count_mismatch"][T]
+                why = f"play-by-play shot counts {got} differ from the box score {want}"
+            elif T in info.get("unresolved_teams", set()):
+                why = f"player(s) {info['unresolved_names']} in play-by-play but not in the box score"
+            if why:
+                quality["excluded"].append({"game_id": g.game_id, "reason": why})
+                continue
         if info["status"] != "ok" or T not in info["starters"]:
             reason = info["reason"] or "could not identify 5 starters"
             quality["excluded"].append({"game_id": g.game_id, "reason": reason})
@@ -521,7 +666,7 @@ def process_team(key, cfg, ds, national_rows, only_games=None, debug=None):
             entry["adv"] = adv_by_pid[pid]
         players.append(entry)
     players.sort(key=lambda p: -p["ppg"])
-    players = [p for p in players if p["ppg"] >= 1.5][:10]
+    players = [p for p in players if p["ppg"] >= player_rule[0]][:player_rule[1]]
     ppg_bad = [(p["name"], p["ppg"], p.get("adv", {}).get("nat_ppg")) for p in players
                if p.get("adv", {}).get("nat_ppg") is not None and abs(p["ppg"] - p["adv"]["nat_ppg"]) > 0.15]
     gp_bad = [(p["name"], p["gp"], p["adv"]["nat_gp"]) for p in players
@@ -541,7 +686,7 @@ def process_team(key, cfg, ds, national_rows, only_games=None, debug=None):
     lineups = []
     for lid, (k, s) in enumerate(sorted(stats.items(), key=lambda kv: -kv[1]["sec"]), 1):
         minutes = s["sec"] / 60
-        if minutes < 6:
+        if minutes < min_lineup_min:
             continue
         opp_rows = []
         for (k2, opp), v in vs_opp.items():
@@ -574,6 +719,31 @@ def process_team(key, cfg, ds, national_rows, only_games=None, debug=None):
                                   "gp": gp.get(pid, 0), "jersey": str(jersey.get(pid, "")),
                                   "cls": adv_by_pid.get(pid, {}).get("cls", "")} for pid in set(box_t.pid)},
     }
+
+
+def box_advanced(box_rows, pids):
+    """Box-score-only versions of TS%, eFG% and USG% for one team's games.
+    box_rows: that team's csv2 rows (players + TEAM row) for the games to include;
+    pids: {raw box name -> canonical id}. Returns {pid: {ts, efg, usg}} as fractions."""
+    pl = box_rows[box_rows.player != "TEAM"].copy()
+    pl["pid"] = pl.player.map(pids)
+    team_row = box_rows[box_rows.player == "TEAM"]
+    t_fga, t_fta = pl.fg_a.sum(), pl.ft_a.sum()
+    t_to = pl.to.sum() + (team_row.to.sum() if len(team_row) else 0)
+    t_min = pl["min"].fillna(0).sum()
+    out = {}
+    for pid, g in pl.groupby("pid"):
+        fga, fta, fgm, tpm, pts, to, mins = g.fg_a.sum(), g.ft_a.sum(), g.fg_m.sum(), g["3p_m"].sum(), g.pts.sum(), g.to.sum(), g["min"].fillna(0).sum()
+        r = {}
+        if fga + 0.44 * fta > 0:
+            r["ts"] = float(pts / (2 * (fga + 0.44 * fta)))
+        if fga > 0:
+            r["efg"] = float((fgm + 0.5 * tpm) / fga)
+        denom = mins * (t_fga + 0.44 * t_fta + t_to)
+        if denom > 0:
+            r["usg"] = float((fga + 0.44 * fta + to) * (t_min / 5) / denom)
+        out[pid] = r
+    return out
 
 
 def pace_estimate(ds, T, games):
