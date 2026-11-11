@@ -31,6 +31,10 @@
         <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7" cy="7" r="2.1"/><circle cx="17" cy="7" r="2.1"/><circle cx="7" cy="17" r="2.1"/><circle cx="17" cy="17" r="2.1"/><circle cx="12" cy="12" r="2.1"/></svg>
         <span>Lineups</span>
       </button>
+      <button class="nav-btn" data-view="shots">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 4h18v16H3z"/><path d="M9 4v6h6V4"/><path d="M5.5 4v4a6.5 6.5 0 0 0 13 0V4"/><circle cx="12" cy="6.2" r="1"/></svg>
+        <span>Shot Charts</span>
+      </button>
       <button class="nav-btn" data-view="matchup">
         <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h10M4 12h16M4 17h10"/><circle cx="18" cy="7" r="2"/><circle cx="18" cy="17" r="2"/></svg>
         <span>Matchup / Scout</span>
@@ -217,6 +221,36 @@
       <div class="compare-only" id="lcPanel"></div>
     </section>
 
+    <!-- ===================== SHOT CHARTS ===================== -->
+    <section class="view" id="view-shots">
+      <div class="lc-mode sh-mode">
+        <div class="seg" id="shModeSeg">
+          <button data-mode="team" class="active">Team</button>
+          <button data-mode="players">Compare players</button>
+          <button data-mode="teams">Compare teams</button>
+        </div>
+        <div class="sh-filters">
+          <label class="vslabel" for="shScope">Games</label>
+          <select id="shScope" aria-label="Which games to include">
+            <option value="all">All games</option>
+            <option value="conf">Conference only</option>
+            <option value="nonconf">Non-conference only</option>
+            <option value="last10">Last 10 games</option>
+            <option value="last5">Last 5 games</option>
+          </select>
+          <div class="seg" id="shStyleSeg" title="How to draw the court">
+            <button data-style="zones" class="active">Zones</button>
+            <button data-style="dots">Every shot</button>
+          </div>
+        </div>
+      </div>
+      <div id="shPanel" class="sh-panel"></div>
+      <details class="card dq" id="shAbout">
+        <summary>Where does this shot data come from?</summary>
+        <div id="shAboutBody"></div>
+      </details>
+    </section>
+
     <!-- ===================== MATCHUP / SCOUT ===================== -->
     <section class="view" id="view-matchup">
       <div class="card mm-controls">
@@ -242,6 +276,16 @@
           <thead><tr><th>Matchup</th><th class="num">Offense</th><th></th><th class="num">Defense</th><th></th><th>Edge</th></tr></thead>
           <tbody id="mmEdges"></tbody>
         </table></div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <div class="card-title-copy">
+            <h3 id="mmShotsTitle">Where they shoot</h3>
+            <div class="hint">Field goal attempts by zone for the season. Each zone's color compares its FG% with the Big West average from that spot: green is hotter, red is colder. On the right-hand chart, green zones are where opponents shoot well against them, so they're spots to attack.</div>
+          </div>
+        </div>
+        <div id="mmShots"></div>
       </div>
 
       <div class="grid-2">

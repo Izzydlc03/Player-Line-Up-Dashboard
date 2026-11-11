@@ -568,3 +568,38 @@ body[data-view="matchup"] #teamSel, body[data-view="matchup"] label[for="teamSel
 
 /* 2026-27 (no games yet): show a slim banner above zero-filled stats instead of hiding them */
 .season-empty-note.show{ display:block; background:var(--accent-soft); border-color:color-mix(in srgb, var(--accent) 45%, transparent); padding:12px 16px; }
+
+/* ================= SHOT CHARTS ================= */
+.sh-mode{ justify-content:space-between; }
+.sh-filters{ display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+.sh-panel{ display:flex; flex-direction:column; gap:20px; }
+.sh-head{ display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; padding:12px 16px; }
+.sh-pickers{ display:flex; align-items:center; gap:10px; flex-wrap:wrap; min-width:0; }
+.sh-pickers select{ max-width:300px; text-overflow:ellipsis; }
+.sh-grid{ display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:16px; align-items:start; }
+@media (max-width:1100px){ .sh-grid{ grid-template-columns:1fr; } }
+.sh-court{ display:block; width:100%; max-width:560px; height:auto; margin:0 auto; border-radius:var(--radius-sm); }
+.sh-zone{ cursor:default; transition:filter .12s; }
+.sh-zone:hover{ filter:brightness(.93); }
+.sh-dot{ cursor:default; }
+.sh-legend{ gap:12px; }
+.sh-ramp{ display:inline-block; width:70px; height:9px; border-radius:99px;
+  background:linear-gradient(to right, var(--critical), color-mix(in srgb, var(--critical) 12%, var(--surface)) 45%, color-mix(in srgb, var(--good) 12%, var(--surface)) 55%, var(--good)); }
+.sh-legend-row{ display:flex; justify-content:center; margin-top:-8px; }
+.sh-zdot{ display:inline-block; width:10px; height:10px; border-radius:3px; margin-right:8px; vertical-align:-1px; border:1px solid var(--border); }
+.sh-ztable{ min-width:0; width:100%; font-size:12.5px; }
+.sh-ztable th, .sh-ztable td{ padding:8px 10px; }
+.sh-ztable small{ font-size:10.5px; font-weight:700; }
+.sh-ptable small{ font-size:10.5px; }
+.sh-prow.sel{ background:var(--accent-soft); box-shadow:inset 3px 0 0 var(--series-a); }
+.sh-sidebar{ display:flex; justify-content:center; }
+.sh-heads .lc-headcard{ display:flex; flex-direction:column; gap:8px; }
+.sh-headsub{ font-size:12px; }
+.sh-none{ padding:40px 0; text-align:center; }
+.sh-empty{ color:var(--ink-muted); }
+.sh-mini{ display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-bottom:10px; }
+.sh-mini .eyebrow{ margin-bottom:6px; }
+@media (max-width:760px){ .sh-mini{ grid-template-columns:1fr; } }
+.sh-modal{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:16px; align-items:start; }
+.sh-modal .btn{ margin-top:10px; }
+@media (max-width:640px){ .sh-modal{ grid-template-columns:1fr; } }

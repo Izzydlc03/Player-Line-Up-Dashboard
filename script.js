@@ -23,7 +23,9 @@
     minLineupMinutes: 15,
     selectedPlayer: null,
     lineupSort: { key:'min', dir:-1 },
-    metric: 'ppg'
+    metric: 'ppg',
+    sh: { mode:'team', side:'off', style:'zones', scope:'all', game:'', player:'',
+          pA:{ team:'', pid:'' }, pB:{ team:'', pid:'' }, tA:'', tB:'', tSide:'off' }
   };
 
   fetch('data/draft_games.json').then(function(r){ return r.json(); }).catch(function(){ return {}; })
@@ -64,12 +66,14 @@
     renderProgression();
     renderMatchup();
     renderLineupCompare();
+    renderShots();
   }
 
   var VIEW_TITLES = {
     overview:   ['Team Overview', 'Season averages and scoring by quarter'],
     players:    ['Player Scoring', 'Points per quarter and advanced stats by player'],
     lineups:    ['Lineups', 'Five-player units ranked by minutes played together'],
+    shots:      ['Shot Charts', 'Where every field goal attempt came from, for a team, its opponents or a player'],
     matchup:    ['Matchup / Scout', 'Compare two teams on the Four Factors and see what to prepare for'],
     roster:     ['2026–27 Roster', 'Who returns, who is new, and what it means for last season\'s lineups'],
     conference: ['Conference', '2025–26 results for the 12 teams in the 2026–27 Big West']
@@ -115,6 +119,7 @@
     if (!st[state.mmB] || state.mmB === state.mmA) state.mmB = st.ucr ? 'ucr' : Object.keys(st)[1];
     state.lc = { A:{ team:state.team, id:null }, B:{ team:'', id:null } };
     state.gameSample = 'season'; state.selectedPlayer = null;
+    state.sh.game = ''; state.sh.player = '';
     populateTeamSelector(); populateGameSelector();
     renderAll(); applySeason();
   }
@@ -749,7 +754,19 @@
       '<div class="insight" style="margin-top:10px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>' +
         '<div><b>Read:</b> '+(!sumArr(p.q) ? 'no games yet, so there is no scoring pattern to show.' : diffs[hi] > 0.02 ? 'scores a bigger share of their points in Q'+(hi+1)+' than the team does — worth featuring them early in that stretch.' : 'scores in about the same pattern as the team across the four quarters.')+'</div></div>' +
       '<div class="modal-section-title">Lineup impact</div>' + lineupHtml +
-      '<div class="source-note" style="margin-top:12px">Per-game shot charts and game logs are on the Player Overview dashboard. This view focuses on quarters and lineups.</div>';
+      '<div class="modal-section-title">Shot chart — '+SEASON_LABEL[state.season]+'</div><div id="pmShots"><div class="muted">Loading shot locations…</div></div>';
+    loadShots(state.season, function(){
+      var box = $('#pmShots');
+      if (!box) return;
+      box.innerHTML = playerShotsHtml(teamKey, name) || '<div class="muted">No shot data for this team.</div>';
+      wireCourtTips(box);
+      var btn = $('#pmShotsOpen');
+      if (btn) btn.addEventListener('click', function(){
+        state.team = teamKey; $('#teamSel').value = teamKey;
+        state.sh.mode = 'team'; state.sh.side = 'off'; state.sh.game = ''; state.sh.player = btn.getAttribute('data-pid');
+        closeModal(); setView('shots'); renderShots();
+      });
+    });
     $$('.adv-chip', $('#modalContent')).forEach(function(c){
       c.addEventListener('mousemove', function(e){ showTip(e.clientX, e.clientY, c.getAttribute('data-tip')); });
       c.addEventListener('mouseleave', hideTip);
@@ -1086,6 +1103,7 @@
         '<div class="muted">'+l.min.toFixed(0)+' minutes together</div></div>';
     }
     $('#mmLineups').innerHTML = lu(bw.best,'good','Best unit') + lu(bw.worst,'bad','Weakest unit');
+    renderMatchupShots();
 
     /* style */
     var STYLE = [
@@ -1111,6 +1129,615 @@
         '<span class="num" style="color:'+netColor(v)+'">'+netFmt(v)+'</span></div>';
     }).join('') + '<div class="insight" style="margin-top:12px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><div><b>Read:</b> '+
       esc(tB.name)+' is strongest in Q'+(bestQ+1)+' ('+netFmt(mg[bestQ])+') and weakest in Q'+(worstQ+1)+' ('+netFmt(mg[worstQ])+').</div></div>';
+  }
+
+  /* ================= SHOT CHARTS ================= */
+  /* Shot locations come from ESPN's play-by-play (built by build_shot_data.py).
+     Coordinates are whole feet: x 0-50 across the court, y up the floor with the
+     rim near (25, 1). On the chart the basket is at the top and x=0 is on the left. */
+  var SHOTS = {};            // season -> prepared data, 'loading' or 'missing'
+  var SH_RIM_Y = 1, SH_BASE = 4.25;   // ESPN y of the rim; ESPN y + SH_BASE = feet from the baseline
+  var SH_BREAK = 9.83;       // feet from the baseline where the 3-point arc meets the corner lines
+  var SH_MIN_ZONE = 5;       // zones with fewer attempts are drawn gray
+  var SH_LOW_FILL = 'color-mix(in srgb, var(--ink-faint) 16%, var(--surface))';
+  var ZONES = [
+    { k:'rim', l:'At the rim',        g:'rim'   },
+    { k:'pnt', l:'Paint (non-rim)',   g:'paint' },
+    { k:'mdl', l:'Mid-range left',    g:'mid'   },
+    { k:'mdc', l:'Mid-range middle',  g:'mid'   },
+    { k:'mdr', l:'Mid-range right',   g:'mid'   },
+    { k:'c3l', l:'Corner 3 left',     g:'three' },
+    { k:'w3l', l:'Wing 3 left',       g:'three' },
+    { k:'t3',  l:'Top of the key 3',  g:'three' },
+    { k:'w3r', l:'Wing 3 right',      g:'three' },
+    { k:'c3r', l:'Corner 3 right',    g:'three' }
+  ];
+  var ZONE_BY_KEY = {}; ZONES.forEach(function(z){ ZONE_BY_KEY[z.k] = z; });
+  var SH_GROUPS = [
+    { g:'rim', l:'At the rim' }, { g:'paint', l:'Paint' }, { g:'mid', l:'Mid-range' }, { g:'three', l:'3PT' }
+  ];
+
+  function shotZone(x, y, pts){
+    var yb = y + SH_BASE, d = Math.sqrt((x-25)*(x-25) + (yb-5.25)*(yb-5.25));
+    if (pts === 3){
+      if (yb < SH_BREAK) return x < 25 ? 'c3l' : 'c3r';
+      return x < 19 ? 'w3l' : (x > 31 ? 'w3r' : 't3');
+    }
+    if (d <= 4) return 'rim';
+    if (x >= 19 && x <= 31 && yb <= 19) return 'pnt';
+    return x < 19 ? 'mdl' : (x > 31 ? 'mdr' : 'mdc');
+  }
+
+  function normName(n){
+    return String(n||'').normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase()
+      .replace(/-/g,' ').replace(/[^a-z ]/g,'').split(/\s+/).filter(function(w){ return w && ['jr','sr','ii','iii'].indexOf(w) === -1; }).join(' ');
+  }
+
+  function prepareShots(d){
+    d.gamesByTeam = {};
+    d.games.forEach(function(g, i){
+      (d.gamesByTeam[g.home] = d.gamesByTeam[g.home] || []).push(i);
+      (d.gamesByTeam[g.away] = d.gamesByTeam[g.away] || []).push(i);
+    });
+    Object.keys(d.gamesByTeam).forEach(function(t){
+      d.gamesByTeam[t].sort(function(a,b){ return d.games[a].date < d.games[b].date ? -1 : 1; });
+    });
+    d.shots.forEach(function(s){ s[11] = shotZone(s[3], s[4], s[6]); });
+    var confIds = {};
+    DATA.meta.conference_members.forEach(function(k){ if (d.espn_ids[k]) confIds[d.espn_ids[k]] = true; });
+    d.bw = zoneStats(d.shots.filter(function(s){ return confIds[s[1]]; }));
+    return d;
+  }
+
+  var _shWaiting = {};       // season -> callbacks to run once its file has loaded
+  function loadShots(season, done){
+    if (SHOTS[season] && SHOTS[season] !== 'loading'){ done(); return; }
+    (_shWaiting[season] = _shWaiting[season] || []).push(done);
+    if (SHOTS[season] === 'loading') return;
+    SHOTS[season] = 'loading';
+    fetch('data/shots_'+season+'.json').then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function(d){ SHOTS[season] = prepareShots(d); })
+      .catch(function(err){ console.error('shot data', err); SHOTS[season] = 'missing'; })
+      .then(function(){
+        var cbs = _shWaiting[season] || []; _shWaiting[season] = [];
+        if (state.season === season) cbs.forEach(function(cb){ cb(); });
+      });
+  }
+  function shotData(){ var d = SHOTS[state.season]; return (d && typeof d === 'object') ? d : null; }
+  function espnId(key){ var d = shotData(); return d ? d.espn_ids[key] || null : null; }
+
+  /* ---- stats ---- */
+  function zoneStats(list){
+    var st = { a:0, m:0, tpa:0, tpm:0, pts:0, astd:0, z:{}, g:{}, games:{} };
+    ZONES.forEach(function(z){ st.z[z.k] = { a:0, m:0 }; });
+    SH_GROUPS.forEach(function(g){ st.g[g.g] = { a:0, m:0 }; });
+    list.forEach(function(s){
+      var made = s[5] === 1, zk = s[11];
+      st.a++; st.games[s[0]] = true;
+      st.z[zk].a++; st.g[ZONE_BY_KEY[zk].g].a++;
+      if (s[6] === 3) st.tpa++;
+      if (made){
+        st.m++; st.pts += s[6]; st.z[zk].m++; st.g[ZONE_BY_KEY[zk].g].m++;
+        if (s[6] === 3) st.tpm++;
+        if (s[10]) st.astd++;
+      }
+    });
+    st.nGames = Object.keys(st.games).length;
+    return st;
+  }
+  function ratio(m, a){ return a ? m/a : null; }
+  function efgOf(st){ return st.a ? (st.m + 0.5*st.tpm)/st.a : null; }
+  function fmtPctOrDash(v){ return v == null ? '—' : (v*100).toFixed(1)+'%'; }
+
+  /* ---- which games and shots ---- */
+  function scopedGames(teamId, single){
+    var d = shotData(), all = (d.gamesByTeam[teamId] || []).slice();
+    if (single) return all.filter(function(gi){ return d.games[gi].id === single; });
+    var sc = state.sh.scope;
+    if (sc === 'conf') return all.filter(function(gi){ return d.games[gi].conf; });
+    if (sc === 'nonconf') return all.filter(function(gi){ return !d.games[gi].conf; });
+    if (sc === 'last10') return all.slice(-10);
+    if (sc === 'last5') return all.slice(-5);
+    return all;
+  }
+  function setOf(arr){ var o = {}; arr.forEach(function(v){ o[v] = true; }); return o; }
+  function teamShots(teamId, games, side, pid){
+    var d = shotData(), gs = setOf(games);
+    return d.shots.filter(function(s){
+      if (!gs[s[0]]) return false;
+      if (side === 'def') return s[1] !== teamId;
+      return s[1] === teamId && (!pid || s[2] === pid);
+    });
+  }
+  function teamPlayers(teamId, games){
+    var d = shotData(), gs = games ? setOf(games) : null, by = {};
+    d.shots.forEach(function(s){
+      if (s[1] !== teamId || !s[2] || (gs && !gs[s[0]])) return;
+      (by[s[2]] = by[s[2]] || []).push(s);
+    });
+    return Object.keys(by).map(function(pid){
+      var p = d.players[pid] || ['Unknown player', '', teamId];
+      return { pid:pid, name:p[0], jersey:p[1], shots:by[pid], st:zoneStats(by[pid]) };
+    }).sort(function(a,b){ return b.st.a - a.st.a; });
+  }
+  function oppName(teamId){ var d = shotData(), t = d.teams[teamId]; return t ? t.name : 'Opponent'; }
+  function gameLabel(gi, teamId){
+    var d = shotData(), g = d.games[gi], home = g.home === teamId;
+    var us = home ? g.hs : g.as, them = home ? g.as : g.hs;
+    var where = g.neutral ? 'vs' : (home ? 'vs' : '@');
+    var dt = new Date(g.date + 'T12:00:00');
+    return dt.toLocaleDateString('en-US', { month:'short', day:'numeric' }) + ' · ' + where + ' ' + oppName(home ? g.away : g.home) +
+      ' (' + (us > them ? 'W' : 'L') + ' ' + us + '-' + them + ')';
+  }
+
+  /* ---- the court ---- */
+  var _shUid = 0;
+  var SH_INSIDE = 'M33.3,0 L33.3,98.3 A221.46,221.46 0 1 0 466.7,98.3 L466.7,0 Z';
+  function zoneColor(st, base){
+    if (st.a < SH_MIN_ZONE || !base || !base.a) return SH_LOW_FILL;
+    var diff = (st.m/st.a - base.m/base.a) * 100;
+    var t = Math.max(-1, Math.min(1, diff/12));
+    var mix = Math.round(12 + Math.abs(t)*58);
+    return 'color-mix(in srgb, var(' + (t >= 0 ? '--good' : '--critical') + ') ' + mix + '%, var(--surface))';
+  }
+  function courtLines(){
+    var ln = 'fill="none" stroke="var(--chart-axis)" stroke-width="2"';
+    return '<g class="sh-lines">' +
+      '<rect x="1" y="1" width="498" height="468" ' + ln + '/>' +
+      '<rect x="190" y="0" width="120" height="190" ' + ln + '/>' +
+      '<path d="M190,190 A60,60 0 0 0 310,190" ' + ln + '/>' +
+      '<path d="M190,190 A60,60 0 0 1 310,190" ' + ln + ' stroke-dasharray="6 6"/>' +
+      '<path d="M210,52.5 A40,40 0 0 0 290,52.5" ' + ln + '/>' +
+      '<line x1="220" y1="40" x2="280" y2="40" stroke="var(--chart-axis)" stroke-width="3"/>' +
+      '<circle cx="250" cy="52.5" r="7.5" ' + ln + '/>' +
+      '<path d="M33.3,0 L33.3,98.3 A221.46,221.46 0 1 0 466.7,98.3 L466.7,0" ' + ln + '/>' +
+      '<path d="M190,470 A60,60 0 0 1 310,470" ' + ln + '/>' +
+    '</g>';
+  }
+  var ZONE_SHAPES = {
+    mdl: '<rect x="0" y="0" width="190" height="470" clip-path="url(#UID-in)"/>',
+    mdr: '<rect x="310" y="0" width="190" height="470" clip-path="url(#UID-in)"/>',
+    mdc: '<rect x="190" y="190" width="120" height="280" clip-path="url(#UID-in)"/>',
+    pnt: '<rect x="190" y="0" width="120" height="190"/>',
+    rim: '<circle cx="250" cy="52.5" r="40"/>',
+    c3l: '<rect x="0" y="0" width="33.3" height="98.3"/>',
+    c3r: '<rect x="466.7" y="0" width="33.3" height="98.3"/>',
+    w3l: '<rect x="0" y="98.3" width="190" height="371.7" clip-path="url(#UID-out)"/>',
+    w3r: '<rect x="310" y="98.3" width="190" height="371.7" clip-path="url(#UID-out)"/>',
+    t3:  '<rect x="190" y="0" width="120" height="470" clip-path="url(#UID-out)"/>'
+  };
+  var ZONE_LABEL_AT = { rim:[250,82], pnt:[250,150], mdl:[105,135], mdr:[395,135], mdc:[250,232],
+    c3l:[16.6,52], c3r:[483.4,52], w3l:[82,320], t3:[250,345], w3r:[418,320] };
+
+  function courtSvg(list, opts){
+    opts = opts || {};
+    var uid = 'sh' + (++_shUid), st = zoneStats(list), base = shotData().bw;
+    var defs = '<defs><clipPath id="'+uid+'-in"><path d="'+SH_INSIDE+'"/></clipPath>' +
+      '<clipPath id="'+uid+'-out"><path clip-rule="evenodd" d="M0,0H500V470H0Z '+SH_INSIDE+'"/></clipPath></defs>';
+    var body = '';
+    if (opts.style === 'dots'){
+      body += '<g opacity=".55">' + ZONES.map(function(z){
+        return ZONE_SHAPES[z.k].replace(/UID/g, uid).replace(/\/>$/, ' fill="var(--surface-2)" stroke="var(--chart-grid)" stroke-width="1"/>');
+      }).join('') + '</g>';
+      var d = shotData(), dots = '', offCourt = 0;
+      list.forEach(function(s, i){
+        var yb = s[4] + SH_BASE;
+        if (yb > 46.5){ offCourt++; return; }
+        var h = ((i * 2654435761) >>> 0);
+        var jx = ((h % 61) / 61 - 0.5) * 6, jy = (((h >>> 8) % 61) / 61 - 0.5) * 6;
+        var cx = (s[3]*10 + jx).toFixed(1), cy = (yb*10 + jy).toFixed(1);
+        var p = d.players[s[2]], g = d.games[s[0]];
+        var tipTxt = esc(p ? p[0] : 'Unknown') + ' · ' + (s[5] ? 'made' : 'missed') + ' ' + (s[6] === 3 ? '3' : '2') + ' · ' +
+          Math.round(Math.sqrt((s[3]-25)*(s[3]-25) + (s[4]-SH_RIM_Y)*(s[4]-SH_RIM_Y))) + ' ft · ' + g.date;
+        dots += s[5]
+          ? '<circle class="sh-dot" cx="'+cx+'" cy="'+cy+'" r="5.2" fill="var(--good)" fill-opacity=".75" stroke="var(--surface)" stroke-width=".8" data-tip="'+tipTxt+'"/>'
+          : '<path class="sh-dot" d="M'+(cx-4)+','+(cy-4)+'l8,8m0,-8l-8,8" stroke="var(--critical)" stroke-width="2" stroke-opacity=".7" data-tip="'+tipTxt+'"/>';
+      });
+      body += courtLines() + dots;
+      if (offCourt) body += '<text x="490" y="460" text-anchor="end" font-size="13" fill="var(--ink-faint)">+'+offCourt+' from beyond half court</text>';
+    } else {
+      body += ZONES.map(function(z){
+        var zs = st.z[z.k], b = base.z[z.k];
+        var tipTxt = '<b>'+z.l+'</b><br>'+zs.m+'/'+zs.a+' ('+fmtPctOrDash(ratio(zs.m, zs.a))+')' +
+          ' · Big West '+fmtPctOrDash(ratio(b.m, b.a))+'<br>'+(st.a ? Math.round(zs.a/st.a*100) : 0)+'% of shots';
+        return ZONE_SHAPES[z.k].replace(/UID/g, uid).replace(/\/>$/, ' class="sh-zone" fill="'+zoneColor(zs, b)+'" stroke="var(--surface)" stroke-width="2" data-tip="'+tipTxt+'"/>');
+      }).join('') + courtLines();
+      body += ZONES.map(function(z){
+        var zs = st.z[z.k], at = ZONE_LABEL_AT[z.k], corner = z.k.charAt(0) === 'c';
+        if (!zs.a) return '';
+        var big = corner ? 13 : 19, small = corner ? 10.5 : 12.5;
+        return '<g class="sh-zlabel" pointer-events="none">' +
+          '<text x="'+at[0]+'" y="'+at[1]+'" text-anchor="middle" font-size="'+big+'" font-weight="800" fill="var(--ink)">'+Math.round(zs.m/zs.a*100)+'%</text>' +
+          '<text x="'+at[0]+'" y="'+(at[1]+small+3)+'" text-anchor="middle" font-size="'+small+'" font-weight="600" fill="var(--ink-muted)">'+zs.m+'/'+zs.a+'</text></g>';
+      }).join('');
+    }
+    return '<svg class="sh-court" viewBox="0 0 500 470" role="img" aria-label="'+esc(opts.label || 'Shot chart')+'">' +
+      '<rect width="500" height="470" fill="var(--surface-2)"/>' + defs + body + '</svg>';
+  }
+  function courtLegend(style){
+    if (style === 'dots') return '<div class="legend sh-legend"><div class="legend-item"><svg width="12" height="12"><circle cx="6" cy="6" r="5" fill="var(--good)"/></svg>Made</div>' +
+      '<div class="legend-item"><svg width="12" height="12"><path d="M2,2l8,8m0,-8l-8,8" stroke="var(--critical)" stroke-width="2"/></svg>Missed</div>' +
+      '<div class="legend-item muted">Hover a shot for details</div></div>';
+    return '<div class="legend sh-legend"><div class="legend-item"><span class="sh-ramp"></span>Colder · Big West average · Hotter</div>' +
+      '<div class="legend-item"><span class="swatch" style="background:'+SH_LOW_FILL+'"></span>Under '+SH_MIN_ZONE+' attempts</div></div>';
+  }
+  function wireCourtTips(root){
+    $$('.sh-court', root).forEach(function(svg){
+      svg.addEventListener('mousemove', function(e){
+        var t = e.target.closest('[data-tip]');
+        if (t) showTip(e.clientX, e.clientY, t.getAttribute('data-tip')); else hideTip();
+      });
+      svg.addEventListener('mouseleave', hideTip);
+    });
+  }
+
+  /* ---- shared pieces ---- */
+  function shTiles(st, def){
+    var b = shotData().bw;
+    function cmp(v, bv, higher){
+      if (v == null || bv == null) return { tone:'flat', txt:'' };
+      if (def) higher = !higher;    // opponents shooting worse is the good outcome
+      var diff = (v - bv) * 100, better = higher ? diff > 0 : diff < 0;
+      return { tone: Math.abs(diff) < 1 ? 'flat' : (better ? 'up' : 'down'), txt:(diff >= 0 ? '+' : '') + diff.toFixed(1) + ' vs Big West' };
+    }
+    var rimShare = st.a ? st.g.rim.a/st.a : null, tpRate = st.a ? st.tpa/st.a : null;
+    var tiles = [
+      { lbl:'FGA', val:st.a, delta:st.nGames ? (st.a/st.nGames).toFixed(1)+' per game' : 'no shots', tone:'flat' },
+      { lbl:'FG%', val:fmtPctOrDash(ratio(st.m, st.a)), c:cmp(ratio(st.m, st.a), ratio(b.m, b.a), true) },
+      { lbl:'eFG%', val:fmtPctOrDash(efgOf(st)), c:cmp(efgOf(st), efgOf(b), true) },
+      { lbl:'Points / shot', val:st.a ? (st.pts/st.a).toFixed(2) : '—', delta:'Big West '+(b.a ? (b.pts/b.a).toFixed(2) : '—'), tone:'flat' },
+      { lbl:'Shots at the rim', val:fmtPctOrDash(rimShare), delta:'Big West '+fmtPctOrDash(b.a ? b.g.rim.a/b.a : null), tone:'flat' },
+      { lbl:'3PA rate', val:fmtPctOrDash(tpRate), delta:'Big West '+fmtPctOrDash(b.a ? b.tpa/b.a : null), tone:'flat' }
+    ];
+    return '<div class="tiles">' + tiles.map(function(t){
+      var tone = t.c ? t.c.tone : t.tone, delta = t.c ? t.c.txt : t.delta;
+      var arrow = tone === 'up' ? '▲' : (tone === 'down' ? '▼' : '·');
+      return '<div class="tile"><div class="eyebrow">'+t.lbl+'</div><div class="val">'+t.val+'</div><div class="delta '+tone+'">'+(delta ? arrow+' '+delta : '&nbsp;')+'</div></div>';
+    }).join('') + '</div>';
+  }
+  function zoneTable(st){
+    var b = shotData().bw;
+    return '<div class="table-wrap"><table class="sh-ztable"><thead><tr><th>Zone</th><th class="num">FGM-FGA</th><th class="num">FG%</th>' +
+      '<th class="num" title="Big West average FG% from this zone">Big West</th><th class="num">Share of shots</th></tr></thead><tbody>' +
+      ZONES.map(function(z){
+        var zs = st.z[z.k], bz = b.z[z.k], fg = ratio(zs.m, zs.a), bfg = ratio(bz.m, bz.a);
+        var diff = (fg != null && bfg != null && zs.a >= SH_MIN_ZONE) ? (fg - bfg) * 100 : null;
+        return '<tr><td><span class="sh-zdot" style="background:'+zoneColor(zs, bz)+'"></span>'+z.l+'</td>' +
+          '<td class="num">'+zs.m+'-'+zs.a+'</td>' +
+          '<td class="num"><b>'+fmtPctOrDash(fg)+'</b>'+(diff != null ? ' <small style="color:'+netColor(diff)+'">'+netFmt(diff)+'</small>' : '')+'</td>' +
+          '<td class="num muted">'+fmtPctOrDash(bfg)+'</td>' +
+          '<td class="num">'+(st.a ? (zs.a/st.a*100).toFixed(0)+'%' : '—')+' <small class="muted">('+(b.a ? (bz.a/b.a*100).toFixed(0) : '—')+'%)</small></td></tr>';
+      }).join('') + '</tbody></table></div>' +
+      '<div class="source-note">Share of shots in parentheses is the Big West average. Green and red FG% gaps are vs. the Big West from that zone; zones with under '+SH_MIN_ZONE+' attempts aren’t colored.</div>';
+  }
+  function groupCell(st, g){
+    var s = st.g[g];
+    return s.a ? s.m+'-'+s.a+' <small class="muted">'+Math.round(s.m/s.a*100)+'%</small>' : '<span class="muted">—</span>';
+  }
+  function shEmpty(msg){ return '<div class="card sh-empty">'+msg+'</div>'; }
+
+  /* ---- the view ---- */
+  function renderShots(){
+    var panel = $('#shPanel');
+    if (!panel) return;
+    $$('#shModeSeg button').forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-mode') === state.sh.mode); });
+    $$('#shStyleSeg button').forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-style') === state.sh.style); });
+    $('#shScope').value = state.sh.scope;
+    var raw = SHOTS[state.season];
+    if (!raw || raw === 'loading'){
+      panel.innerHTML = shEmpty('Loading shot locations…');
+      loadShots(state.season, renderShots);
+      return;
+    }
+    if (raw === 'missing'){
+      panel.innerHTML = shEmpty('<b>No shot data file for '+SEASON_LABEL[state.season]+'.</b> Run <code>python3 build_shot_data.py '+state.season+'</code> to download it.');
+      $('#shAboutBody').innerHTML = '';
+      return;
+    }
+    renderShotsAbout();
+    if (state.sh.mode === 'players') renderShotsPlayers(panel);
+    else if (state.sh.mode === 'teams') renderShotsTeams(panel);
+    else renderShotsTeam(panel);
+    wireCourtTips(panel);
+  }
+
+  function noEspnMsg(key){
+    return '<b>'+esc(teamLabel(key))+' has no shot locations.</b> ESPN only charts Division I games, so there is nothing to show for this team.';
+  }
+
+  function renderShotsTeam(panel){
+    var key = state.team, tid = espnId(key), sh = state.sh;
+    if (!tid){ panel.innerHTML = shEmpty(noEspnMsg(key)); return; }
+    var d = shotData();
+    var allGames = d.gamesByTeam[tid] || [];
+    if (sh.game && !allGames.some(function(gi){ return d.games[gi].id === sh.game; })) sh.game = '';
+    var games = scopedGames(tid, sh.game);
+    var players = teamPlayers(tid, games);
+    if (sh.player && !players.some(function(p){ return p.pid === sh.player; })) sh.player = '';
+    var def = sh.side === 'def';
+    var list = teamShots(tid, games, sh.side, def ? '' : sh.player);
+    var st = zoneStats(list);
+    var name = teamData(key).name;
+    var pl = !def && sh.player ? players.filter(function(p){ return p.pid === sh.player; })[0] : null;
+    var subject = def ? 'Opponents vs. ' + name : (pl ? pl.name : name);
+
+    var gameOpts = '<option value="">'+(state.sh.scope === 'all' ? 'Every game' : 'Every game in the filter')+' ('+scopedGames(tid, '').length+')</option>' +
+      allGames.slice().reverse().map(function(gi){
+        var g = d.games[gi];
+        return '<option value="'+g.id+'"'+(g.id === sh.game ? ' selected' : '')+'>'+esc(gameLabel(gi, tid))+'</option>';
+      }).join('');
+    var playerOpts = '<option value="">Whole team</option>' + players.map(function(p){
+      return '<option value="'+p.pid+'"'+(p.pid === sh.player ? ' selected' : '')+'>'+esc(p.name)+' ('+p.st.a+' FGA)</option>';
+    }).join('');
+
+    var html =
+      '<div class="card sh-head">' +
+        '<div class="seg" id="shSideSeg"><button data-side="off"'+(def?'':' class="active"')+'>'+esc(name)+' shots</button>' +
+        '<button data-side="def"'+(def?' class="active"':'')+'>Opponents’ shots</button></div>' +
+        '<div class="sh-pickers">' +
+          (def ? '' : '<label class="vslabel" for="shPlayer">Player</label><select id="shPlayer">'+playerOpts+'</select>') +
+          '<label class="vslabel" for="shGame">Game</label><select id="shGame">'+gameOpts+'</select>' +
+        '</div>' +
+      '</div>';
+    if (!list.length){
+      panel.innerHTML = html + shEmpty('No located shots for this selection.' + (games.length ? '' : ' This team has no games in this filter yet.'));
+      wireShotsTeam(); return;
+    }
+    html += shTiles(st, def) +
+      '<div class="sh-grid">' +
+        '<div class="card"><div class="card-title"><div class="card-title-copy"><h3>'+esc(subject)+'</h3>' +
+          '<div class="hint">'+st.a+' field goal attempts in '+st.nGames+' game'+(st.nGames === 1 ? '' : 's')+'. Basket at the top; left and right are as drawn.</div></div>'+courtLegend(sh.style)+'</div>' +
+          courtSvg(list, { style:sh.style, label:subject+' shot chart' }) + '</div>' +
+        '<div class="card"><div class="card-title"><div class="card-title-copy"><h3>By zone</h3><div class="hint">Makes and attempts from each zone, compared with the Big West average.</div></div></div>' +
+          zoneTable(st) + '</div>' +
+      '</div>';
+    html += def ? oppBreakdownCard(tid, games) : playerProfileCard(players, name);
+    panel.innerHTML = html;
+    wireShotsTeam();
+  }
+
+  function playerProfileCard(players, teamName){
+    return '<div class="card"><div class="card-title"><div class="card-title-copy"><h3>'+esc(teamName)+' player shot profiles</h3>' +
+      '<div class="hint">Where each player shoots from (makes-attempts and FG%). Click a player to see their own chart.</div></div></div>' +
+      '<div class="table-wrap"><table class="pl-table sh-ptable"><thead><tr><th>Player</th><th class="num">FGA</th><th class="num">FG%</th><th class="num">eFG%</th>' +
+      SH_GROUPS.map(function(g){ return '<th class="num">'+g.l+'</th>'; }).join('') + '<th class="num">3PA rate</th></tr></thead><tbody>' +
+      players.map(function(p){
+        var on = p.pid === state.sh.player;
+        return '<tr class="pl-row sh-prow'+(on?' sel':'')+'" tabindex="0" data-pid="'+p.pid+'"><td><b>'+esc(p.name)+'</b> <span class="jersey">#'+esc(p.jersey)+'</span></td>' +
+          '<td class="num">'+p.st.a+'</td><td class="num">'+fmtPctOrDash(ratio(p.st.m, p.st.a))+'</td><td class="num">'+fmtPctOrDash(efgOf(p.st))+'</td>' +
+          SH_GROUPS.map(function(g){ return '<td class="num">'+groupCell(p.st, g.g)+'</td>'; }).join('') +
+          '<td class="num">'+fmtPctOrDash(ratio(p.st.tpa, p.st.a))+'</td></tr>';
+      }).join('') + '</tbody></table></div>' +
+      '<div class="source-note">Players with very few attempts swing a lot; check FGA before reading a percentage.</div></div>';
+  }
+
+  function oppBreakdownCard(tid, games){
+    var d = shotData(), rows = games.map(function(gi){
+      var g = d.games[gi], st = zoneStats(teamShots(tid, [gi], 'def'));
+      return { gi:gi, st:st };
+    });
+    return '<div class="card"><div class="card-title"><div class="card-title-copy"><h3>Game by game: what opponents got</h3>' +
+      '<div class="hint">Opponent shooting in each game. Click a game to chart just that game.</div></div></div>' +
+      '<div class="table-wrap"><table class="pl-table sh-ptable"><thead><tr><th>Game</th><th class="num">FGA</th><th class="num">FG%</th><th class="num">eFG%</th>' +
+      SH_GROUPS.map(function(g){ return '<th class="num">'+g.l+'</th>'; }).join('') + '<th class="num">3PA rate</th></tr></thead><tbody>' +
+      rows.slice().reverse().map(function(r){
+        var g = d.games[r.gi];
+        return '<tr class="pl-row sh-grow" tabindex="0" data-game="'+g.id+'"><td>'+esc(gameLabel(r.gi, tid))+(g.located ? '' : ' <span class="pill tag">no locations</span>')+'</td>' +
+          '<td class="num">'+r.st.a+'</td><td class="num">'+fmtPctOrDash(ratio(r.st.m, r.st.a))+'</td><td class="num">'+fmtPctOrDash(efgOf(r.st))+'</td>' +
+          SH_GROUPS.map(function(x){ return '<td class="num">'+groupCell(r.st, x.g)+'</td>'; }).join('') +
+          '<td class="num">'+fmtPctOrDash(ratio(r.st.tpa, r.st.a))+'</td></tr>';
+      }).join('') + '</tbody></table></div></div>';
+  }
+
+  function wireShotsTeam(){
+    $$('#shSideSeg button').forEach(function(b){
+      b.addEventListener('click', function(){ state.sh.side = b.getAttribute('data-side'); renderShots(); });
+    });
+    var ps = $('#shPlayer'); if (ps) ps.addEventListener('change', function(){ state.sh.player = this.value; renderShots(); });
+    var gs = $('#shGame'); if (gs) gs.addEventListener('change', function(){ state.sh.game = this.value; renderShots(); });
+    $$('.sh-prow').forEach(function(row){
+      function pick(){ state.sh.player = state.sh.player === row.getAttribute('data-pid') ? '' : row.getAttribute('data-pid'); renderShots(); window.scrollTo({ top:0, behavior:'smooth' }); }
+      row.addEventListener('click', pick);
+      row.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); pick(); } });
+    });
+    $$('.sh-grow').forEach(function(row){
+      function pick(){ state.sh.game = row.getAttribute('data-game'); renderShots(); window.scrollTo({ top:0, behavior:'smooth' }); }
+      row.addEventListener('click', pick);
+      row.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); pick(); } });
+    });
+  }
+
+  /* ---- side-by-side comparisons ---- */
+  var SH_COMPARE = [
+    { sec:'Overall' },
+    { l:'Field goal attempts', v:function(s){ return s.a; }, fmt:function(v){ return String(v); }, neutral:true },
+    { l:'FGA per game', v:function(s){ return s.nGames ? s.a/s.nGames : null; }, fmt:function(v){ return v.toFixed(1); }, neutral:true },
+    { l:'FG%', v:function(s){ return ratio(s.m, s.a); }, pct:true, higher:true },
+    { l:'eFG%', v:efgOf, pct:true, higher:true },
+    { l:'Points per shot', v:function(s){ return s.a ? s.pts/s.a : null; }, fmt:function(v){ return v.toFixed(2); }, higher:true },
+    { sec:'Where the shots come from (share of attempts)' },
+    { l:'At the rim', v:function(s){ return ratio(s.g.rim.a, s.a); }, pct:true, neutral:true },
+    { l:'Paint (non-rim)', v:function(s){ return ratio(s.g.paint.a, s.a); }, pct:true, neutral:true },
+    { l:'Mid-range', v:function(s){ return ratio(s.g.mid.a, s.a); }, pct:true, neutral:true },
+    { l:'Threes', v:function(s){ return ratio(s.tpa, s.a); }, pct:true, neutral:true },
+    { l:'Corner threes', v:function(s){ return ratio(s.z.c3l.a + s.z.c3r.a, s.a); }, pct:true, neutral:true },
+    { sec:'How well they finish (FG% by area)' },
+    { l:'At the rim', v:function(s){ return ratio(s.g.rim.m, s.g.rim.a); }, pct:true, higher:true, n:function(s){ return s.g.rim.a; } },
+    { l:'Paint (non-rim)', v:function(s){ return ratio(s.g.paint.m, s.g.paint.a); }, pct:true, higher:true, n:function(s){ return s.g.paint.a; } },
+    { l:'Mid-range', v:function(s){ return ratio(s.g.mid.m, s.g.mid.a); }, pct:true, higher:true, n:function(s){ return s.g.mid.a; } },
+    { l:'3PT', v:function(s){ return ratio(s.tpm, s.tpa); }, pct:true, higher:true, n:function(s){ return s.tpa; } },
+    { l:'Corner 3', v:function(s){ return ratio(s.z.c3l.m + s.z.c3r.m, s.z.c3l.a + s.z.c3r.a); }, pct:true, higher:true, n:function(s){ return s.z.c3l.a + s.z.c3r.a; } },
+    { l:'Made shots assisted', v:function(s){ return ratio(s.astd, s.m); }, pct:true, neutral:true }
+  ];
+  function shCompareRows(sa, sb, flipBetter){
+    var wins = { a:0, b:0 };
+    var rows = SH_COMPARE.map(function(r){
+      if (r.sec) return '<div class="modal-section-title lc-sec">'+r.sec+'</div>';
+      var av = r.v(sa), bv = r.v(sb);
+      var fmt = r.fmt || function(v){ return (v*100).toFixed(1)+'%'; };
+      var max = Math.max(Math.abs(av||0), Math.abs(bv||0)) * 1.15 || 1;
+      var win = null, higher = flipBetter ? !r.higher : r.higher;
+      if (!r.neutral && av != null && bv != null && Math.abs(av - bv) > (r.pct ? 0.005 : 0.01)) win = (higher ? av > bv : av < bv) ? 'a' : 'b';
+      if (win) wins[win]++;
+      function val(v, s){ return v == null ? '<span class="muted">—</span>' : fmt(v) + (r.n ? ' <small class="muted">('+r.n(s)+')</small>' : ''); }
+      return '<div class="lc-row'+(win ? ' win-'+win : '')+'">' +
+        '<div class="lc-val a">'+val(av, sa)+'</div><div class="lc-track a"><i style="width:'+(Math.abs(av||0)/max*100).toFixed(1)+'%"></i></div>' +
+        '<div class="lc-label">'+r.l+'</div>' +
+        '<div class="lc-track b"><i style="width:'+(Math.abs(bv||0)/max*100).toFixed(1)+'%"></i></div><div class="lc-val b">'+val(bv, sb)+'</div></div>';
+    }).join('');
+    return { html:rows, wins:wins };
+  }
+  function shCompareLayout(o){
+    var cmp = shCompareRows(o.sa, o.sb, o.flip);
+    return '<div class="card lc-pick">' + o.pickA + '<div class="lc-mid"><span class="lc-vs">vs</span><button class="btn" id="shSwap" title="Swap A and B">⇆ Swap</button></div>' + o.pickB + '</div>' +
+      (o.extra || '') +
+      '<div class="lc-heads sh-heads">' +
+        '<div class="card lc-headcard lc-a"><div class="eyebrow"><span class="lc-dot"></span>'+esc(o.titleA)+'</div><div class="muted sh-headsub">'+o.subA+'</div>'+
+          (o.sa.a ? courtSvg(o.listA, { style:state.sh.style, label:o.titleA }) : '<div class="muted sh-none">No located shots.</div>')+'</div>' +
+        '<div class="card lc-headcard lc-b"><div class="eyebrow"><span class="lc-dot"></span>'+esc(o.titleB)+'</div><div class="muted sh-headsub">'+o.subB+'</div>'+
+          (o.sb.a ? courtSvg(o.listB, { style:state.sh.style, label:o.titleB }) : '<div class="muted sh-none">No located shots.</div>')+'</div>' +
+      '</div>' +
+      '<div class="sh-legend-row">'+courtLegend(state.sh.style)+'</div>' +
+      '<div class="card"><div class="card-title"><div class="card-title-copy"><h3>Head to head</h3>' +
+        '<div class="hint">The better side of each efficiency stat is highlighted. Shot-mix rows describe style, so neither side "wins" them. Numbers in parentheses are attempts.'+(o.flip ? ' On defense, lower opponent shooting is better.' : '')+'</div></div>' +
+        '<div class="lc-score"><span class="a">'+esc(o.tagA)+' <b>'+cmp.wins.a+'</b></span><span class="b">'+esc(o.tagB)+' <b>'+cmp.wins.b+'</b></span></div></div>' +
+        '<div class="lc-grid">'+cmp.html+'</div></div>';
+  }
+  function shTeamSelect(cls, side, selected){
+    return '<select class="'+cls+'" data-side="'+side+'" aria-label="Team '+side+'">'+teamOptions(selected)+'</select>';
+  }
+  function playerFirstTwo(teamId){ var ps = teamPlayers(teamId, scopedGames(teamId, '')); return ps; }
+
+  function renderShotsPlayers(panel){
+    var sh = state.sh;
+    ['A','B'].forEach(function(side){
+      var s = sh['p'+side];
+      if (!s.team || !seasonTeams()[s.team]) s.team = state.team;
+    });
+    var picks = {};
+    ['A','B'].forEach(function(side){
+      var s = sh['p'+side], tid = espnId(s.team);
+      var ps = tid ? playerFirstTwo(tid) : [];
+      if (!ps.some(function(p){ return p.pid === s.pid; })){
+        var taken = side === 'B' && sh.pA.team === s.team ? sh.pA.pid : null;
+        var first = ps.filter(function(p){ return p.pid !== taken; })[0];
+        s.pid = first ? first.pid : '';
+      }
+      picks[side] = { tid:tid, ps:ps, p:ps.filter(function(p){ return p.pid === s.pid; })[0] || null };
+    });
+    function picker(side){
+      var s = sh['p'+side], pk = picks[side];
+      return '<div class="lc-side lc-'+side.toLowerCase()+'"><div class="lc-sidehead"><span class="lc-dot"></span>Player '+side+'</div>' +
+        shTeamSelect('sh-pteam', side, s.team) +
+        '<select class="sh-pplayer" data-side="'+side+'" aria-label="Player '+side+'">' +
+        (pk.ps.length ? pk.ps.map(function(p){ return '<option value="'+p.pid+'"'+(p.pid === s.pid ? ' selected' : '')+'>'+esc(p.name)+' ('+p.st.a+' FGA)</option>'; }).join('')
+          : '<option value="">'+(pk.tid ? 'No players with shots' : 'No ESPN data (not D1)')+'</option>') +
+        '</select></div>';
+    }
+    function side(sd){
+      var pk = picks[sd], s = sh['p'+sd];
+      var list = pk.p ? teamShots(pk.tid, scopedGames(pk.tid, ''), 'off', pk.p.pid) : [];
+      return { list:list, st:zoneStats(list), title:pk.p ? pk.p.name : 'No player', sub:esc(teamData(s.team).name) + (pk.p ? ' · #'+esc(pk.p.jersey) : '') };
+    }
+    var A = side('A'), B = side('B');
+    panel.innerHTML = shCompareLayout({
+      pickA:picker('A'), pickB:picker('B'), listA:A.list, listB:B.list, sa:A.st, sb:B.st,
+      titleA:A.title, titleB:B.title, subA:A.sub + ' · ' + A.st.a + ' FGA', subB:B.sub + ' · ' + B.st.a + ' FGA',
+      tagA:A.title.split(' ').slice(-1)[0], tagB:B.title.split(' ').slice(-1)[0]
+    });
+    $$('.sh-pteam', panel).forEach(function(sel){
+      sel.addEventListener('change', function(){ sh['p'+sel.getAttribute('data-side')] = { team:sel.value, pid:'' }; renderShots(); });
+    });
+    $$('.sh-pplayer', panel).forEach(function(sel){
+      sel.addEventListener('change', function(){ sh['p'+sel.getAttribute('data-side')].pid = sel.value; renderShots(); });
+    });
+    $('#shSwap').addEventListener('click', function(){ var t = sh.pA; sh.pA = sh.pB; sh.pB = t; renderShots(); });
+  }
+
+  function renderShotsTeams(panel){
+    var sh = state.sh, st = seasonTeams();
+    if (!sh.tA || !st[sh.tA]) sh.tA = state.team;
+    if (!sh.tB || !st[sh.tB] || sh.tB === sh.tA){
+      var pick = confKeys().filter(function(k){ return k !== sh.tA; });
+      sh.tB = pick.indexOf('ucr') !== -1 ? 'ucr' : pick[0];
+    }
+    var def = sh.tSide === 'def';
+    function side(key){
+      var tid = espnId(key);
+      var list = tid ? teamShots(tid, scopedGames(tid, ''), sh.tSide) : [];
+      return { list:list, st:zoneStats(list), title:teamData(key).name + (def ? ' defense' : ''),
+        sub: tid ? (def ? 'Shots opponents took against them' : 'Their own shots') : 'No ESPN shot data (not Division I)' };
+    }
+    var A = side(sh.tA), B = side(sh.tB);
+    function picker(sd, key){
+      return '<div class="lc-side lc-'+sd.toLowerCase()+'"><div class="lc-sidehead"><span class="lc-dot"></span>Team '+sd+'</div>'+shTeamSelect('sh-tteam', sd, key)+'</div>';
+    }
+    panel.innerHTML = shCompareLayout({
+      pickA:picker('A', sh.tA), pickB:picker('B', sh.tB), listA:A.list, listB:B.list, sa:A.st, sb:B.st, flip:def,
+      extra:'<div class="sh-sidebar"><div class="seg" id="shTSideSeg"><button data-side="off"'+(def?'':' class="active"')+'>Offense: their shots</button>' +
+        '<button data-side="def"'+(def?' class="active"':'')+'>Defense: what opponents shot</button></div></div>',
+      titleA:A.title, titleB:B.title, subA:A.sub + ' · ' + A.st.a + ' FGA', subB:B.sub + ' · ' + B.st.a + ' FGA',
+      tagA:teamData(sh.tA).name, tagB:teamData(sh.tB).name
+    });
+    $$('.sh-tteam', panel).forEach(function(sel){
+      sel.addEventListener('change', function(){ sh['t'+sel.getAttribute('data-side')] = sel.value; renderShots(); });
+    });
+    $$('#shTSideSeg button').forEach(function(b){
+      b.addEventListener('click', function(){ sh.tSide = b.getAttribute('data-side'); renderShots(); });
+    });
+    $('#shSwap').addEventListener('click', function(){ var t = sh.tA; sh.tA = sh.tB; sh.tB = t; renderShots(); });
+  }
+
+  function renderShotsAbout(){
+    var d = shotData(), c = d.coverage;
+    var missing = c.games_without_locations.map(function(id){
+      var gi = d.games.map(function(g){ return g.id; }).indexOf(id), g = d.games[gi];
+      return '<li>'+esc(g.date)+' — '+esc(oppName(g.away))+' at '+esc(oppName(g.home))+'</li>';
+    }).join('');
+    $('#shAboutBody').innerHTML = '<ul>' +
+      '<li>Shot locations come from <b>ESPN’s play-by-play</b>, where the stat crew at each game charts every field goal attempt. Shooter, make or miss and 2 or 3 come from the same official play-by-play.</li>' +
+      '<li>Locations are rounded to the nearest foot and placed by hand during the game, so a shot can be a foot or two off. Each spot agrees with its 2-or-3 call for 99.9% of last season’s shots.</li>' +
+      '<li>Free throws are not included. Left and right are as drawn, with the basket at the top.</li>' +
+      '<li>The Big West average uses every shot taken by the 12 conference teams this season.</li>' +
+      '<li>'+c.games+' games and <b>'+c.shots_located.toLocaleString()+'</b> located shots for '+SEASON_LABEL[state.season]+'. Updated '+esc(d.meta.generated)+'. Refresh with <code>python3 build_shot_data.py '+state.season+'</code>.</li>' +
+      '</ul>' + (missing ? '<b>Games ESPN has no play-by-play for (left out):</b><ul>'+missing+'</ul>' : '');
+  }
+
+  /* ---- shot chart blocks used by other views ---- */
+  function renderMatchupShots(){
+    var box = $('#mmShots');
+    if (!box) return;
+    var raw = SHOTS[state.season];
+    if (!raw || raw === 'loading'){ box.innerHTML = '<div class="muted">Loading shot locations…</div>'; loadShots(state.season, renderMatchupShots); return; }
+    if (raw === 'missing'){ box.innerHTML = '<div class="muted">No shot data for this season.</div>'; return; }
+    var B = state.mmB, tid = espnId(B), name = teamData(B).name;
+    $('#mmShotsTitle').textContent = 'Where ' + name + ' shoots, and what it allows';
+    if (!tid){ box.innerHTML = '<div class="muted">'+noEspnMsg(B)+'</div>'; return; }
+    var games = scopedGames(tid, '');
+    var off = teamShots(tid, games, 'off'), def = teamShots(tid, games, 'def');
+    if (!off.length){ box.innerHTML = '<div class="muted">No located shots for '+esc(name)+' yet.</div>'; return; }
+    box.innerHTML = '<div class="sh-mini">' +
+      '<div><div class="eyebrow">'+esc(name)+' offense · '+off.length+' FGA</div>'+courtSvg(off, { style:'zones', label:name+' offense' })+'</div>' +
+      '<div><div class="eyebrow">Opponents vs. '+esc(name)+' · '+def.length+' FGA</div>'+courtSvg(def, { style:'zones', label:name+' defense' })+'</div>' +
+      '</div>' + courtLegend('zones');
+    wireCourtTips(box);
+  }
+
+  function playerShotsHtml(teamKey, name){
+    var d = shotData(), tid = espnId(teamKey);
+    if (!d || !tid) return '';
+    var target = normName(name);
+    var p = teamPlayers(tid, null).filter(function(x){ return normName(x.name) === target; })[0];
+    if (!p) return '<div class="muted">No located shots found for this player.</div>';
+    return '<div class="sh-modal"><div>'+courtSvg(p.shots, { style:'zones', label:name+' shot chart' })+'</div>' +
+      '<div><div class="modal-kpis three">' +
+        '<div class="tile"><div class="eyebrow">FGA</div><div class="val">'+p.st.a+'</div></div>' +
+        '<div class="tile"><div class="eyebrow">FG%</div><div class="val">'+fmtPctOrDash(ratio(p.st.m, p.st.a))+'</div></div>' +
+        '<div class="tile"><div class="eyebrow">eFG%</div><div class="val">'+fmtPctOrDash(efgOf(p.st))+'</div></div></div>' +
+        '<table class="pm-table"><tbody>' + SH_GROUPS.map(function(g){
+          return '<tr><td>'+g.l+'</td><td class="num">'+groupCell(p.st, g.g)+'</td><td class="num muted">'+(p.st.a ? Math.round(p.st.g[g.g].a/p.st.a*100) : 0)+'% of shots</td></tr>';
+        }).join('') + '</tbody></table>' +
+        '<button class="btn" id="pmShotsOpen" data-pid="'+p.pid+'">Open in Shot Charts</button></div></div>';
   }
 
   /* ---------------- Wiring ---------------- */
@@ -1146,11 +1773,20 @@
       state.team = this.value;
       state.lc.A = { team:state.team, id:null };
       state.gameSample = 'season';
+      state.sh.game = ''; state.sh.player = '';
+      state.sh.pA = { team:state.team, pid:'' }; state.sh.tA = state.team;
       populateGameSelector();
       renderAll();
     });
     $('#gameSel').addEventListener('change', function(){ state.gameSample = this.value; renderQuarterChart(); });
     $('#minSel').addEventListener('change', function(){ state.minLineupMinutes = +this.value; renderLineupTables(); });
+    $$('#shModeSeg button').forEach(function(btn){
+      btn.addEventListener('click', function(){ state.sh.mode = btn.getAttribute('data-mode'); renderShots(); });
+    });
+    $$('#shStyleSeg button').forEach(function(btn){
+      btn.addEventListener('click', function(){ state.sh.style = btn.getAttribute('data-style'); renderShots(); });
+    });
+    $('#shScope').addEventListener('change', function(){ state.sh.scope = this.value; state.sh.game = ''; renderShots(); });
     $('#lineupSearch').addEventListener('input', renderLineupTables);
 
     $$('#metricSeg button').forEach(function(btn){
