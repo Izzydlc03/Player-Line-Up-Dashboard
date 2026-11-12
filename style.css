@@ -131,9 +131,12 @@ nav.views{ display:flex; flex-direction:column; gap:2px; }
 .main{ min-width:0; display:flex; flex-direction:column; }
 .topbar{
   position:sticky; top:0; z-index:5; border-bottom:1px solid var(--navy);
-  padding:18px 28px; display:flex; align-items:flex-end; justify-content:space-between;
-  gap:20px; flex-wrap:wrap; background-color:white;
+  padding:18px 28px; display:flex; align-items:flex-start; justify-content:space-between;
+  gap:20px; flex-wrap:nowrap; background-color:white;
 }
+.topbar > div:first-child{ flex:1 1 0; min-width:0; }   /* title text wraps instead of pushing the dropdowns down */
+.topbar-controls{ flex:0 0 auto; margin-left:auto; flex-wrap:nowrap; }
+@media (max-width:1100px){ .topbar{ flex-wrap:wrap; } .topbar-controls{ flex-wrap:wrap; margin-left:0; } }
 .topbar h1{ font-size:21px; }
 .topbar-controls{ display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
 .vslabel{ font-size:11px; font-weight:700; color:var(--ink-faint); text-transform:uppercase; letter-spacing:.08em; }
@@ -576,7 +579,11 @@ body[data-view="matchup"] #teamSel, body[data-view="matchup"] label[for="teamSel
 .sh-head{ display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; padding:12px 16px; }
 .sh-pickers{ display:flex; align-items:center; gap:10px; flex-wrap:wrap; min-width:0; }
 .sh-pickers select{ max-width:300px; text-overflow:ellipsis; }
-.sh-grid{ display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:16px; align-items:start; }
+.sh-grid{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:16px; align-items:stretch; }
+.sh-zonecard{ display:flex; flex-direction:column; }
+.sh-zonecard > .table-wrap{ flex:1 1 auto; display:flex; }
+.sh-zonecard .sh-ztable{ height:100%; }
+.sh-zonecard .sh-ztable tbody tr{ height:calc(100% / 10); }
 @media (max-width:1100px){ .sh-grid{ grid-template-columns:1fr; } }
 .sh-court{ display:block; width:100%; max-width:560px; height:auto; margin:0 auto; border-radius:var(--radius-sm); }
 .sh-zone{ cursor:default; transition:filter .12s; }

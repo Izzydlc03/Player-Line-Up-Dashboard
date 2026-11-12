@@ -1327,7 +1327,26 @@
 
   /* ---- the court ---- */
   var _shUid = 0;
-  var SH_INSIDE = 'M33.3,0 L33.3,98.3 A221.46,221.46 0 1 0 466.7,98.3 L466.7,0 Z';
+  /* The half court, drawn to scale from NCAA measurements (10 px per foot, basket end at the top).
+     Every line and zone below is generated from these numbers so they cannot disagree:
+       court 50 ft wide x 47 ft (half of 94); basket centre 5.25 ft from the baseline;
+       lane 12 ft wide; free-throw line 19 ft from the baseline (15 ft from the backboard face,
+       which is 4 ft in); free-throw circle and centre circle 6 ft radius; backboard 6 ft wide;
+       rim 18 in across; 3-point arc 22 ft 1.75 in from the basket centre, with straight corner
+       lines 3 ft 4 in (21 ft 8 in from the centre) in from each sideline.
+     The arc meets the corner lines 9.83 ft from the baseline: 5.25 + sqrt(22.146^2 - 21.667^2). */
+  var CT = { px:10, w:50, h:47, rimY:5.25, lane:12, ft:19, circle:6, bbY:4, bbW:6, rimR:0.75,
+             arc:22.146, corner:21.667, rimZone:4 };
+  CT.W = CT.w*CT.px; CT.H = CT.h*CT.px;
+  CT.cx = CT.W/2; CT.rimPy = CT.rimY*CT.px;
+  CT.laneL = CT.cx - CT.lane/2*CT.px; CT.laneR = CT.cx + CT.lane/2*CT.px; CT.ftPy = CT.ft*CT.px;
+  CT.arcPr = CT.arc*CT.px;
+  CT.cornerL = CT.cx - CT.corner*CT.px; CT.cornerR = CT.cx + CT.corner*CT.px;
+  CT.breakPy = (CT.rimY + Math.sqrt(CT.arc*CT.arc - CT.corner*CT.corner))*CT.px;
+  function f1(v){ return +v.toFixed(2); }
+  // the 3-point line, left corner line down, around the arc through its top, up the right corner line
+  var SH_ARC = 'M'+f1(CT.cornerL)+',0 L'+f1(CT.cornerL)+','+f1(CT.breakPy)+' A'+f1(CT.arcPr)+','+f1(CT.arcPr)+' 0 0 0 '+f1(CT.cornerR)+','+f1(CT.breakPy)+' L'+f1(CT.cornerR)+',0';
+  var SH_INSIDE = SH_ARC + ' Z';     // the area inside the 3-point line, for clipping zones
   function zoneColor(st, base){
     if (st.a < SH_MIN_ZONE || !base || !base.a) return SH_LOW_FILL;
     var diff = (st.m/st.a - base.m/base.a) * 100;
@@ -1337,41 +1356,45 @@
   }
   function courtLines(){
     var ln = 'fill="none" stroke="var(--chart-axis)" stroke-width="2"';
+    var c = CT, r6 = c.circle*c.px, bb = c.bbY*c.px, hw = c.bbW/2*c.px;
     return '<g class="sh-lines">' +
-      '<rect x="1" y="1" width="498" height="468" ' + ln + '/>' +
-      '<rect x="190" y="0" width="120" height="190" ' + ln + '/>' +
-      '<path d="M190,190 A60,60 0 0 0 310,190" ' + ln + '/>' +
-      '<path d="M190,190 A60,60 0 0 1 310,190" ' + ln + ' stroke-dasharray="6 6"/>' +
-      '<path d="M210,52.5 A40,40 0 0 0 290,52.5" ' + ln + '/>' +
-      '<line x1="220" y1="40" x2="280" y2="40" stroke="var(--chart-axis)" stroke-width="3"/>' +
-      '<circle cx="250" cy="52.5" r="7.5" ' + ln + '/>' +
-      '<path d="M33.3,0 L33.3,98.3 A221.46,221.46 0 1 0 466.7,98.3 L466.7,0" ' + ln + '/>' +
-      '<path d="M190,470 A60,60 0 0 1 310,470" ' + ln + '/>' +
+      '<rect x="1" y="1" width="'+(c.W-2)+'" height="'+(c.H-2)+'" '+ln+'/>' +                                  // baseline, sidelines, half-court line
+      '<rect x="'+c.laneL+'" y="0" width="'+(c.laneR-c.laneL)+'" height="'+c.ftPy+'" '+ln+'/>' +              // lane
+      '<path d="M'+c.laneL+','+c.ftPy+' A'+r6+','+r6+' 0 0 0 '+c.laneR+','+c.ftPy+'" '+ln+'/>' +              // free-throw circle, outer half
+      '<path d="M'+c.laneL+','+c.ftPy+' A'+r6+','+r6+' 0 0 1 '+c.laneR+','+c.ftPy+'" '+ln+' stroke-dasharray="6 6"/>' + // inner half (dashed)
+      '<path d="'+SH_ARC+'" '+ln+'/>' +                                                                      // 3-point line
+      '<path d="M'+f1(c.cx-c.rimZone*c.px)+','+c.rimPy+' A'+c.rimZone*c.px+','+c.rimZone*c.px+' 0 0 0 '+f1(c.cx+c.rimZone*c.px)+','+c.rimPy+'" fill="none" stroke="var(--chart-axis)" stroke-width="1.4" stroke-dasharray="3 4" opacity=".75"/>' + // 4 ft rim zone
+      '<line x1="'+(c.cx-hw)+'" y1="'+bb+'" x2="'+(c.cx+hw)+'" y2="'+bb+'" stroke="var(--chart-axis)" stroke-width="3"/>' + // backboard
+      '<line x1="'+c.cx+'" y1="'+bb+'" x2="'+c.cx+'" y2="'+(c.rimPy-c.rimR*c.px)+'" stroke="var(--chart-axis)" stroke-width="2"/>' +
+      '<circle cx="'+c.cx+'" cy="'+c.rimPy+'" r="'+c.rimR*c.px+'" '+ln+'/>' +                                  // rim
+      '<path d="M'+(c.cx-r6)+','+c.H+' A'+r6+','+r6+' 0 0 1 '+(c.cx+r6)+','+c.H+'" '+ln+'/>' +                // centre circle (half)
     '</g>';
   }
   var ZONE_SHAPES = {
-    mdl: '<rect x="0" y="0" width="190" height="470" clip-path="url(#UID-in)"/>',
-    mdr: '<rect x="310" y="0" width="190" height="470" clip-path="url(#UID-in)"/>',
-    mdc: '<rect x="190" y="190" width="120" height="280" clip-path="url(#UID-in)"/>',
-    pnt: '<rect x="190" y="0" width="120" height="190"/>',
-    rim: '<circle cx="250" cy="52.5" r="40"/>',
-    c3l: '<rect x="0" y="0" width="33.3" height="98.3"/>',
-    c3r: '<rect x="466.7" y="0" width="33.3" height="98.3"/>',
-    w3l: '<rect x="0" y="98.3" width="190" height="371.7" clip-path="url(#UID-out)"/>',
-    w3r: '<rect x="310" y="98.3" width="190" height="371.7" clip-path="url(#UID-out)"/>',
-    t3:  '<rect x="190" y="0" width="120" height="470" clip-path="url(#UID-out)"/>'
+    mdl: '<rect x="0" y="0" width="'+CT.laneL+'" height="'+CT.H+'" clip-path="url(#UID-in)"/>',
+    mdr: '<rect x="'+CT.laneR+'" y="0" width="'+(CT.W-CT.laneR)+'" height="'+CT.H+'" clip-path="url(#UID-in)"/>',
+    mdc: '<rect x="'+CT.laneL+'" y="'+CT.ftPy+'" width="'+(CT.laneR-CT.laneL)+'" height="'+(CT.H-CT.ftPy)+'" clip-path="url(#UID-in)"/>',
+    pnt: '<rect x="'+CT.laneL+'" y="0" width="'+(CT.laneR-CT.laneL)+'" height="'+CT.ftPy+'"/>',
+    rim: '<circle cx="'+CT.cx+'" cy="'+CT.rimPy+'" r="'+CT.rimZone*CT.px+'"/>',
+    c3l: '<rect x="0" y="0" width="'+f1(CT.cornerL)+'" height="'+f1(CT.breakPy)+'"/>',
+    c3r: '<rect x="'+f1(CT.cornerR)+'" y="0" width="'+f1(CT.W-CT.cornerR)+'" height="'+f1(CT.breakPy)+'"/>',
+    w3l: '<rect x="0" y="'+f1(CT.breakPy)+'" width="'+CT.laneL+'" height="'+f1(CT.H-CT.breakPy)+'" clip-path="url(#UID-out)"/>',
+    w3r: '<rect x="'+CT.laneR+'" y="'+f1(CT.breakPy)+'" width="'+(CT.W-CT.laneR)+'" height="'+f1(CT.H-CT.breakPy)+'" clip-path="url(#UID-out)"/>',
+    t3:  '<rect x="'+CT.laneL+'" y="0" width="'+(CT.laneR-CT.laneL)+'" height="'+CT.H+'" clip-path="url(#UID-out)"/>'
   };
-  var ZONE_LABEL_AT = { rim:[250,82], pnt:[250,150], mdl:[105,135], mdr:[395,135], mdc:[250,232],
-    c3l:[16.6,52], c3r:[483.4,52], w3l:[82,320], t3:[250,345], w3r:[418,320] };
+  // the rim zone sits inside the lane, so it is drawn last or the lane would paint over it
+  var ZONE_DRAW_ORDER = ['pnt','mdl','mdc','mdr','c3l','c3r','w3l','t3','w3r','rim'];
+  var ZONE_LABEL_AT = { rim:[250,72], pnt:[250,162], mdl:[110,150], mdr:[390,150], mdc:[250,232],
+    c3l:[16.6,52], c3r:[483.4,52], w3l:[82,330], t3:[250,350], w3r:[418,330] };
 
   function courtSvg(list, opts){
     opts = opts || {};
     var uid = 'sh' + (++_shUid), st = zoneStats(list), base = shotData().bw;
     var defs = '<defs><clipPath id="'+uid+'-in"><path d="'+SH_INSIDE+'"/></clipPath>' +
-      '<clipPath id="'+uid+'-out"><path clip-rule="evenodd" d="M0,0H500V470H0Z '+SH_INSIDE+'"/></clipPath></defs>';
+      '<clipPath id="'+uid+'-out"><path clip-rule="evenodd" d="M0,0H'+CT.W+'V'+CT.H+'H0Z '+SH_INSIDE+'"/></clipPath></defs>';
     var body = '';
     if (opts.style === 'dots'){
-      body += '<g opacity=".55">' + ZONES.map(function(z){
+      body += '<g opacity=".55">' + ZONE_DRAW_ORDER.map(function(k){ return ZONE_BY_KEY[k]; }).map(function(z){
         return ZONE_SHAPES[z.k].replace(/UID/g, uid).replace(/\/>$/, ' fill="var(--surface-2)" stroke="var(--chart-grid)" stroke-width="1"/>');
       }).join('') + '</g>';
       var d = shotData(), dots = '', offCourt = 0;
@@ -1391,7 +1414,7 @@
       body += courtLines() + dots;
       if (offCourt) body += '<text x="490" y="460" text-anchor="end" font-size="13" fill="var(--ink-faint)">+'+offCourt+' from beyond half court</text>';
     } else {
-      body += ZONES.map(function(z){
+      body += ZONE_DRAW_ORDER.map(function(k){ return ZONE_BY_KEY[k]; }).map(function(z){
         var zs = st.z[z.k], b = base.z[z.k];
         var tipTxt = '<b>'+z.l+'</b><br>'+zs.m+'/'+zs.a+' ('+fmtPctOrDash(ratio(zs.m, zs.a))+')' +
           ' · Big West '+fmtPctOrDash(ratio(b.m, b.a))+'<br>'+(st.a ? Math.round(zs.a/st.a*100) : 0)+'% of shots';
@@ -1406,8 +1429,8 @@
           '<text x="'+at[0]+'" y="'+(at[1]+small+3)+'" text-anchor="middle" font-size="'+small+'" font-weight="600" fill="var(--ink-muted)">'+zs.m+'/'+zs.a+'</text></g>';
       }).join('');
     }
-    return '<svg class="sh-court" viewBox="0 0 500 470" role="img" aria-label="'+esc(opts.label || 'Shot chart')+'">' +
-      '<rect width="500" height="470" fill="var(--surface-2)"/>' + defs + body + '</svg>';
+    return '<svg class="sh-court" viewBox="0 0 '+CT.W+' '+CT.H+'" role="img" aria-label="'+esc(opts.label || 'Shot chart')+'">' +
+      '<rect width="'+CT.W+'" height="'+CT.H+'" fill="var(--surface-2)"/>' + defs + body + '</svg>';
   }
   function courtLegend(style){
     if (style === 'dots') return '<div class="legend sh-legend"><div class="legend-item"><svg width="12" height="12"><circle cx="6" cy="6" r="5" fill="var(--good)"/></svg>Made</div>' +
@@ -1540,10 +1563,10 @@
     }
     html += shTiles(st, def) +
       '<div class="sh-grid">' +
-        '<div class="card"><div class="card-title"><div class="card-title-copy"><h3>'+esc(subject)+'</h3>' +
+        '<div class="card sh-courtcard"><div class="card-title"><div class="card-title-copy"><h3>'+esc(subject)+'</h3>' +
           '<div class="hint">'+st.a+' field goal attempts in '+st.nGames+' game'+(st.nGames === 1 ? '' : 's')+'. Basket at the top; left and right are as drawn.</div></div>'+courtLegend(sh.style)+'</div>' +
           courtSvg(list, { style:sh.style, label:subject+' shot chart' }) + '</div>' +
-        '<div class="card"><div class="card-title"><div class="card-title-copy"><h3>By zone</h3><div class="hint">Makes and attempts from each zone, compared with the Big West average.</div></div></div>' +
+        '<div class="card sh-zonecard"><div class="card-title"><div class="card-title-copy"><h3>By zone</h3><div class="hint">Makes and attempts from each zone, compared with the Big West average.</div></div></div>' +
           zoneTable(st) + '</div>' +
       '</div>';
     html += def ? oppBreakdownCard(tid, games) : playerProfileCard(players, name);
