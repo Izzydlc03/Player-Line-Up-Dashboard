@@ -653,3 +653,1302 @@ game_id,team,jersey,player,started,min,fg_m,fg_a,fg_pct,3p_m,3p_a,3p_pct,ft_m,ft
 2026-11-10_northern_arizona_uc_irvine,Northern Arizona,11,"Smith, Aaliyah",False,31,4,10,0.4,4,6,0.667,7,8,0.875,0,3,3,4,6,4,0,2,19
 2026-11-10_northern_arizona_uc_irvine,Northern Arizona,24,"Silas, Micayla",False,8,0,2,0,0,1,0,0,0,,0,2,2,1,0,0,0,0,0
 2026-11-10_northern_arizona_uc_irvine,Northern Arizona,TM,TEAM,False,0,0,0,,0,0,,0,0,,3,3,6,0,0,0,0,0,0
+2026-11-11_cal_poly_seattle_u,Seattle U,55,"Jones, Cristina",True,27,5,11,0.455,0,1,0,1,6,0.167,3,4,7,5,1,3,0,5,11
+2026-11-11_cal_poly_seattle_u,Seattle U,21,"Nenadic, Milana",True,2,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-11_cal_poly_seattle_u,Seattle U,4,"Buzzard, Sophie",True,34,0,5,0,0,2,0,1,2,0.5,0,1,1,2,2,1,1,2,1
+2026-11-11_cal_poly_seattle_u,Seattle U,22,"Neale, Alanna",True,30,6,10,0.6,4,5,0.8,1,3,0.333,1,0,1,4,0,5,1,0,17
+2026-11-11_cal_poly_seattle_u,Seattle U,3,"Sellers, Erin",True,8,0,2,0,0,1,0,0,0,,0,1,1,2,0,2,0,2,0
+2026-11-11_cal_poly_seattle_u,Seattle U,6,"Ferrero, Gabriela Escorial",False,19,2,5,0.4,0,0,,0,1,0,3,3,6,2,1,1,1,0,4
+2026-11-11_cal_poly_seattle_u,Seattle U,8,"Powers, Nari",False,4,0,0,,0,0,,0,0,,0,0,0,1,0,0,0,0,0
+2026-11-11_cal_poly_seattle_u,Seattle U,10,"Fraser, Claire",False,34,3,7,0.429,3,6,0.5,2,2,1,1,3,4,4,2,4,0,0,11
+2026-11-11_cal_poly_seattle_u,Seattle U,2,"Biddle, Lindsay",False,2,0,1,0,0,1,0,0,1,0,1,0,1,0,0,0,0,0,0
+2026-11-11_cal_poly_seattle_u,Seattle U,5,"Mogel, Dylan",False,12,0,0,,0,0,,0,0,,0,1,1,0,1,0,0,1,0
+2026-11-11_cal_poly_seattle_u,Seattle U,0,"Duchemin, Shelley",False,28,3,9,0.333,1,4,0.25,4,4,1,1,3,4,5,3,4,1,2,11
+2026-11-11_cal_poly_seattle_u,Seattle U,TM,TEAM,False,0,0,0,,0,0,,0,0,,4,5,9,0,0,0,0,0,0
+2026-11-11_cal_poly_seattle_u,Cal Poly,23,"Ulmer, Dessi",True,20,5,6,0.833,0,1,0,0,0,,0,3,3,5,0,1,0,1,10
+2026-11-11_cal_poly_seattle_u,Cal Poly,4,"Tauro, Maddy",True,27,4,7,0.571,1,1,1,2,6,0.333,1,1,2,4,3,1,0,3,11
+2026-11-11_cal_poly_seattle_u,Cal Poly,5,"Robinson, Gabby",True,37,1,2,0.5,0,0,,2,2,1,0,5,5,2,2,3,0,1,4
+2026-11-11_cal_poly_seattle_u,Cal Poly,1,"Lee, Sumer",True,34,5,11,0.455,2,3,0.667,0,2,0,1,2,3,4,4,4,0,0,12
+2026-11-11_cal_poly_seattle_u,Cal Poly,24,"Butcher, Madison",True,34,5,12,0.417,5,9,0.556,1,2,0.5,1,3,4,3,0,4,0,0,16
+2026-11-11_cal_poly_seattle_u,Cal Poly,47,"Knapp, Avery",False,17,1,4,0.25,0,0,,2,2,1,0,3,3,1,1,1,0,1,4
+2026-11-11_cal_poly_seattle_u,Cal Poly,0,"Seipler, Ysabella Von",False,16,0,3,0,0,2,0,0,0,,1,1,2,1,2,2,0,0,0
+2026-11-11_cal_poly_seattle_u,Cal Poly,3,"Skrzyniarz, Ella",False,1,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-11_cal_poly_seattle_u,Cal Poly,2,"Alexander, Mecca",False,14,0,2,0,0,2,0,0,0,,0,1,1,1,2,2,0,1,0
+2026-11-11_cal_poly_seattle_u,Cal Poly,TM,TEAM,False,0,0,0,,0,0,,0,0,,4,4,8,0,0,1,0,0,0
+2026-11-12_buffalo_sacramento_st,Sacramento St.,24,"Cotton, Jenessa",True,17,3,8,0.375,0,0,,0,0,,1,2,3,4,0,1,0,1,6
+2026-11-12_buffalo_sacramento_st,Sacramento St.,5,"Abiara, Elizabeth",True,31,5,10,0.5,0,0,,1,5,0.2,4,4,8,1,1,0,1,1,11
+2026-11-12_buffalo_sacramento_st,Sacramento St.,31,"Savic, Jelena",True,29,2,7,0.286,1,3,0.333,2,2,1,0,1,1,1,0,2,0,2,7
+2026-11-12_buffalo_sacramento_st,Sacramento St.,23,"Akridge, Koko",True,31,6,16,0.375,1,7,0.143,8,12,0.667,0,3,3,2,6,2,1,2,21
+2026-11-12_buffalo_sacramento_st,Sacramento St.,2,"Picton, Natalie",True,37,6,12,0.5,3,5,0.6,0,0,,0,2,2,5,3,3,0,1,15
+2026-11-12_buffalo_sacramento_st,Sacramento St.,10,"Paananen, Pinja",False,13,0,1,0,0,1,0,0,0,,0,0,0,1,1,0,0,0,0
+2026-11-12_buffalo_sacramento_st,Sacramento St.,35,"Hess, Alexis",False,9,0,3,0,0,2,0,0,0,,0,0,0,2,0,1,0,0,0
+2026-11-12_buffalo_sacramento_st,Sacramento St.,12,"Lual, Ajong",False,5,0,2,0,0,0,,0,2,0,2,0,2,0,0,0,1,0,0
+2026-11-12_buffalo_sacramento_st,Sacramento St.,20,"Magot, Achol",False,3,0,1,0,0,0,,0,0,,1,2,3,1,0,3,0,0,0
+2026-11-12_buffalo_sacramento_st,Sacramento St.,8,"Mandaquit, Jaety",False,4,0,0,,0,0,,0,0,,0,0,0,1,0,0,0,0,0
+2026-11-12_buffalo_sacramento_st,Sacramento St.,14,"Fa'i, Tali",False,21,0,3,0,0,0,,0,0,,2,3,5,5,1,0,0,1,0
+2026-11-12_buffalo_sacramento_st,Sacramento St.,TM,TEAM,False,0,0,0,,0,0,,0,0,,6,2,8,0,0,3,0,0,0
+2026-11-12_buffalo_sacramento_st,Buffalo,24,"Lucas, Meg",True,38,9,11,0.818,0,0,,2,5,0.4,1,8,9,3,1,1,0,1,20
+2026-11-12_buffalo_sacramento_st,Buffalo,21,"Jackson, Diann",True,30,3,5,0.6,0,1,0,2,4,0.5,1,5,6,2,2,3,1,0,8
+2026-11-12_buffalo_sacramento_st,Buffalo,0,"LaMonica, Ava",True,37,5,12,0.417,0,3,0,8,10,0.8,1,1,2,0,3,4,0,1,18
+2026-11-12_buffalo_sacramento_st,Buffalo,1,"Wilson, Asia",True,33,3,7,0.429,1,2,0.5,1,2,0.5,0,2,2,2,1,4,0,0,8
+2026-11-12_buffalo_sacramento_st,Buffalo,13,"Corry, Ella",True,21,1,5,0.2,1,3,0.333,2,4,0.5,3,3,6,4,0,1,0,0,5
+2026-11-12_buffalo_sacramento_st,Buffalo,42,"Soetan, Oyinkansola",False,3,0,0,,0,0,,2,2,1,0,1,1,4,0,1,0,0,2
+2026-11-12_buffalo_sacramento_st,Buffalo,22,"Marshall, Jadeah",False,3,0,0,,0,0,,2,2,1,0,0,0,0,0,0,0,0,2
+2026-11-12_buffalo_sacramento_st,Buffalo,35,"Hearne, Layla",False,2,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-12_buffalo_sacramento_st,Buffalo,23,"Wickstrom, Ella",False,28,1,5,0.2,0,3,0,2,2,1,0,4,4,2,5,2,1,1,4
+2026-11-12_buffalo_sacramento_st,Buffalo,12,"Young, Briana",False,5,0,0,,0,0,,0,0,,0,1,1,3,0,2,0,1,0
+2026-11-12_buffalo_sacramento_st,Buffalo,TM,TEAM,False,0,0,0,,0,0,,0,0,,2,5,7,0,0,0,0,0,0
+2026-11-12_uc_davis_cal_st_fullerton,Cal St. Fullerton,23,"Maxwell, Talia",True,14,0,0,,0,0,,1,4,0.25,0,4,4,0,0,0,2,1,1
+2026-11-12_uc_davis_cal_st_fullerton,Cal St. Fullerton,10,"Swindle, Dylan",True,31,4,12,0.333,3,8,0.375,4,4,1,3,5,8,2,3,4,0,1,15
+2026-11-12_uc_davis_cal_st_fullerton,Cal St. Fullerton,5,"Sutisna, Maxine",True,22,2,10,0.2,0,3,0,1,2,0.5,0,2,2,2,2,1,0,0,5
+2026-11-12_uc_davis_cal_st_fullerton,Cal St. Fullerton,4,"Falsdottir, Jana",True,34,5,10,0.5,3,7,0.429,1,1,1,3,2,5,2,0,0,0,2,14
+2026-11-12_uc_davis_cal_st_fullerton,Cal St. Fullerton,24,"Aragon, Juliana",True,34,5,13,0.385,4,7,0.571,2,3,0.667,0,1,1,2,2,4,0,0,16
+2026-11-12_uc_davis_cal_st_fullerton,Cal St. Fullerton,3,"Ffrench, Shadel",False,10,0,2,0,0,0,,0,0,,1,1,2,0,0,0,1,0,0
+2026-11-12_uc_davis_cal_st_fullerton,Cal St. Fullerton,0,"Hawkins, Jennifer",False,4,0,1,0,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-12_uc_davis_cal_st_fullerton,Cal St. Fullerton,33,"Wilcox, Anasia",False,12,0,1,0,0,0,,1,2,0.5,1,1,2,2,0,1,0,0,1
+2026-11-12_uc_davis_cal_st_fullerton,Cal St. Fullerton,22,"Carranza, Bernadette",False,6,0,2,0,0,1,0,0,0,,0,1,1,0,1,0,0,0,0
+2026-11-12_uc_davis_cal_st_fullerton,Cal St. Fullerton,2,"Cassell, Ashari",False,14,0,5,0,0,2,0,0,0,,1,0,1,5,1,2,0,1,0
+2026-11-12_uc_davis_cal_st_fullerton,Cal St. Fullerton,1,"Moon, Mimi",False,19,0,3,0,0,2,0,0,0,,1,1,2,0,3,2,0,0,0
+2026-11-12_uc_davis_cal_st_fullerton,Cal St. Fullerton,TM,TEAM,False,0,0,0,,0,0,,0,0,,3,2,5,0,0,1,0,0,0
+2026-11-12_uc_davis_cal_st_fullerton,UC Davis,2,"Forsline, Marta",True,24,4,12,0.333,1,3,0.333,0,0,,1,3,4,2,1,0,1,3,9
+2026-11-12_uc_davis_cal_st_fullerton,UC Davis,10,"Young, Tegan",True,20,4,7,0.571,0,2,0,3,4,0.75,1,1,2,0,1,1,0,1,11
+2026-11-12_uc_davis_cal_st_fullerton,UC Davis,23,"Lentfer, Sophie",True,21,6,7,0.857,1,1,1,0,0,,4,3,7,1,1,0,0,1,13
+2026-11-12_uc_davis_cal_st_fullerton,UC Davis,4,"Ziaka, Angeliki",True,24,2,6,0.333,0,1,0,2,2,1,2,4,6,4,1,3,0,2,6
+2026-11-12_uc_davis_cal_st_fullerton,UC Davis,9,"Sussex, Avery",True,28,4,8,0.5,3,5,0.6,2,2,1,0,3,3,0,5,0,0,2,13
+2026-11-12_uc_davis_cal_st_fullerton,UC Davis,7,"Hicks, Taylor",False,11,1,3,0.333,0,0,,0,0,,1,1,2,1,0,0,0,1,2
+2026-11-12_uc_davis_cal_st_fullerton,UC Davis,28,"Ensoll, Holly",False,9,3,4,0.75,0,0,,1,2,0.5,1,2,3,4,2,1,1,0,7
+2026-11-12_uc_davis_cal_st_fullerton,UC Davis,5,"Donnelly, Rebecca",False,25,6,11,0.545,3,5,0.6,0,0,,3,2,5,3,2,2,0,0,15
+2026-11-12_uc_davis_cal_st_fullerton,UC Davis,8,"Bassett, Anna",False,22,3,8,0.375,0,5,0,2,2,1,0,2,2,2,2,1,1,0,8
+2026-11-12_uc_davis_cal_st_fullerton,UC Davis,11,"Ersdala, Emmy",False,16,1,3,0.333,0,2,0,0,0,,0,2,2,1,1,1,0,0,2
+2026-11-12_uc_davis_cal_st_fullerton,UC Davis,TM,TEAM,False,0,0,0,,0,0,,0,0,,3,9,12,0,0,0,0,0,0
+2026-11-12_uc_san_diego_portland_state,Portland State,33,"Dunn, Nihoa",True,24,3,9,0.333,0,0,,3,3,1,4,2,6,2,0,1,1,0,9
+2026-11-12_uc_san_diego_portland_state,Portland State,10,"Munk, Kirstine",True,25,3,9,0.333,0,1,0,9,13,0.692,8,5,13,3,1,3,0,1,15
+2026-11-12_uc_san_diego_portland_state,Portland State,0,"Colvin, Teagan",True,37,3,11,0.273,0,3,0,7,8,0.875,7,8,15,2,4,7,0,2,13
+2026-11-12_uc_san_diego_portland_state,Portland State,12,"Brown, Kyleigh",True,31,4,10,0.4,1,3,0.333,2,2,1,0,2,2,0,3,3,0,0,11
+2026-11-12_uc_san_diego_portland_state,Portland State,3,"Torres-Kahapea, Laynee",True,29,1,11,0.091,1,5,0.2,2,2,1,2,2,4,1,2,4,0,1,5
+2026-11-12_uc_san_diego_portland_state,Portland State,23,"Zuniga, Emma",False,18,0,1,0,0,1,0,0,0,,1,2,3,3,1,0,0,0,0
+2026-11-12_uc_san_diego_portland_state,Portland State,14,"Lucas, Maaya",False,1,0,1,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-12_uc_san_diego_portland_state,Portland State,5,"Collins, Liv",False,8,1,3,0.333,0,0,,0,0,,0,0,0,0,1,0,0,0,2
+2026-11-12_uc_san_diego_portland_state,Portland State,1,"Field, Kailee",False,1,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-12_uc_san_diego_portland_state,Portland State,25,"Barhoum, Sara",False,26,3,7,0.429,3,7,0.429,0,0,,0,3,3,2,0,1,0,0,9
+2026-11-12_uc_san_diego_portland_state,Portland State,TM,TEAM,False,0,0,0,,0,0,,0,0,,5,2,7,0,0,2,0,0,0
+2026-11-12_uc_san_diego_portland_state,UC San Diego,20,"Sin, Sadie",True,37,6,13,0.462,3,8,0.375,0,0,,2,1,3,2,4,1,0,6,15
+2026-11-12_uc_san_diego_portland_state,UC San Diego,8,"Mulvanny, Noelle",True,15,3,5,0.6,0,1,0,2,2,1,2,2,4,2,2,1,2,0,8
+2026-11-12_uc_san_diego_portland_state,UC San Diego,13,"Feiman, Lev",True,38,7,13,0.538,2,3,0.667,1,1,1,3,1,4,3,3,2,0,1,17
+2026-11-12_uc_san_diego_portland_state,UC San Diego,10,"Maxie, Dymonique",True,27,5,9,0.556,1,1,1,3,4,0.75,1,3,4,3,3,0,0,2,14
+2026-11-12_uc_san_diego_portland_state,UC San Diego,12,"Smith, Rosa",True,16,2,8,0.25,0,2,0,0,1,0,0,1,1,3,3,0,0,0,4
+2026-11-12_uc_san_diego_portland_state,UC San Diego,3,"Jones, Tatum",False,1,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-12_uc_san_diego_portland_state,UC San Diego,0,"Gbemuotor, Jite",False,3,0,0,,0,0,,0,2,0,1,1,2,0,0,0,0,1,0
+2026-11-12_uc_san_diego_portland_state,UC San Diego,21,"Roberts, Megan",False,1,0,1,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-12_uc_san_diego_portland_state,UC San Diego,7,"Cook, Emma",False,14,4,5,0.8,0,0,,1,1,1,1,2,3,3,1,0,1,3,9
+2026-11-12_uc_san_diego_portland_state,UC San Diego,2,"Fairwell, Michaela",False,25,4,10,0.4,0,1,0,1,1,1,1,4,5,2,3,1,0,3,9
+2026-11-12_uc_san_diego_portland_state,UC San Diego,22,"Cummins, Alexandra",False,23,1,3,0.333,0,1,0,0,0,,0,1,1,3,0,1,0,2,2
+2026-11-12_uc_san_diego_portland_state,UC San Diego,TM,TEAM,False,0,0,0,,0,0,,0,0,,0,1,1,0,0,1,0,0,0
+2026-11-12_washington_csu_bakersfield,CSU Bakersfield,2,"Moore, Mydrea",True,25,5,12,0.417,1,1,1,1,4,0.25,2,3,5,4,0,1,1,0,12
+2026-11-12_washington_csu_bakersfield,CSU Bakersfield,1,"Moore, Dresha",True,29,3,6,0.5,0,0,,5,10,0.5,0,3,3,4,0,4,0,2,11
+2026-11-12_washington_csu_bakersfield,CSU Bakersfield,23,"Johnson, Madison",True,28,1,5,0.2,0,1,0,0,0,,0,0,0,1,2,2,0,1,2
+2026-11-12_washington_csu_bakersfield,CSU Bakersfield,0,"Oliver, Aloni",True,26,2,5,0.4,1,2,0.5,2,2,1,1,2,3,1,3,2,0,0,7
+2026-11-12_washington_csu_bakersfield,CSU Bakersfield,4,"Ortiz, Nseije",True,25,1,1,1,1,1,1,0,0,,1,1,2,2,0,4,0,1,3
+2026-11-12_washington_csu_bakersfield,CSU Bakersfield,13,"Johnson, Elizabeth",False,12,3,5,0.6,0,0,,2,3,0.667,2,3,5,4,0,4,0,0,8
+2026-11-12_washington_csu_bakersfield,CSU Bakersfield,11,"Ahmed, Sofia",False,7,1,1,1,0,0,,0,0,,0,1,1,0,0,0,0,0,2
+2026-11-12_washington_csu_bakersfield,CSU Bakersfield,21,"Warren, Malohni",False,17,0,2,0,0,2,0,0,0,,0,1,1,4,1,0,0,1,0
+2026-11-12_washington_csu_bakersfield,CSU Bakersfield,12,"Maldonado, Silvana",False,1,0,0,,0,0,,0,0,,0,0,0,0,2,0,0,0,0
+2026-11-12_washington_csu_bakersfield,CSU Bakersfield,3,"Mitchell, Elyse",False,14,1,4,0.25,1,3,0.333,0,0,,0,0,0,0,1,1,0,0,3
+2026-11-12_washington_csu_bakersfield,CSU Bakersfield,15,"Curry, Faith",False,16,1,4,0.25,1,4,0.25,0,0,,0,2,2,1,1,4,0,1,3
+2026-11-12_washington_csu_bakersfield,CSU Bakersfield,TM,TEAM,False,0,0,0,,0,0,,0,0,,2,2,4,0,0,1,0,0,0
+2026-11-12_washington_csu_bakersfield,Washington,21,"McGaughy, Brynn",True,26,4,6,0.667,1,2,0.5,0,0,,1,3,4,4,0,1,1,2,9
+2026-11-12_washington_csu_bakersfield,Washington,18,"Trygger, Tilda",True,16,4,7,0.571,2,2,1,1,1,1,3,4,7,0,2,2,0,0,11
+2026-11-12_washington_csu_bakersfield,Washington,3,"Coppinger, Devin",True,28,5,11,0.455,2,7,0.286,0,1,0,2,0,2,1,3,1,1,1,12
+2026-11-12_washington_csu_bakersfield,Washington,2,"Howell, Avery",True,22,7,9,0.778,6,8,0.75,1,2,0.5,0,4,4,0,2,0,1,0,21
+2026-11-12_washington_csu_bakersfield,Washington,0,"Sellers, Sayvia",True,18,1,1,1,0,0,,3,3,1,0,0,0,1,5,4,1,2,5
+2026-11-12_washington_csu_bakersfield,Washington,8,"McLean, Daniella",False,13,1,1,1,0,0,,1,2,0.5,1,2,3,2,0,0,3,2,3
+2026-11-12_washington_csu_bakersfield,Washington,42,"Toman, Petra",False,22,1,3,0.333,1,3,0.333,1,2,0.5,1,2,3,4,1,2,0,1,4
+2026-11-12_washington_csu_bakersfield,Washington,25,"Garcia, Amayah",False,21,3,8,0.375,2,6,0.333,0,0,,0,2,2,1,1,4,0,1,8
+2026-11-12_washington_csu_bakersfield,Washington,1,"Carlson, Brooke",False,22,3,6,0.5,1,3,0.333,2,2,1,0,0,0,1,3,1,0,0,9
+2026-11-12_washington_csu_bakersfield,Washington,24,"Huard, Macey",False,12,0,3,0,0,2,0,3,4,0.75,2,1,3,0,0,0,0,1,3
+2026-11-12_washington_csu_bakersfield,Washington,TM,TEAM,False,0,0,0,,0,0,,0,0,,0,4,4,0,0,1,0,0,0
+2026-11-13_california_baptist_pacific,Pacific,27,"Karamfilova, Yana",True,28,4,10,0.4,1,4,0.25,0,0,,2,8,10,1,0,3,1,1,9
+2026-11-13_california_baptist_pacific,Pacific,2,"Nworie, JoJo",True,23,3,10,0.3,2,3,0.667,1,2,0.5,1,6,7,3,2,3,3,1,9
+2026-11-13_california_baptist_pacific,Pacific,8,"Mindermann, Sophia",True,33,6,10,0.6,5,7,0.714,0,0,,1,4,5,3,2,5,0,0,17
+2026-11-13_california_baptist_pacific,Pacific,5,"Szabo, Stella",True,20,1,5,0.2,1,4,0.25,3,6,0.5,2,1,3,5,1,4,1,0,6
+2026-11-13_california_baptist_pacific,Pacific,22,"Rivera, Victoria",True,32,3,11,0.273,2,7,0.286,7,9,0.778,2,1,3,2,1,4,0,1,15
+2026-11-13_california_baptist_pacific,Pacific,15,"Montgomery, Payton",False,10,0,1,0,0,0,,2,2,1,0,0,0,1,1,1,0,0,2
+2026-11-13_california_baptist_pacific,Pacific,24,"Lebon, LaMiracle",False,15,0,1,0,0,0,,0,0,,0,2,2,1,1,0,0,0,0
+2026-11-13_california_baptist_pacific,Pacific,9,"Radocaj, Marina",False,5,0,0,,0,0,,0,0,,0,0,0,0,0,1,0,0,0
+2026-11-13_california_baptist_pacific,Pacific,23,"Dyer, Jordyn",False,22,1,4,0.25,1,2,0.5,0,0,,0,1,1,2,2,4,0,0,3
+2026-11-13_california_baptist_pacific,Pacific,4,"Burcar, Bella",False,1,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-13_california_baptist_pacific,Pacific,7,"Yergensen, Liv",False,11,1,2,0.5,0,0,,0,0,,0,1,1,3,2,2,0,1,2
+2026-11-13_california_baptist_pacific,Pacific,TM,TEAM,False,0,0,0,,0,0,,0,0,,5,1,6,0,0,1,0,0,0
+2026-11-13_california_baptist_pacific,California Baptist,4,"Hess, Reyleigh",True,24,4,7,0.571,2,4,0.5,1,2,0.5,2,1,3,3,0,1,0,3,11
+2026-11-13_california_baptist_pacific,California Baptist,25,"Brecelj, Spela",True,28,6,11,0.545,0,1,0,7,10,0.7,2,4,6,2,1,2,1,0,19
+2026-11-13_california_baptist_pacific,California Baptist,13,"Olsen, Lauren",True,27,5,16,0.312,3,5,0.6,3,4,0.75,0,4,4,3,4,0,0,2,16
+2026-11-13_california_baptist_pacific,California Baptist,11,"Alonso, Sofia",True,30,3,6,0.5,3,4,0.75,1,2,0.5,0,3,3,3,4,2,0,4,10
+2026-11-13_california_baptist_pacific,California Baptist,24,"Briggs, Chloe",True,34,4,12,0.333,1,5,0.2,0,0,,4,3,7,1,9,2,0,4,9
+2026-11-13_california_baptist_pacific,California Baptist,21,"Haw, Paula",False,2,0,0,,0,0,,0,0,,0,0,0,0,0,1,0,0,0
+2026-11-13_california_baptist_pacific,California Baptist,15,"Willardson, McKinley",False,19,2,6,0.333,1,1,1,1,2,0.5,3,5,8,2,1,0,0,1,6
+2026-11-13_california_baptist_pacific,California Baptist,22,"Klages, Bella",False,2,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-13_california_baptist_pacific,California Baptist,3,"Agnew, Josie",False,27,4,6,0.667,2,4,0.5,3,3,1,0,0,0,1,1,4,0,3,13
+2026-11-13_california_baptist_pacific,California Baptist,1,"McQuiston, Novelle",False,2,1,1,1,0,0,,0,0,,0,0,0,0,0,0,0,1,2
+2026-11-13_california_baptist_pacific,California Baptist,32,"Fuente, Marta De La",False,1,0,0,,0,0,,0,0,,0,0,0,0,0,1,0,0,0
+2026-11-13_california_baptist_pacific,California Baptist,12,"Grieger, Sienna",False,4,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-13_california_baptist_pacific,California Baptist,TM,TEAM,False,0,0,0,,0,0,,0,0,,3,3,6,0,0,1,0,0,0
+2026-11-14_niagara_sacramento_st,Sacramento St.,24,"Cotton, Jenessa",True,14,2,4,0.5,0,0,,1,2,0.5,1,4,5,3,0,3,0,1,5
+2026-11-14_niagara_sacramento_st,Sacramento St.,5,"Abiara, Elizabeth",True,18,0,1,0,0,0,,3,4,0.75,1,6,7,0,2,2,1,0,3
+2026-11-14_niagara_sacramento_st,Sacramento St.,31,"Savic, Jelena",True,23,2,3,0.667,1,2,0.5,0,0,,1,8,9,0,0,1,0,0,5
+2026-11-14_niagara_sacramento_st,Sacramento St.,23,"Akridge, Koko",True,29,7,10,0.7,5,7,0.714,4,4,1,1,1,2,0,2,2,0,2,23
+2026-11-14_niagara_sacramento_st,Sacramento St.,2,"Picton, Natalie",True,27,6,11,0.545,2,5,0.4,4,6,0.667,3,1,4,2,4,1,0,1,18
+2026-11-14_niagara_sacramento_st,Sacramento St.,10,"Paananen, Pinja",False,15,2,3,0.667,1,1,1,1,1,1,0,1,1,1,1,0,0,1,6
+2026-11-14_niagara_sacramento_st,Sacramento St.,35,"Hess, Alexis",False,14,1,6,0.167,1,5,0.2,0,0,,0,3,3,2,0,0,0,2,3
+2026-11-14_niagara_sacramento_st,Sacramento St.,12,"Lual, Ajong",False,12,1,3,0.333,0,0,,1,2,0.5,1,0,1,5,0,2,1,0,3
+2026-11-14_niagara_sacramento_st,Sacramento St.,20,"Magot, Achol",False,10,2,3,0.667,0,0,,4,6,0.667,0,1,1,3,0,0,1,0,8
+2026-11-14_niagara_sacramento_st,Sacramento St.,11,"Barlow, Jordan",False,7,2,2,1,0,0,,0,0,,0,0,0,2,1,0,0,0,4
+2026-11-14_niagara_sacramento_st,Sacramento St.,8,"Mandaquit, Jaety",False,11,3,4,0.75,0,1,0,0,0,,0,1,1,1,2,1,0,4,6
+2026-11-14_niagara_sacramento_st,Sacramento St.,14,"Fa'i, Tali",False,14,2,2,1,0,0,,2,2,1,0,2,2,1,3,1,0,1,6
+2026-11-14_niagara_sacramento_st,Sacramento St.,0,"Harmon, Jeniece",False,6,2,2,1,1,1,1,0,0,,0,2,2,0,1,0,0,1,5
+2026-11-14_niagara_sacramento_st,Sacramento St.,TM,TEAM,False,0,0,0,,0,0,,0,0,,0,0,0,0,0,1,0,0,0
+2026-11-14_niagara_sacramento_st,Niagara,8,"Rioja, Alejandra",True,18,3,6,0.5,0,0,,0,0,,1,0,1,3,1,1,0,0,6
+2026-11-14_niagara_sacramento_st,Niagara,23,"Moore, Jalyn",True,32,4,10,0.4,1,3,0.333,5,10,0.5,2,1,3,3,1,8,0,5,14
+2026-11-14_niagara_sacramento_st,Niagara,5,"Rojas, Violeta",True,26,1,10,0.1,0,6,0,1,2,0.5,0,1,1,1,2,1,0,0,3
+2026-11-14_niagara_sacramento_st,Niagara,21,"Bila, Jisca",True,28,1,3,0.333,1,2,0.5,0,0,,1,3,4,2,0,3,0,1,3
+2026-11-14_niagara_sacramento_st,Niagara,6,"Veljovic, Katarina",True,9,0,1,0,0,0,,0,2,0,0,0,0,5,2,1,0,1,0
+2026-11-14_niagara_sacramento_st,Niagara,25,"Barredo, Tania",False,1,0,0,,0,0,,0,0,,0,0,0,0,0,1,0,0,0
+2026-11-14_niagara_sacramento_st,Niagara,14,"Williams, Ava Jean",False,8,0,0,,0,0,,0,0,,0,2,2,2,0,1,0,0,0
+2026-11-14_niagara_sacramento_st,Niagara,9,"Deng-Lual, Lily",False,21,5,10,0.5,0,0,,2,2,1,0,2,2,0,0,2,2,0,12
+2026-11-14_niagara_sacramento_st,Niagara,3,"Campbell, Jade",False,10,0,3,0,0,0,,0,0,,1,0,1,2,0,1,0,0,0
+2026-11-14_niagara_sacramento_st,Niagara,10,"Bastekar, Liem",False,22,0,4,0,0,4,0,0,0,,0,1,1,0,0,0,0,0,0
+2026-11-14_niagara_sacramento_st,Niagara,4,"Cooper, Lauren",False,1,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-14_niagara_sacramento_st,Niagara,2,"Coles, Kennedy",False,24,0,4,0,0,2,0,0,0,,1,1,2,3,0,2,0,1,0
+2026-11-14_niagara_sacramento_st,Niagara,TM,TEAM,False,0,0,0,,0,0,,0,0,,0,1,1,0,0,0,0,0,0
+2026-11-14_san_diego_csun,CSUN,15,"Nweze, Princess Okafor",True,21,2,5,0.4,0,0,,1,2,0.5,2,4,6,4,0,1,2,0,5
+2026-11-14_san_diego_csun,CSUN,12,"Dignadice, Sophia",True,32,4,12,0.333,3,8,0.375,5,6,0.833,0,3,3,0,5,5,0,0,16
+2026-11-14_san_diego_csun,CSUN,1,"Moody, Amya",True,18,1,3,0.333,0,1,0,0,0,,1,1,2,2,1,2,0,0,2
+2026-11-14_san_diego_csun,CSUN,8,"Filemu, Kira-May",True,22,1,4,0.25,0,1,0,0,0,,1,4,5,2,1,2,0,1,2
+2026-11-14_san_diego_csun,CSUN,33,"Nazário, Rita",True,22,3,6,0.5,2,4,0.5,0,0,,0,0,0,2,1,1,0,1,8
+2026-11-14_san_diego_csun,CSUN,23,"Contreras, Maya",False,2,1,1,1,0,0,,0,0,,0,0,0,2,0,0,0,0,2
+2026-11-14_san_diego_csun,CSUN,21,"Canadell, Jana",False,10,2,4,0.5,1,1,1,0,0,,0,0,0,1,0,1,0,0,5
+2026-11-14_san_diego_csun,CSUN,34,"Bernard, Nadia",False,16,1,2,0.5,0,0,,0,0,,0,3,3,4,1,0,2,0,2
+2026-11-14_san_diego_csun,CSUN,16,"Cocuzza, Carlotta",False,22,2,3,0.667,0,0,,0,0,,0,1,1,2,4,3,0,3,4
+2026-11-14_san_diego_csun,CSUN,6,"Kabada, Hodaya",False,3,0,0,,0,0,,0,0,,0,1,1,0,0,0,0,0,0
+2026-11-14_san_diego_csun,CSUN,2,"White, Saray",False,32,9,16,0.562,1,2,0.5,2,5,0.4,2,5,7,2,3,3,1,1,21
+2026-11-14_san_diego_csun,CSUN,TM,TEAM,False,0,0,0,,0,0,,0,0,,0,3,3,0,0,0,0,0,0
+2026-11-14_san_diego_csun,San Diego,15,"Ruse, Eva",True,23,6,10,0.6,0,1,0,6,6,1,3,0,3,3,1,0,3,0,18
+2026-11-14_san_diego_csun,San Diego,9,"Pemberton, Kiera",True,28,5,10,0.5,0,0,,8,9,0.889,3,6,9,1,0,0,0,1,18
+2026-11-14_san_diego_csun,San Diego,4,"Ajayi, Jessica",True,33,3,10,0.3,2,8,0.25,4,6,0.667,1,6,7,3,1,3,0,0,12
+2026-11-14_san_diego_csun,San Diego,6,"Ray, Kylie",True,35,8,15,0.533,1,2,0.5,7,7,1,1,5,6,0,7,2,0,5,24
+2026-11-14_san_diego_csun,San Diego,11,"Wagner, Sammie",True,24,2,7,0.286,0,3,0,0,0,,0,4,4,1,1,0,1,0,4
+2026-11-14_san_diego_csun,San Diego,20,"Barnett, Braelynn",False,18,2,7,0.286,1,2,0.5,2,2,1,3,2,5,2,3,1,1,2,7
+2026-11-14_san_diego_csun,San Diego,7,"Esser, Rosalie",False,8,2,4,0.5,0,2,0,1,1,1,0,0,0,1,0,0,0,1,5
+2026-11-14_san_diego_csun,San Diego,3,"Amor, Lilly",False,20,1,2,0.5,1,2,0.5,0,0,,0,2,2,3,1,0,0,0,3
+2026-11-14_san_diego_csun,San Diego,5,"McCall, Lauren",False,11,1,5,0.2,1,4,0.25,0,0,,0,0,0,1,1,1,0,1,3
+2026-11-14_san_diego_csun,San Diego,TM,TEAM,False,0,0,0,,0,0,,0,0,,4,1,5,0,0,0,0,0,0
+2026-11-14_uc_santa_barbara_california,California,3,"Barnes, Taylor",True,26,2,4,0.5,1,1,1,0,0,,0,2,2,0,2,1,0,1,5
+2026-11-14_uc_santa_barbara_california,California,12,"Syla, Albina",True,13,3,6,0.5,0,1,0,0,0,,1,2,3,2,1,0,1,0,6
+2026-11-14_uc_santa_barbara_california,California,22,"Perkins, Ruby",True,26,3,9,0.333,1,5,0.2,1,4,0.25,3,3,6,1,4,3,0,3,8
+2026-11-14_uc_santa_barbara_california,California,10,"Twidale, Lulu",True,32,7,14,0.5,4,9,0.444,1,2,0.5,0,6,6,1,3,4,0,0,19
+2026-11-14_uc_santa_barbara_california,California,21,"Maul, Gisella",True,27,5,8,0.625,4,6,0.667,1,2,0.5,0,5,5,2,1,2,0,1,15
+2026-11-14_uc_santa_barbara_california,California,8,"Russell, Zara",False,16,2,4,0.5,1,3,0.333,0,0,,2,1,3,1,1,1,1,0,5
+2026-11-14_uc_santa_barbara_california,California,7,"Ojukwu, Naya",False,13,1,5,0.2,0,0,,1,1,1,3,0,3,4,1,2,0,1,3
+2026-11-14_uc_santa_barbara_california,California,14,"Jevtovic, Jovana",False,12,2,2,1,0,0,,0,0,,0,2,2,4,1,3,1,0,4
+2026-11-14_uc_santa_barbara_california,California,2,"Lagonikaki, Anna",False,7,3,3,1,0,0,,0,0,,1,0,1,1,0,0,0,0,6
+2026-11-14_uc_santa_barbara_california,California,11,"Amborn, Carly",False,2,0,1,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-14_uc_santa_barbara_california,California,42,"Bowes, Sofia",False,3,0,0,,0,0,,0,0,,0,0,0,0,1,0,0,0,0
+2026-11-14_uc_santa_barbara_california,California,0,"Dowell, Shannon",False,23,1,5,0.2,0,1,0,6,6,1,0,8,8,4,2,5,0,3,8
+2026-11-14_uc_santa_barbara_california,California,TM,TEAM,False,0,0,0,,0,0,,0,0,,2,8,10,0,0,0,0,0,0
+2026-11-14_uc_santa_barbara_california,UC Santa Barbara,0,"Steiner, Nicole",True,17,1,2,0.5,0,0,,2,3,0.667,4,7,11,3,0,1,1,5,4
+2026-11-14_uc_santa_barbara_california,UC Santa Barbara,2,"Borter, Zoe",True,32,1,12,0.083,1,8,0.125,1,2,0.5,0,0,0,0,0,3,0,1,4
+2026-11-14_uc_santa_barbara_california,UC Santa Barbara,7,"Flores, Karisma",True,31,4,12,0.333,1,5,0.2,4,4,1,1,1,2,0,0,3,0,0,13
+2026-11-14_uc_santa_barbara_california,UC Santa Barbara,24,"Zonzon-Huyghe, Naomy",True,27,1,5,0.2,0,1,0,0,0,,2,3,5,4,1,3,1,3,2
+2026-11-14_uc_santa_barbara_california,UC Santa Barbara,12,"Naro, Maddie",True,28,7,19,0.368,0,6,0,2,2,1,0,0,0,3,2,2,0,1,16
+2026-11-14_uc_santa_barbara_california,UC Santa Barbara,25,"Lipkin, Charlotte",False,4,0,0,,0,0,,0,0,,0,0,0,1,0,1,0,0,0
+2026-11-14_uc_santa_barbara_california,UC Santa Barbara,21,"Albanese, Ava",False,3,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-14_uc_santa_barbara_california,UC Santa Barbara,10,"Anderson, Olivia",False,17,1,5,0.2,0,0,,2,2,1,4,1,5,2,1,0,0,0,4
+2026-11-14_uc_santa_barbara_california,UC Santa Barbara,11,"Heyn, Sarah",False,2,0,0,,0,0,,0,0,,0,0,0,1,0,0,0,0,0
+2026-11-14_uc_santa_barbara_california,UC Santa Barbara,15,"Andersen, Chauncey",False,20,0,4,0,0,1,0,0,0,,1,4,5,5,0,2,1,1,0
+2026-11-14_uc_santa_barbara_california,UC Santa Barbara,3,"Hashemian-Orr, Mauriana",False,19,0,4,0,0,0,,4,4,1,0,0,0,0,0,2,0,2,4
+2026-11-14_uc_santa_barbara_california,UC Santa Barbara,TM,TEAM,False,0,0,0,,0,0,,0,0,,0,5,5,0,0,0,0,0,0
+2026-11-14_utah_valley_nevada,Nevada,8,"Poulivaati, Olivia",True,24,3,5,0.6,1,1,1,3,3,1,1,8,9,3,2,3,2,1,10
+2026-11-14_utah_valley_nevada,Nevada,10,"Swillis, Alexis",True,22,3,10,0.3,0,0,,3,4,0.75,2,5,7,5,0,5,0,1,9
+2026-11-14_utah_valley_nevada,Nevada,5,"Chambers, Sierra",True,33,0,3,0,0,2,0,0,0,,0,1,1,1,1,2,0,0,0
+2026-11-14_utah_valley_nevada,Nevada,32,"Tanke, Aili",True,26,2,11,0.182,2,9,0.222,0,0,,2,1,3,0,3,1,1,0,6
+2026-11-14_utah_valley_nevada,Nevada,7,"Harrison, Mahaila",True,31,4,15,0.267,1,4,0.25,6,9,0.667,1,2,3,4,4,3,0,2,15
+2026-11-14_utah_valley_nevada,Nevada,34,"Hicks, Kendra",False,5,0,2,0,0,0,,0,0,,1,0,1,2,0,0,0,0,0
+2026-11-14_utah_valley_nevada,Nevada,3,"Jones, Imbie",False,7,1,3,0.333,0,0,,2,2,1,2,2,4,0,1,0,0,0,4
+2026-11-14_utah_valley_nevada,Nevada,13,"Raidaveta, Amelia",False,10,0,0,,0,0,,0,0,,0,2,2,1,0,1,1,1,0
+2026-11-14_utah_valley_nevada,Nevada,11,"Backus, Britain",False,2,0,0,,0,0,,0,0,,0,0,0,1,0,1,0,0,0
+2026-11-14_utah_valley_nevada,Nevada,25,"Arredondo, Delaney",False,6,0,0,,0,0,,0,2,0,1,1,2,0,1,1,0,1,0
+2026-11-14_utah_valley_nevada,Nevada,22,"Howell, Dyllyn",False,2,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-14_utah_valley_nevada,Nevada,6,"Puloka, Taua",False,8,1,3,0.333,0,0,,0,0,,1,2,3,0,1,1,0,0,2
+2026-11-14_utah_valley_nevada,Nevada,9,"Jolinder, Hanna",False,7,0,3,0,0,0,,0,0,,0,1,1,1,0,1,0,1,0
+2026-11-14_utah_valley_nevada,Nevada,2,"Sullivan, Izzy",False,17,1,2,0.5,0,1,0,0,0,,0,1,1,2,0,1,0,0,2
+2026-11-14_utah_valley_nevada,Nevada,TM,TEAM,False,0,0,0,,0,0,,0,0,,3,3,6,0,0,1,0,0,0
+2026-11-14_utah_valley_nevada,Utah Valley,30,"Gentry, Elizabeth",True,30,2,6,0.333,0,2,0,1,3,0.333,1,5,6,2,1,1,0,0,5
+2026-11-14_utah_valley_nevada,Utah Valley,24,"Johnson, Lauren",True,30,4,9,0.444,0,1,0,2,4,0.5,1,12,13,4,3,3,4,0,10
+2026-11-14_utah_valley_nevada,Utah Valley,2,"Shreeve, Anna",True,30,3,11,0.273,0,2,0,0,0,,4,4,8,2,3,1,0,0,6
+2026-11-14_utah_valley_nevada,Utah Valley,5,"Blackham, Cambree",True,12,0,4,0,0,1,0,0,0,,0,1,1,5,1,1,0,2,0
+2026-11-14_utah_valley_nevada,Utah Valley,21,"Tanuvasa, Naia",True,23,2,5,0.4,0,1,0,0,0,,1,2,3,0,4,2,1,3,4
+2026-11-14_utah_valley_nevada,Utah Valley,7,"Kitchen, Kendra",False,6,2,2,1,0,0,,0,0,,0,1,1,0,0,2,0,0,4
+2026-11-14_utah_valley_nevada,Utah Valley,20,"Johnson, Gracie",False,8,0,2,0,0,1,0,2,2,1,0,1,1,1,2,1,1,0,2
+2026-11-14_utah_valley_nevada,Utah Valley,31,"Moultrie, Gabi",False,3,0,1,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-14_utah_valley_nevada,Utah Valley,8,"Clark, Tabi",False,22,3,6,0.5,1,2,0.5,0,2,0,0,1,1,1,2,0,1,2,7
+2026-11-14_utah_valley_nevada,Utah Valley,0,"Stephens, Olivia",False,24,7,10,0.7,2,4,0.5,1,1,1,0,0,0,4,3,3,0,1,17
+2026-11-14_utah_valley_nevada,Utah Valley,12,"McKenna, Maren",False,12,2,4,0.5,0,1,0,1,2,0.5,0,3,3,1,0,1,1,2,5
+2026-11-14_utah_valley_nevada,Utah Valley,TM,TEAM,False,0,0,0,,0,0,,0,0,,1,2,3,0,0,0,0,0,0
+2026-11-14_wichita_state_uc_riverside,UC Riverside,35,"White, Alana",True,6,1,1,1,0,0,,0,0,,1,0,1,2,0,0,0,0,2
+2026-11-14_wichita_state_uc_riverside,UC Riverside,7,"Parahi, Graecyn",True,21,1,7,0.143,1,5,0.2,1,2,0.5,0,3,3,1,1,1,0,0,4
+2026-11-14_wichita_state_uc_riverside,UC Riverside,22,"Swanson, Taylor",True,18,3,9,0.333,0,0,,2,2,1,2,0,2,5,0,1,0,1,8
+2026-11-14_wichita_state_uc_riverside,UC Riverside,1,"Polk, Kaylani",True,32,3,9,0.333,1,4,0.25,0,0,,0,2,2,5,4,4,0,1,7
+2026-11-14_wichita_state_uc_riverside,UC Riverside,3,"Gamble, London",True,27,5,10,0.5,1,5,0.2,4,4,1,0,1,1,2,2,7,0,1,15
+2026-11-14_wichita_state_uc_riverside,UC Riverside,21,"Tallon, Lucia Moreno",False,26,0,5,0,0,1,0,2,4,0.5,1,0,1,3,1,1,1,1,2
+2026-11-14_wichita_state_uc_riverside,UC Riverside,24,"Lloyd, Kyori",False,21,2,7,0.286,1,4,0.25,1,2,0.5,2,1,3,1,0,1,0,0,6
+2026-11-14_wichita_state_uc_riverside,UC Riverside,5,"Pateman, Amy",False,19,4,8,0.5,1,5,0.2,2,2,1,0,2,2,2,0,2,0,0,11
+2026-11-14_wichita_state_uc_riverside,UC Riverside,11,"Mejia, Maria",False,17,1,4,0.25,1,3,0.333,0,0,,1,2,3,1,3,2,1,1,3
+2026-11-14_wichita_state_uc_riverside,UC Riverside,20,"Tse, Dylan",False,13,1,2,0.5,1,1,1,0,0,,0,0,0,0,0,0,0,0,3
+2026-11-14_wichita_state_uc_riverside,UC Riverside,TM,TEAM,False,0,0,0,,0,0,,0,0,,6,5,11,0,0,0,0,0,0
+2026-11-14_wichita_state_uc_riverside,Wichita State,23,"Leyva, Alexis",True,29,3,7,0.429,3,6,0.5,0,0,,1,2,3,3,2,0,0,1,9
+2026-11-14_wichita_state_uc_riverside,Wichita State,11,"Broadus, Aaliyah",True,22,1,6,0.167,0,1,0,0,0,,1,3,4,3,2,4,1,1,2
+2026-11-14_wichita_state_uc_riverside,Wichita State,5,"Lacey, Kaylea",True,25,0,3,0,0,2,0,4,8,0.5,1,4,5,4,3,3,0,2,4
+2026-11-14_wichita_state_uc_riverside,Wichita State,1,"Milton, Mari",True,33,4,9,0.444,2,7,0.286,2,4,0.5,2,4,6,2,7,5,0,4,12
+2026-11-14_wichita_state_uc_riverside,Wichita State,12,"Vincent, Ma'Riya",True,27,12,15,0.8,2,3,0.667,7,7,1,3,1,4,1,2,2,0,2,33
+2026-11-14_wichita_state_uc_riverside,Wichita State,40,"Harrison, Lili",False,9,1,2,0.5,0,0,,0,0,,1,3,4,2,0,3,0,0,2
+2026-11-14_wichita_state_uc_riverside,Wichita State,8,"Koulibaly, Clara",False,15,6,7,0.857,0,0,,1,2,0.5,1,1,2,2,0,1,0,1,13
+2026-11-14_wichita_state_uc_riverside,Wichita State,22,"Ba, Lily",False,1,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-14_wichita_state_uc_riverside,Wichita State,21,"Lacy, Amaya",False,2,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-14_wichita_state_uc_riverside,Wichita State,2,"Skulsky, Rachel",False,6,0,1,0,0,1,0,0,0,,0,0,0,1,1,1,0,0,0
+2026-11-14_wichita_state_uc_riverside,Wichita State,7,"Robinson, Kendal",False,28,5,7,0.714,0,0,,2,4,0.5,1,5,6,0,3,0,0,1,12
+2026-11-14_wichita_state_uc_riverside,Wichita State,9,"Kaci, Klea",False,3,0,0,,0,0,,0,0,,0,1,1,0,0,0,0,0,0
+2026-11-14_wichita_state_uc_riverside,Wichita State,TM,TEAM,False,0,0,0,,0,0,,0,0,,2,5,7,0,0,0,0,0,0
+2026-11-15_cal_st_fullerton_pacific,Pacific,27,"Karamfilova, Yana",True,24,4,12,0.333,2,4,0.5,2,2,1,1,6,7,0,0,0,0,1,12
+2026-11-15_cal_st_fullerton_pacific,Pacific,2,"Nworie, JoJo",True,21,5,11,0.455,1,2,0.5,2,2,1,2,2,4,3,1,1,2,0,13
+2026-11-15_cal_st_fullerton_pacific,Pacific,8,"Mindermann, Sophia",True,28,2,5,0.4,1,4,0.25,0,0,,0,2,2,1,0,2,0,0,5
+2026-11-15_cal_st_fullerton_pacific,Pacific,5,"Szabo, Stella",True,26,2,7,0.286,1,2,0.5,2,2,1,5,1,6,2,3,1,1,2,7
+2026-11-15_cal_st_fullerton_pacific,Pacific,22,"Rivera, Victoria",True,18,1,6,0.167,0,4,0,0,0,,0,0,0,1,1,2,0,0,2
+2026-11-15_cal_st_fullerton_pacific,Pacific,15,"Montgomery, Payton",False,11,1,4,0.25,0,0,,0,0,,1,0,1,3,1,0,0,0,2
+2026-11-15_cal_st_fullerton_pacific,Pacific,24,"Lebon, LaMiracle",False,12,0,2,0,0,0,,0,0,,2,1,3,1,1,0,0,2,0
+2026-11-15_cal_st_fullerton_pacific,Pacific,9,"Radocaj, Marina",False,11,0,0,,0,0,,0,2,0,1,5,6,2,0,2,1,0,0
+2026-11-15_cal_st_fullerton_pacific,Pacific,23,"Dyer, Jordyn",False,29,3,4,0.75,2,3,0.667,1,4,0.25,0,2,2,2,3,2,0,1,9
+2026-11-15_cal_st_fullerton_pacific,Pacific,7,"Yergensen, Liv",False,20,2,5,0.4,0,1,0,6,6,1,1,4,5,0,1,2,0,1,10
+2026-11-15_cal_st_fullerton_pacific,Pacific,TM,TEAM,False,0,0,0,,0,0,,0,0,,1,2,3,0,0,0,0,0,0
+2026-11-15_cal_st_fullerton_pacific,Cal St. Fullerton,23,"Maxwell, Talia",True,30,1,1,1,0,0,,1,6,0.167,2,6,8,1,2,0,3,2,3
+2026-11-15_cal_st_fullerton_pacific,Cal St. Fullerton,10,"Swindle, Dylan",True,38,5,16,0.312,3,10,0.3,2,2,1,2,6,8,2,1,3,1,4,15
+2026-11-15_cal_st_fullerton_pacific,Cal St. Fullerton,5,"Sutisna, Maxine",True,12,1,4,0.25,0,1,0,0,0,,0,1,1,4,0,1,0,0,2
+2026-11-15_cal_st_fullerton_pacific,Cal St. Fullerton,4,"Falsdottir, Jana",True,38,4,9,0.444,2,5,0.4,1,2,0.5,1,1,2,1,2,1,0,3,11
+2026-11-15_cal_st_fullerton_pacific,Cal St. Fullerton,24,"Aragon, Juliana",True,38,3,8,0.375,2,6,0.333,6,6,1,0,3,3,0,2,3,0,1,14
+2026-11-15_cal_st_fullerton_pacific,Cal St. Fullerton,3,"Ffrench, Shadel",False,3,0,1,0,0,0,,0,0,,0,0,0,2,0,0,0,0,0
+2026-11-15_cal_st_fullerton_pacific,Cal St. Fullerton,33,"Wilcox, Anasia",False,7,0,1,0,0,0,,0,0,,1,2,3,2,0,3,0,0,0
+2026-11-15_cal_st_fullerton_pacific,Cal St. Fullerton,2,"Cassell, Ashari",False,24,1,4,0.25,0,1,0,1,2,0.5,0,1,1,4,0,2,0,0,3
+2026-11-15_cal_st_fullerton_pacific,Cal St. Fullerton,1,"Moon, Mimi",False,10,1,2,0.5,0,0,,0,0,,0,0,0,0,1,1,0,0,2
+2026-11-15_cal_st_fullerton_pacific,Cal St. Fullerton,TM,TEAM,False,0,0,0,,0,0,,0,0,,1,4,5,0,0,2,0,0,0
+2026-11-15_uc_san_diego_san_francisco,San Francisco,3,"Mourino, Noelia",True,17,4,6,0.667,0,0,,0,0,,3,4,7,1,3,3,0,0,8
+2026-11-15_uc_san_diego_san_francisco,San Francisco,33,"Burliga, Maria",True,24,6,11,0.545,0,2,0,1,4,0.25,3,9,12,0,3,3,4,3,13
+2026-11-15_uc_san_diego_san_francisco,San Francisco,10,"Mi, Savi",True,27,3,11,0.273,0,4,0,1,2,0.5,0,8,8,2,5,3,0,1,7
+2026-11-15_uc_san_diego_san_francisco,San Francisco,9,"Cargol, Aina",True,27,1,4,0.25,0,1,0,2,2,1,0,3,3,3,4,4,0,1,4
+2026-11-15_uc_san_diego_san_francisco,San Francisco,23,"Edokpaigbe, Candy",True,35,2,8,0.25,0,1,0,2,4,0.5,6,1,7,2,3,3,1,1,6
+2026-11-15_uc_san_diego_san_francisco,San Francisco,12,"Tausova, Natasa",False,14,6,11,0.545,2,4,0.5,0,0,,1,1,2,2,0,0,1,0,14
+2026-11-15_uc_san_diego_san_francisco,San Francisco,24,"Yenes, Lucia",False,20,3,7,0.429,1,2,0.5,5,6,0.833,3,8,11,0,2,1,2,3,12
+2026-11-15_uc_san_diego_san_francisco,San Francisco,8,"Beggs, Emilie",False,12,2,2,1,1,1,1,0,0,,0,1,1,0,0,1,0,1,5
+2026-11-15_uc_san_diego_san_francisco,San Francisco,6,"Menguc, Belize Ibanez",False,2,0,0,,0,0,,0,0,,0,0,0,1,0,1,0,0,0
+2026-11-15_uc_san_diego_san_francisco,San Francisco,0,"Babaya, Ines",False,3,0,0,,0,0,,0,0,,0,1,1,0,1,1,0,0,0
+2026-11-15_uc_san_diego_san_francisco,San Francisco,5,"Queeley, Jayda",False,17,2,3,0.667,1,1,1,0,0,,0,3,3,3,2,1,0,0,5
+2026-11-15_uc_san_diego_san_francisco,San Francisco,14,"McGuff, Keiryn",False,2,2,2,1,1,1,1,0,0,,0,0,0,0,0,0,0,0,5
+2026-11-15_uc_san_diego_san_francisco,San Francisco,TM,TEAM,False,0,0,0,,0,0,,0,0,,0,2,2,0,0,0,0,0,0
+2026-11-15_uc_san_diego_san_francisco,UC San Diego,11,"Condron, Erin",True,30,4,12,0.333,0,1,0,0,0,,0,5,5,0,1,2,3,4,8
+2026-11-15_uc_san_diego_san_francisco,UC San Diego,20,"Sin, Sadie",True,34,1,13,0.077,0,6,0,0,0,,1,1,2,3,2,1,0,1,2
+2026-11-15_uc_san_diego_san_francisco,UC San Diego,13,"Feiman, Lev",True,34,4,14,0.286,2,3,0.667,4,4,1,2,3,5,2,1,2,0,1,14
+2026-11-15_uc_san_diego_san_francisco,UC San Diego,10,"Maxie, Dymonique",True,22,2,6,0.333,2,4,0.5,1,2,0.5,1,1,2,4,3,3,0,1,7
+2026-11-15_uc_san_diego_san_francisco,UC San Diego,12,"Smith, Rosa",True,19,1,2,0.5,0,0,,0,0,,1,3,4,4,2,3,0,0,2
+2026-11-15_uc_san_diego_san_francisco,UC San Diego,3,"Jones, Tatum",False,3,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-15_uc_san_diego_san_francisco,UC San Diego,0,"Gbemuotor, Jite",False,2,1,1,1,0,0,,0,0,,0,0,0,0,0,0,0,0,2
+2026-11-15_uc_san_diego_san_francisco,UC San Diego,21,"Roberts, Megan",False,3,0,0,,0,0,,2,2,1,0,0,0,0,0,0,0,0,2
+2026-11-15_uc_san_diego_san_francisco,UC San Diego,8,"Mulvanny, Noelle",False,7,0,4,0,0,2,0,0,0,,1,1,2,0,0,1,1,0,0
+2026-11-15_uc_san_diego_san_francisco,UC San Diego,7,"Cook, Emma",False,9,1,4,0.25,1,3,0.333,2,2,1,0,1,1,0,1,0,0,0,5
+2026-11-15_uc_san_diego_san_francisco,UC San Diego,2,"Fairwell, Michaela",False,13,1,4,0.25,0,2,0,4,4,1,0,2,2,1,1,0,0,1,6
+2026-11-15_uc_san_diego_san_francisco,UC San Diego,22,"Cummins, Alexandra",False,24,2,7,0.286,2,7,0.286,0,0,,1,1,2,3,0,2,0,1,6
+2026-11-15_uc_san_diego_san_francisco,UC San Diego,TM,TEAM,False,0,0,0,,0,0,,0,0,,2,3,5,0,0,1,0,0,0
+2026-11-17_uc_santa_barbara_cal_lutheran,Cal Lutheran,12,"Heyn, Sydney",True,10,1,2,0.5,0,1,0,0,0,,0,2,2,0,0,4,0,0,2
+2026-11-17_uc_santa_barbara_cal_lutheran,Cal Lutheran,45,"Brongiel, Kaitlyn",True,7,0,2,0,0,0,,0,0,,0,2,2,2,0,0,0,0,0
+2026-11-17_uc_santa_barbara_cal_lutheran,Cal Lutheran,3,"Brackett, Alana",True,15,2,4,0.5,0,1,0,0,0,,0,1,1,4,0,8,0,2,4
+2026-11-17_uc_santa_barbara_cal_lutheran,Cal Lutheran,25,"Villamor, Natalie",True,13,0,7,0,0,3,0,0,0,,0,1,1,1,1,1,0,0,0
+2026-11-17_uc_santa_barbara_cal_lutheran,Cal Lutheran,13,"Sherman, Anna",True,8,0,1,0,0,1,0,0,0,,0,0,0,1,0,2,0,0,0
+2026-11-17_uc_santa_barbara_cal_lutheran,Cal Lutheran,15,"Gibbons, Clara",False,13,0,2,0,0,1,0,0,2,0,0,0,0,1,0,2,1,0,0
+2026-11-17_uc_santa_barbara_cal_lutheran,Cal Lutheran,8,"Smith, Amirah",False,12,1,3,0.333,1,2,0.5,0,0,,0,5,5,0,1,1,0,0,3
+2026-11-17_uc_santa_barbara_cal_lutheran,Cal Lutheran,7,"Campbell, Brooke",False,10,1,2,0.5,0,0,,0,0,,0,2,2,2,0,0,0,2,2
+2026-11-17_uc_santa_barbara_cal_lutheran,Cal Lutheran,14,"Lorkeren, Eva Van",False,22,0,3,0,0,0,,1,2,0.5,1,4,5,2,1,0,1,0,1
+2026-11-17_uc_santa_barbara_cal_lutheran,Cal Lutheran,10,"Berry, Devyn",False,14,1,2,0.5,0,0,,2,3,0.667,1,1,2,1,1,1,0,0,4
+2026-11-17_uc_santa_barbara_cal_lutheran,Cal Lutheran,22,"Kudemus, Elia",False,6,1,3,0.333,1,1,1,0,0,,0,0,0,1,1,0,0,0,3
+2026-11-17_uc_santa_barbara_cal_lutheran,Cal Lutheran,1,"Ong, Genessa",False,11,0,1,0,0,1,0,0,0,,1,0,1,1,1,1,0,0,0
+2026-11-17_uc_santa_barbara_cal_lutheran,Cal Lutheran,35,"Tavu, Amaya",False,5,0,1,0,0,1,0,0,0,,0,0,0,0,0,1,0,0,0
+2026-11-17_uc_santa_barbara_cal_lutheran,Cal Lutheran,30,"Cornejo, Alexis",False,11,0,2,0,0,0,,0,0,,0,0,0,0,0,2,0,0,0
+2026-11-17_uc_santa_barbara_cal_lutheran,Cal Lutheran,21,"Garcia, Jazzy",False,6,1,1,1,1,1,1,0,0,,0,0,0,1,0,0,0,0,3
+2026-11-17_uc_santa_barbara_cal_lutheran,Cal Lutheran,0,"Haynes, Leilah",False,5,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-17_uc_santa_barbara_cal_lutheran,Cal Lutheran,11,"Cox, Bridget",False,14,3,6,0.5,0,3,0,0,0,,0,0,0,2,1,1,0,0,6
+2026-11-17_uc_santa_barbara_cal_lutheran,Cal Lutheran,4,"Brown, Cary",False,5,0,3,0,0,0,,0,0,,1,1,2,0,0,0,0,0,0
+2026-11-17_uc_santa_barbara_cal_lutheran,Cal Lutheran,2,"Otsuji, Esabel",False,6,1,2,0.5,0,0,,0,0,,0,0,0,0,1,2,0,1,2
+2026-11-17_uc_santa_barbara_cal_lutheran,Cal Lutheran,32,"Harding, Makayla",False,7,1,3,0.333,1,3,0.333,0,0,,0,0,0,0,0,0,0,0,3
+2026-11-17_uc_santa_barbara_cal_lutheran,Cal Lutheran,TM,TEAM,False,0,0,0,,0,0,,0,0,,1,1,2,0,0,1,0,0,0
+2026-11-17_uc_santa_barbara_cal_lutheran,UC Santa Barbara,0,"Steiner, Nicole",True,14,1,3,0.333,0,0,,0,2,0,3,2,5,1,1,1,1,1,2
+2026-11-17_uc_santa_barbara_cal_lutheran,UC Santa Barbara,2,"Borter, Zoe",True,19,4,11,0.364,0,4,0,3,4,0.75,0,3,3,1,0,2,0,2,11
+2026-11-17_uc_santa_barbara_cal_lutheran,UC Santa Barbara,7,"Flores, Karisma",True,23,3,6,0.5,1,2,0.5,6,6,1,0,3,3,2,5,4,0,6,13
+2026-11-17_uc_santa_barbara_cal_lutheran,UC Santa Barbara,24,"Zonzon-Huyghe, Naomy",True,20,3,5,0.6,0,1,0,2,3,0.667,1,7,8,2,5,1,0,0,8
+2026-11-17_uc_santa_barbara_cal_lutheran,UC Santa Barbara,3,"Hashemian-Orr, Mauriana",True,18,1,2,0.5,0,0,,4,4,1,0,3,3,4,1,1,0,0,6
+2026-11-17_uc_santa_barbara_cal_lutheran,UC Santa Barbara,25,"Lipkin, Charlotte",False,17,3,5,0.6,2,4,0.5,2,2,1,0,1,1,0,0,1,0,0,10
+2026-11-17_uc_santa_barbara_cal_lutheran,UC Santa Barbara,21,"Albanese, Ava",False,8,0,1,0,0,0,,1,2,0.5,1,3,4,1,0,2,0,0,1
+2026-11-17_uc_santa_barbara_cal_lutheran,UC Santa Barbara,10,"Anderson, Olivia",False,16,4,6,0.667,0,0,,0,0,,2,1,3,1,1,1,1,3,8
+2026-11-17_uc_santa_barbara_cal_lutheran,UC Santa Barbara,11,"Heyn, Sarah",False,19,4,5,0.8,2,3,0.667,0,0,,0,0,0,2,3,1,0,3,10
+2026-11-17_uc_santa_barbara_cal_lutheran,UC Santa Barbara,15,"Andersen, Chauncey",False,23,7,11,0.636,1,1,1,0,2,0,3,7,10,0,1,0,0,0,15
+2026-11-17_uc_santa_barbara_cal_lutheran,UC Santa Barbara,32,"Shaw, Zoe",False,23,0,3,0,0,3,0,1,2,0.5,0,1,1,1,1,1,0,3,1
+2026-11-17_uc_santa_barbara_cal_lutheran,UC Santa Barbara,TM,TEAM,False,0,0,0,,0,0,,0,0,,2,2,4,0,0,0,0,0,0
+2026-11-18_csu_bakersfield_utah_tech,Utah Tech,21,"Stoker, Savannah",True,32,2,7,0.286,1,4,0.25,3,4,0.75,0,2,2,1,3,1,0,2,8
+2026-11-18_csu_bakersfield_utah_tech,Utah Tech,35,"Dykstra, Kendall",True,27,1,6,0.167,1,5,0.2,1,2,0.5,1,4,5,4,1,0,0,1,4
+2026-11-18_csu_bakersfield_utah_tech,Utah Tech,9,"Bowen, Alyssa",True,24,0,6,0,0,4,0,1,2,0.5,1,2,3,1,1,2,0,0,1
+2026-11-18_csu_bakersfield_utah_tech,Utah Tech,3,"Smith, Ava",True,38,7,14,0.5,3,7,0.429,0,0,,0,3,3,3,2,2,0,2,17
+2026-11-18_csu_bakersfield_utah_tech,Utah Tech,4,"Zufelt, Sophia",True,29,4,11,0.364,0,6,0,3,4,0.75,2,5,7,2,0,2,0,2,11
+2026-11-18_csu_bakersfield_utah_tech,Utah Tech,8,"Cook, Aubrey",False,18,2,3,0.667,0,0,,0,0,,1,5,6,4,2,3,2,0,4
+2026-11-18_csu_bakersfield_utah_tech,Utah Tech,15,"Rhay, Maia",False,18,1,6,0.167,0,4,0,1,2,0.5,0,0,0,0,2,0,0,1,3
+2026-11-18_csu_bakersfield_utah_tech,Utah Tech,12,"Taylor, Ellie",False,14,1,3,0.333,1,2,0.5,4,4,1,2,1,3,2,0,1,1,0,7
+2026-11-18_csu_bakersfield_utah_tech,Utah Tech,TM,TEAM,False,0,0,0,,0,0,,0,0,,4,2,6,0,0,3,0,0,0
+2026-11-18_csu_bakersfield_utah_tech,CSU Bakersfield,2,"Moore, Mydrea",True,25,3,10,0.3,0,1,0,2,2,1,2,2,4,4,1,1,2,0,8
+2026-11-18_csu_bakersfield_utah_tech,CSU Bakersfield,1,"Moore, Dresha",True,34,4,11,0.364,0,0,,2,4,0.5,5,9,14,2,1,2,0,0,10
+2026-11-18_csu_bakersfield_utah_tech,CSU Bakersfield,23,"Johnson, Madison",True,30,0,6,0,0,5,0,0,0,,0,3,3,1,4,2,0,1,0
+2026-11-18_csu_bakersfield_utah_tech,CSU Bakersfield,0,"Oliver, Aloni",True,26,2,6,0.333,2,2,1,1,2,0.5,1,3,4,5,0,4,0,3,7
+2026-11-18_csu_bakersfield_utah_tech,CSU Bakersfield,4,"Ortiz, Nseije",True,20,0,1,0,0,1,0,0,0,,0,3,3,5,2,0,0,1,0
+2026-11-18_csu_bakersfield_utah_tech,CSU Bakersfield,13,"Johnson, Elizabeth",False,19,4,9,0.444,0,0,,3,9,0.333,10,7,17,1,1,4,0,0,11
+2026-11-18_csu_bakersfield_utah_tech,CSU Bakersfield,11,"Ahmed, Sofia",False,1,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-18_csu_bakersfield_utah_tech,CSU Bakersfield,21,"Warren, Malohni",False,11,2,5,0.4,1,4,0.25,0,0,,0,0,0,1,0,1,0,0,5
+2026-11-18_csu_bakersfield_utah_tech,CSU Bakersfield,3,"Mitchell, Elyse",False,28,4,13,0.308,2,7,0.286,0,0,,2,1,3,2,1,2,0,1,10
+2026-11-18_csu_bakersfield_utah_tech,CSU Bakersfield,15,"Curry, Faith",False,6,0,0,,0,0,,0,0,,1,0,1,0,0,3,0,0,0
+2026-11-18_csu_bakersfield_utah_tech,CSU Bakersfield,TM,TEAM,False,0,0,0,,0,0,,0,0,,3,1,4,0,0,3,0,0,0
+2026-11-18_oregon_state_uc_riverside,UC Riverside,35,"White, Alana",True,21,4,7,0.571,0,1,0,1,2,0.5,4,2,6,1,1,2,0,1,9
+2026-11-18_oregon_state_uc_riverside,UC Riverside,7,"Parahi, Graecyn",True,23,0,3,0,0,3,0,0,0,,2,4,6,2,0,1,0,1,0
+2026-11-18_oregon_state_uc_riverside,UC Riverside,22,"Swanson, Taylor",True,24,5,12,0.417,0,1,0,0,0,,0,4,4,3,3,4,0,0,10
+2026-11-18_oregon_state_uc_riverside,UC Riverside,1,"Polk, Kaylani",True,34,5,12,0.417,2,5,0.4,1,2,0.5,1,6,7,4,3,3,1,0,13
+2026-11-18_oregon_state_uc_riverside,UC Riverside,3,"Gamble, London",True,31,5,12,0.417,2,2,1,0,0,,0,1,1,2,0,3,1,1,12
+2026-11-18_oregon_state_uc_riverside,UC Riverside,21,"Tallon, Lucia Moreno",False,19,0,4,0,0,0,,0,0,,1,3,4,2,0,2,2,1,0
+2026-11-18_oregon_state_uc_riverside,UC Riverside,24,"Lloyd, Kyori",False,16,1,3,0.333,0,1,0,0,0,,0,3,3,0,0,1,0,0,2
+2026-11-18_oregon_state_uc_riverside,UC Riverside,5,"Pateman, Amy",False,9,1,1,1,0,0,,0,0,,1,1,2,0,0,1,0,0,2
+2026-11-18_oregon_state_uc_riverside,UC Riverside,11,"Mejia, Maria",False,20,2,4,0.5,1,3,0.333,4,4,1,0,3,3,4,3,2,0,2,9
+2026-11-18_oregon_state_uc_riverside,UC Riverside,20,"Tse, Dylan",False,3,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-18_oregon_state_uc_riverside,UC Riverside,TM,TEAM,False,0,0,0,,0,0,,0,0,,1,3,4,0,0,2,0,0,0
+2026-11-18_oregon_state_uc_riverside,Oregon State,11,"Smith, Evelini",True,22,4,7,0.571,0,1,0,1,3,0.333,0,4,4,3,1,0,0,1,9
+2026-11-18_oregon_state_uc_riverside,Oregon State,22,"Alonso-Basurto, Lara",True,17,2,4,0.5,0,0,,0,0,,1,1,2,2,1,2,0,0,4
+2026-11-18_oregon_state_uc_riverside,Oregon State,53,"Young, Taylor",True,29,2,8,0.25,0,0,,0,0,,1,1,2,1,2,1,0,1,4
+2026-11-18_oregon_state_uc_riverside,Oregon State,3,"Villa, Jenna",True,28,1,8,0.125,0,3,0,10,10,1,1,6,7,0,1,3,1,2,12
+2026-11-18_oregon_state_uc_riverside,Oregon State,1,"Shuler, Kennedie",True,31,8,12,0.667,0,0,,2,4,0.5,3,5,8,0,9,4,1,4,18
+2026-11-18_oregon_state_uc_riverside,Oregon State,21,"Ignatchenko, Mariia",False,11,0,2,0,0,0,,0,0,,0,1,1,1,0,2,0,0,0
+2026-11-18_oregon_state_uc_riverside,Oregon State,5,"Warpus, Maggie",False,25,2,7,0.286,1,4,0.25,2,2,1,1,5,6,0,0,1,0,0,7
+2026-11-18_oregon_state_uc_riverside,Oregon State,25,"Lindemans, Keira",False,5,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-18_oregon_state_uc_riverside,Oregon State,2,"Field, Katelyn",False,11,1,4,0.25,0,2,0,0,0,,0,1,1,1,0,0,0,1,2
+2026-11-18_oregon_state_uc_riverside,Oregon State,12,"Shivers, Mackenzie",False,21,3,6,0.5,2,3,0.667,0,0,,0,0,0,0,1,0,0,1,8
+2026-11-18_oregon_state_uc_riverside,Oregon State,TM,TEAM,False,0,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-18_san_jose_state_california_baptist,California Baptist,4,"Hess, Reyleigh",True,27,3,6,0.5,1,3,0.333,1,2,0.5,2,5,7,3,1,1,0,1,8
+2026-11-18_san_jose_state_california_baptist,California Baptist,25,"Brecelj, Spela",True,25,6,11,0.545,0,3,0,0,0,,2,3,5,1,2,3,1,1,12
+2026-11-18_san_jose_state_california_baptist,California Baptist,13,"Olsen, Lauren",True,23,5,12,0.417,3,8,0.375,2,2,1,2,5,7,1,4,1,1,0,15
+2026-11-18_san_jose_state_california_baptist,California Baptist,11,"Alonso, Sofia",True,28,4,10,0.4,1,4,0.25,0,0,,0,1,1,3,5,2,0,1,9
+2026-11-18_san_jose_state_california_baptist,California Baptist,24,"Briggs, Chloe",True,28,4,7,0.571,3,6,0.5,2,2,1,3,4,7,0,6,1,0,1,13
+2026-11-18_san_jose_state_california_baptist,California Baptist,21,"Haw, Paula",False,8,0,1,0,0,0,,0,0,,0,2,2,0,1,1,0,0,0
+2026-11-18_san_jose_state_california_baptist,California Baptist,15,"Willardson, McKinley",False,15,6,9,0.667,2,5,0.4,0,0,,0,5,5,0,1,1,0,1,14
+2026-11-18_san_jose_state_california_baptist,California Baptist,22,"Klages, Bella",False,2,1,2,0.5,0,0,,0,0,,0,1,1,2,0,0,0,0,2
+2026-11-18_san_jose_state_california_baptist,California Baptist,7,"Linder, Ella",False,2,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-18_san_jose_state_california_baptist,California Baptist,3,"Agnew, Josie",False,24,3,7,0.429,2,6,0.333,1,3,0.333,1,0,1,2,2,2,0,1,9
+2026-11-18_san_jose_state_california_baptist,California Baptist,1,"McQuiston, Novelle",False,5,0,1,0,0,1,0,0,0,,0,0,0,2,0,2,0,0,0
+2026-11-18_san_jose_state_california_baptist,California Baptist,32,"Fuente, Marta De La",False,4,0,1,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-18_san_jose_state_california_baptist,California Baptist,12,"Grieger, Sienna",False,9,0,3,0,0,2,0,0,0,,0,0,0,0,0,1,0,0,0
+2026-11-18_san_jose_state_california_baptist,California Baptist,TM,TEAM,False,0,0,0,,0,0,,0,0,,2,1,3,0,0,0,0,0,0
+2026-11-18_san_jose_state_california_baptist,San José State,5,"Tolliver, Maleyni",True,16,4,6,0.667,0,0,,0,0,,1,0,1,2,2,0,0,2,8
+2026-11-18_san_jose_state_california_baptist,San José State,7,"Cerqueira, Cristina Sanchez",True,26,4,9,0.444,0,1,0,3,4,0.75,1,13,14,0,3,6,0,0,11
+2026-11-18_san_jose_state_california_baptist,San José State,17,"Mace, Erika",True,30,5,9,0.556,1,1,1,0,1,0,1,6,7,2,5,3,0,3,11
+2026-11-18_san_jose_state_california_baptist,San José State,2,"Lorenz, Kayla",True,28,2,4,0.5,2,4,0.5,1,3,0.333,0,1,1,3,0,0,0,0,7
+2026-11-18_san_jose_state_california_baptist,San José State,23,"Blacklock, Adlee",True,24,0,4,0,0,4,0,3,3,1,0,0,0,0,0,0,0,0,3
+2026-11-18_san_jose_state_california_baptist,San José State,6,"Bargal, Tamar",False,16,1,5,0.2,0,2,0,0,0,,0,1,1,4,0,2,0,0,2
+2026-11-18_san_jose_state_california_baptist,San José State,32,"Pato, Gabriela",False,13,2,5,0.4,1,2,0.5,3,3,1,1,1,2,0,0,0,0,0,8
+2026-11-18_san_jose_state_california_baptist,San José State,77,"Blagrove, Eve",False,21,4,8,0.5,1,4,0.25,2,2,1,1,1,2,2,2,5,1,2,11
+2026-11-18_san_jose_state_california_baptist,San José State,11,"Fuster, Carla",False,4,1,3,0.333,1,2,0.5,2,2,1,0,0,0,0,1,0,0,0,5
+2026-11-18_san_jose_state_california_baptist,San José State,22,"Rodriguez, Sydnie",False,18,1,2,0.5,0,1,0,0,0,,0,2,2,0,0,3,0,1,2
+2026-11-18_san_jose_state_california_baptist,San José State,10,"Sitterud, Amelie",False,2,0,0,,0,0,,0,2,0,0,1,1,0,0,0,1,1,0
+2026-11-18_san_jose_state_california_baptist,San José State,3,"Grizelj, Natalija",False,2,0,0,,0,0,,0,0,,1,0,1,0,0,0,0,0,0
+2026-11-18_san_jose_state_california_baptist,San José State,TM,TEAM,False,0,0,0,,0,0,,0,0,,0,2,2,0,0,0,0,0,0
+2026-11-18_uc_irvine_idaho_state,Idaho State,24,"Hutka, Maggie",True,22,2,4,0.5,0,0,,4,5,0.8,2,6,8,4,0,1,0,1,8
+2026-11-18_uc_irvine_idaho_state,Idaho State,21,"Valentine, Clare",True,20,0,4,0,0,4,0,0,0,,1,3,4,3,0,3,0,0,0
+2026-11-18_uc_irvine_idaho_state,Idaho State,4,"Radnjic, Bojana",True,18,0,0,,0,0,,0,0,,0,2,2,3,0,2,0,1,0
+2026-11-18_uc_irvine_idaho_state,Idaho State,2,"Caldwell, Aspen",True,33,6,12,0.5,0,1,0,3,6,0.5,1,1,2,1,2,3,0,2,15
+2026-11-18_uc_irvine_idaho_state,Idaho State,22,"Wilkerson, Jazzy",True,23,3,6,0.5,3,6,0.5,1,2,0.5,0,4,4,2,0,2,0,0,10
+2026-11-18_uc_irvine_idaho_state,Idaho State,10,"Arnason, Krystal",False,16,1,3,0.333,0,0,,0,0,,1,1,2,1,0,4,1,1,2
+2026-11-18_uc_irvine_idaho_state,Idaho State,13,"Wolfram, Asa",False,16,1,4,0.25,0,0,,0,0,,0,3,3,3,0,2,0,0,2
+2026-11-18_uc_irvine_idaho_state,Idaho State,34,"Barker, Skylie",False,20,3,3,1,1,1,1,0,0,,1,0,1,2,0,2,0,0,7
+2026-11-18_uc_irvine_idaho_state,Idaho State,25,"Guen, Aziliz Le",False,1,0,0,,0,0,,0,0,,0,0,0,1,0,0,0,0,0
+2026-11-18_uc_irvine_idaho_state,Idaho State,23,"Bryant, Emma",False,8,0,1,0,0,0,,1,2,0.5,0,1,1,2,0,0,0,0,1
+2026-11-18_uc_irvine_idaho_state,Idaho State,7,"Vukona, Gia",False,8,0,1,0,0,1,0,4,6,0.667,0,1,1,0,1,2,0,0,4
+2026-11-18_uc_irvine_idaho_state,Idaho State,18,"Gauffrenet, Maeva",False,15,0,1,0,0,0,,2,2,1,0,1,1,3,0,2,0,2,2
+2026-11-18_uc_irvine_idaho_state,Idaho State,TM,TEAM,False,0,0,0,,0,0,,0,0,,1,5,6,0,0,1,0,0,0
+2026-11-18_uc_irvine_idaho_state,UC Irvine,14,"Hanson, Summah",True,26,1,3,0.333,0,2,0,3,3,1,3,0,3,4,0,0,1,1,5
+2026-11-18_uc_irvine_idaho_state,UC Irvine,10,"Madsen, Lauryn",True,25,2,5,0.4,2,5,0.4,0,0,,0,2,2,0,3,0,1,2,6
+2026-11-18_uc_irvine_idaho_state,UC Irvine,7,"Gallegos, Gracie",True,33,3,8,0.375,0,0,,5,6,0.833,1,3,4,1,2,1,0,5,11
+2026-11-18_uc_irvine_idaho_state,UC Irvine,2,"Young, Ahrray",True,29,2,6,0.333,0,3,0,4,6,0.667,0,3,3,3,1,1,0,2,8
+2026-11-18_uc_irvine_idaho_state,UC Irvine,12,"Nahum, Shirel",True,19,2,5,0.4,2,4,0.5,3,4,0.75,0,2,2,4,1,1,0,1,9
+2026-11-18_uc_irvine_idaho_state,UC Irvine,15,"Hanson, Alleah",False,2,0,0,,0,0,,0,0,,0,0,0,0,0,1,0,0,0
+2026-11-18_uc_irvine_idaho_state,UC Irvine,13,"Stores, Nohe'alani",False,11,1,2,0.5,0,0,,3,4,0.75,0,0,0,4,0,1,0,0,5
+2026-11-18_uc_irvine_idaho_state,UC Irvine,23,"White, Delaney",False,16,3,6,0.5,2,3,0.667,6,8,0.75,0,0,0,1,0,3,0,2,14
+2026-11-18_uc_irvine_idaho_state,UC Irvine,1,"Grant, Ameerah",False,0,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-18_uc_irvine_idaho_state,UC Irvine,8,"Miller, Sarah",False,21,2,8,0.25,2,7,0.286,0,0,,0,6,6,1,1,2,0,3,6
+2026-11-18_uc_irvine_idaho_state,UC Irvine,21,"Asidanya, Makiah",False,16,1,3,0.333,0,1,0,0,0,,0,1,1,0,0,1,0,1,2
+2026-11-18_uc_irvine_idaho_state,UC Irvine,11,"Hernandez, Haley",False,2,0,0,,0,0,,0,0,,1,0,1,0,0,0,0,0,0
+2026-11-18_uc_irvine_idaho_state,UC Irvine,TM,TEAM,False,0,0,0,,0,0,,0,0,,0,2,2,0,0,1,0,0,0
+2026-11-19_cal_st_fullerton_weber_state,Weber State,25,"Willardson, Nicole",True,27,7,8,0.875,3,4,0.75,0,0,,2,3,5,2,0,1,0,1,17
+2026-11-19_cal_st_fullerton_weber_state,Weber State,11,"Hintz, Grace",True,37,7,18,0.389,0,3,0,5,6,0.833,3,5,8,2,2,3,0,0,19
+2026-11-19_cal_st_fullerton_weber_state,Weber State,22,"White, Sydney",True,37,1,4,0.25,0,1,0,1,2,0.5,1,4,5,4,10,3,0,1,3
+2026-11-19_cal_st_fullerton_weber_state,Weber State,8,"Robbins, Hannah",True,25,3,10,0.3,1,3,0.333,1,2,0.5,3,4,7,3,2,2,0,0,8
+2026-11-19_cal_st_fullerton_weber_state,Weber State,3,"Wacker, Draya",True,31,5,8,0.625,1,3,0.333,3,3,1,1,4,5,3,2,2,0,1,14
+2026-11-19_cal_st_fullerton_weber_state,Weber State,10,"Lauro, Paris",False,2,0,0,,0,0,,0,0,,1,0,1,1,1,0,0,0,0
+2026-11-19_cal_st_fullerton_weber_state,Weber State,4,"Juarez, Izabella",False,1,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-19_cal_st_fullerton_weber_state,Weber State,1,"Hart, Berkley",False,2,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-19_cal_st_fullerton_weber_state,Weber State,5,"Nap, Dakota",False,13,1,1,1,1,1,1,0,0,,0,1,1,4,1,0,0,0,3
+2026-11-19_cal_st_fullerton_weber_state,Weber State,0,"Guttadauro, Siena",False,25,5,10,0.5,4,7,0.571,1,2,0.5,0,1,1,1,1,1,0,0,15
+2026-11-19_cal_st_fullerton_weber_state,Weber State,TM,TEAM,False,0,0,0,,0,0,,0,0,,1,1,2,0,0,1,0,0,0
+2026-11-19_cal_st_fullerton_weber_state,Cal St. Fullerton,23,"Maxwell, Talia",True,37,9,12,0.75,0,0,,4,11,0.364,2,6,8,2,0,1,2,1,22
+2026-11-19_cal_st_fullerton_weber_state,Cal St. Fullerton,10,"Swindle, Dylan",True,28,2,9,0.222,2,7,0.286,2,2,1,1,5,6,4,4,0,0,0,8
+2026-11-19_cal_st_fullerton_weber_state,Cal St. Fullerton,5,"Sutisna, Maxine",True,23,3,5,0.6,2,4,0.5,0,0,,1,3,4,1,2,2,0,2,8
+2026-11-19_cal_st_fullerton_weber_state,Cal St. Fullerton,4,"Falsdottir, Jana",True,34,6,9,0.667,4,4,1,0,0,,1,0,1,1,5,1,0,4,16
+2026-11-19_cal_st_fullerton_weber_state,Cal St. Fullerton,24,"Aragon, Juliana",True,39,3,9,0.333,0,3,0,5,6,0.833,0,1,1,1,3,4,1,0,11
+2026-11-19_cal_st_fullerton_weber_state,Cal St. Fullerton,33,"Wilcox, Anasia",False,5,1,2,0.5,0,0,,0,0,,1,0,1,0,0,0,0,0,2
+2026-11-19_cal_st_fullerton_weber_state,Cal St. Fullerton,22,"Carranza, Bernadette",False,2,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-19_cal_st_fullerton_weber_state,Cal St. Fullerton,2,"Cassell, Ashari",False,13,3,5,0.6,0,0,,6,6,1,0,1,1,3,0,0,0,3,12
+2026-11-19_cal_st_fullerton_weber_state,Cal St. Fullerton,11,"King, Nyemah",False,7,0,3,0,0,3,0,1,2,0.5,2,0,2,0,1,0,0,0,1
+2026-11-19_cal_st_fullerton_weber_state,Cal St. Fullerton,1,"Moon, Mimi",False,12,2,2,1,0,0,,0,0,,2,1,3,1,0,0,0,0,4
+2026-11-19_cal_st_fullerton_weber_state,Cal St. Fullerton,TM,TEAM,False,0,0,0,,0,0,,0,0,,0,3,3,0,0,1,0,0,0
+2026-11-19_csun_san_diego_state,San Diego State,20,"Barnhard, Bailey",True,32,4,12,0.333,0,4,0,0,0,,5,8,13,0,2,2,0,2,8
+2026-11-19_csun_san_diego_state,San Diego State,0,"Lee, Kennedy",True,21,2,10,0.2,2,6,0.333,2,2,1,2,8,10,1,0,0,0,2,8
+2026-11-19_csun_san_diego_state,San Diego State,10,"Martinez, Natalia",True,37,2,12,0.167,2,8,0.25,2,2,1,0,4,4,3,3,3,0,1,8
+2026-11-19_csun_san_diego_state,San Diego State,77,"Padilla, Nayli",True,23,1,5,0.2,1,4,0.25,2,2,1,0,0,0,4,1,2,0,0,5
+2026-11-19_csun_san_diego_state,San Diego State,21,"DeChent, Eva",True,26,5,11,0.455,2,7,0.286,0,0,,0,0,0,4,0,1,0,1,12
+2026-11-19_csun_san_diego_state,San Diego State,54,"Akpan, Mayenabasi",False,4,0,0,,0,0,,0,0,,0,2,2,1,0,0,0,0,0
+2026-11-19_csun_san_diego_state,San Diego State,32,"Madjo, Dionne",False,19,3,9,0.333,0,0,,7,8,0.875,5,1,6,2,1,1,0,2,13
+2026-11-19_csun_san_diego_state,San Diego State,13,"Konstantinidou, Maria",False,4,0,0,,0,0,,0,0,,0,1,1,0,0,0,0,0,0
+2026-11-19_csun_san_diego_state,San Diego State,1,"Kraus, Alayna",False,16,2,5,0.4,1,1,1,0,0,,0,2,2,0,0,0,0,0,5
+2026-11-19_csun_san_diego_state,San Diego State,3,"Jackson, Alyssa",False,15,2,5,0.4,1,2,0.5,2,2,1,0,1,1,0,1,1,0,0,7
+2026-11-19_csun_san_diego_state,San Diego State,4,"Navarro, Izzy",False,3,0,0,,0,0,,0,0,,0,0,0,0,1,0,0,0,0
+2026-11-19_csun_san_diego_state,San Diego State,TM,TEAM,False,0,0,0,,0,0,,0,0,,1,1,2,0,0,1,0,0,0
+2026-11-19_csun_san_diego_state,CSUN,15,"Nweze, Princess Okafor",True,17,1,3,0.333,0,0,,0,2,0,1,5,6,2,0,2,1,1,2
+2026-11-19_csun_san_diego_state,CSUN,16,"Cocuzza, Carlotta",True,14,0,0,,0,0,,3,4,0.75,1,1,2,1,2,2,0,0,3
+2026-11-19_csun_san_diego_state,CSUN,2,"White, Saray",True,21,3,10,0.3,2,5,0.4,1,2,0.5,1,1,2,2,0,2,0,0,9
+2026-11-19_csun_san_diego_state,CSUN,8,"Filemu, Kira-May",True,32,4,10,0.4,2,7,0.286,4,4,1,1,8,9,1,1,3,0,2,14
+2026-11-19_csun_san_diego_state,CSUN,33,"Nazário, Rita",True,36,5,12,0.417,4,7,0.571,3,3,1,0,0,0,2,1,0,0,0,17
+2026-11-19_csun_san_diego_state,CSUN,34,"Bernard, Nadia",False,27,0,1,0,0,0,,2,2,1,1,4,5,3,2,1,1,0,2
+2026-11-19_csun_san_diego_state,CSUN,12,"Dignadice, Sophia",False,28,6,12,0.5,1,2,0.5,3,6,0.5,0,5,5,0,3,3,0,1,16
+2026-11-19_csun_san_diego_state,CSUN,6,"Kabada, Hodaya",False,25,3,5,0.6,1,1,1,0,0,,1,8,9,4,1,2,1,0,7
+2026-11-19_csun_san_diego_state,CSUN,TM,TEAM,False,0,0,0,,0,0,,0,0,,0,4,4,0,0,0,0,0,0
+2026-11-19_san_francisco_long_beach_st,Long Beach St.,21,"Berry, Kailyn",True,24,3,7,0.429,2,4,0.5,2,2,1,1,8,9,1,0,0,0,0,10
+2026-11-19_san_francisco_long_beach_st,Long Beach St.,2,"Akot, Rosie",True,23,1,3,0.333,0,0,,2,2,1,1,4,5,4,0,3,0,2,4
+2026-11-19_san_francisco_long_beach_st,Long Beach St.,23,"Arvai, Noemi",True,38,4,10,0.4,1,4,0.25,4,4,1,1,5,6,0,4,4,0,2,13
+2026-11-19_san_francisco_long_beach_st,Long Beach St.,14,"Fernandez, Lucia Chico",True,8,1,2,0.5,1,2,0.5,0,0,,0,0,0,2,0,5,0,0,3
+2026-11-19_san_francisco_long_beach_st,Long Beach St.,4,"Dias, Ashanti",True,33,3,13,0.231,1,3,0.333,1,2,0.5,0,0,0,1,4,5,0,0,8
+2026-11-19_san_francisco_long_beach_st,Long Beach St.,3,"Proctor, Fia",False,16,0,1,0,0,1,0,0,0,,0,1,1,0,0,2,1,0,0
+2026-11-19_san_francisco_long_beach_st,Long Beach St.,15,"Kujovic, Danijela",False,17,0,3,0,0,2,0,0,0,,0,3,3,2,0,2,0,0,0
+2026-11-19_san_francisco_long_beach_st,Long Beach St.,30,"Reyes, Aryanna",False,7,0,1,0,0,0,,0,0,,0,0,0,2,2,2,0,0,0
+2026-11-19_san_francisco_long_beach_st,Long Beach St.,12,"Taulani, Malia",False,16,1,4,0.25,1,2,0.5,0,0,,2,3,5,3,0,0,0,1,3
+2026-11-19_san_francisco_long_beach_st,Long Beach St.,10,"Taylor-Smith, Ebony",False,18,3,7,0.429,3,7,0.429,0,0,,1,2,3,2,0,3,0,1,9
+2026-11-19_san_francisco_long_beach_st,Long Beach St.,TM,TEAM,False,0,0,0,,0,0,,0,0,,2,2,4,0,0,2,0,0,0
+2026-11-19_san_francisco_long_beach_st,San Francisco,3,"Mourino, Noelia",True,7,0,4,0,0,0,,2,2,1,2,1,3,0,0,2,0,2,2
+2026-11-19_san_francisco_long_beach_st,San Francisco,33,"Burliga, Maria",True,24,2,8,0.25,0,3,0,2,2,1,2,2,4,1,2,1,1,3,6
+2026-11-19_san_francisco_long_beach_st,San Francisco,10,"Mi, Savi",True,19,1,5,0.2,1,3,0.333,0,0,,1,3,4,0,3,3,1,2,3
+2026-11-19_san_francisco_long_beach_st,San Francisco,9,"Cargol, Aina",True,21,5,8,0.625,3,5,0.6,2,2,1,2,0,2,0,5,0,0,1,15
+2026-11-19_san_francisco_long_beach_st,San Francisco,23,"Edokpaigbe, Candy",True,18,2,5,0.4,0,3,0,3,4,0.75,0,0,0,3,0,0,0,2,7
+2026-11-19_san_francisco_long_beach_st,San Francisco,12,"Tausova, Natasa",False,17,3,6,0.5,1,1,1,2,2,1,4,4,8,2,1,2,1,2,9
+2026-11-19_san_francisco_long_beach_st,San Francisco,24,"Yenes, Lucia",False,17,5,12,0.417,1,3,0.333,3,3,1,3,3,6,1,1,0,1,3,14
+2026-11-19_san_francisco_long_beach_st,San Francisco,8,"Beggs, Emilie",False,10,0,0,,0,0,,0,0,,1,1,2,1,0,2,0,0,0
+2026-11-19_san_francisco_long_beach_st,San Francisco,6,"Menguc, Belize Ibanez",False,14,0,0,,0,0,,0,0,,0,1,1,2,0,0,1,1,0
+2026-11-19_san_francisco_long_beach_st,San Francisco,0,"Babaya, Ines",False,10,2,7,0.286,0,3,0,0,2,0,1,2,3,1,1,1,0,2,4
+2026-11-19_san_francisco_long_beach_st,San Francisco,5,"Queeley, Jayda",False,17,1,3,0.333,0,0,,0,2,0,0,3,3,1,1,2,0,0,2
+2026-11-19_san_francisco_long_beach_st,San Francisco,14,"McGuff, Keiryn",False,15,1,5,0.2,0,1,0,1,2,0.5,0,1,1,0,1,1,0,0,3
+2026-11-19_san_francisco_long_beach_st,San Francisco,22,"Tirado, Paula",False,11,2,4,0.5,0,2,0,0,0,,0,3,3,2,1,0,0,1,4
+2026-11-19_san_francisco_long_beach_st,San Francisco,TM,TEAM,False,0,0,0,,0,0,,0,0,,2,2,4,0,0,1,0,0,0
+2026-11-19_ucla_cal_poly,Cal Poly,23,"Ulmer, Dessi",True,20,1,8,0.125,0,1,0,0,0,,0,2,2,4,0,1,0,0,2
+2026-11-19_ucla_cal_poly,Cal Poly,0,"Seipler, Ysabella Von",True,28,2,5,0.4,0,1,0,0,0,,1,2,3,3,2,3,0,0,4
+2026-11-19_ucla_cal_poly,Cal Poly,4,"Tauro, Maddy",True,28,3,15,0.2,1,3,0.333,0,0,,2,2,4,3,1,4,0,1,7
+2026-11-19_ucla_cal_poly,Cal Poly,1,"Lee, Sumer",True,24,1,5,0.2,0,1,0,0,0,,1,0,1,2,1,3,0,3,2
+2026-11-19_ucla_cal_poly,Cal Poly,24,"Butcher, Madison",True,25,2,6,0.333,0,1,0,0,0,,1,1,2,0,1,2,0,1,4
+2026-11-19_ucla_cal_poly,Cal Poly,47,"Knapp, Avery",False,21,1,4,0.25,0,0,,1,1,1,1,1,2,1,1,2,2,0,3
+2026-11-19_ucla_cal_poly,Cal Poly,6,"Most, Lena",False,19,2,6,0.333,1,3,0.333,0,0,,0,0,0,2,3,3,1,1,5
+2026-11-19_ucla_cal_poly,Cal Poly,8,"Peiffer, Katie",False,5,0,1,0,0,1,0,0,0,,0,0,0,1,0,4,0,0,0
+2026-11-19_ucla_cal_poly,Cal Poly,3,"Skrzyniarz, Ella",False,5,0,1,0,0,1,0,0,0,,0,0,0,1,0,1,0,1,0
+2026-11-19_ucla_cal_poly,Cal Poly,2,"Alexander, Mecca",False,25,3,3,1,0,0,,1,2,0.5,0,0,0,0,0,1,0,3,7
+2026-11-19_ucla_cal_poly,Cal Poly,TM,TEAM,False,0,0,0,,0,0,,0,0,,4,1,5,0,0,1,0,0,0
+2026-11-19_ucla_cal_poly,UCLA,16,"Betts, Sienna",True,33,5,12,0.417,0,1,0,2,3,0.667,4,4,8,1,9,2,5,4,12
+2026-11-19_ucla_cal_poly,UCLA,30,"Gardiner, Timea",True,27,9,12,0.75,9,12,0.75,2,2,1,0,2,2,2,1,4,1,0,29
+2026-11-19_ucla_cal_poly,UCLA,22,"Deas, Bonnie",True,31,4,7,0.571,0,1,0,0,0,,2,6,8,2,1,3,2,2,8
+2026-11-19_ucla_cal_poly,UCLA,4,"Hunter, Donovyn",True,37,6,9,0.667,1,3,0.333,1,1,1,0,5,5,1,5,2,1,7,14
+2026-11-19_ucla_cal_poly,UCLA,14,"Bransford, KK",True,29,5,8,0.625,1,1,1,5,6,0.833,2,3,5,2,7,4,1,2,16
+2026-11-19_ucla_cal_poly,UCLA,33,"Muse, Amanda",False,17,1,4,0.25,0,0,,1,2,0.5,4,3,7,1,2,2,1,0,3
+2026-11-19_ucla_cal_poly,UCLA,24,"Brown, Addy",False,26,5,7,0.714,1,3,0.333,3,3,1,2,2,4,1,3,3,0,0,14
+2026-11-19_ucla_cal_poly,UCLA,TM,TEAM,False,0,0,0,,0,0,,0,0,,2,2,4,0,0,0,0,0,0
+2026-11-20_sacramento_st_pacific,Pacific,27,"Karamfilova, Yana",True,24,2,6,0.333,1,4,0.25,2,4,0.5,1,4,5,3,1,1,3,1,7
+2026-11-20_sacramento_st_pacific,Pacific,2,"Nworie, JoJo",True,29,1,9,0.111,0,3,0,5,9,0.556,2,0,2,3,2,2,4,0,7
+2026-11-20_sacramento_st_pacific,Pacific,8,"Mindermann, Sophia",True,22,1,8,0.125,0,3,0,1,1,1,2,3,5,0,0,1,0,0,3
+2026-11-20_sacramento_st_pacific,Pacific,5,"Szabo, Stella",True,17,0,6,0,0,3,0,2,2,1,1,0,1,1,0,1,0,1,2
+2026-11-20_sacramento_st_pacific,Pacific,22,"Rivera, Victoria",True,31,4,17,0.235,1,7,0.143,5,6,0.833,1,5,6,1,0,1,0,1,14
+2026-11-20_sacramento_st_pacific,Pacific,15,"Montgomery, Payton",False,7,0,0,,0,0,,0,0,,0,2,2,4,0,2,0,0,0
+2026-11-20_sacramento_st_pacific,Pacific,24,"Lebon, LaMiracle",False,12,1,3,0.333,0,1,0,1,2,0.5,1,1,2,3,0,1,0,0,3
+2026-11-20_sacramento_st_pacific,Pacific,9,"Radocaj, Marina",False,8,1,2,0.5,0,0,,0,0,,2,0,2,4,0,2,0,1,2
+2026-11-20_sacramento_st_pacific,Pacific,23,"Dyer, Jordyn",False,28,3,4,0.75,0,0,,0,0,,1,1,2,1,1,2,0,0,6
+2026-11-20_sacramento_st_pacific,Pacific,4,"Burcar, Bella",False,2,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-20_sacramento_st_pacific,Pacific,7,"Yergensen, Liv",False,20,0,0,,0,0,,2,4,0.5,0,1,1,0,0,1,0,2,2
+2026-11-20_sacramento_st_pacific,Pacific,TM,TEAM,False,0,0,0,,0,0,,0,0,,4,4,8,0,0,0,0,0,0
+2026-11-20_sacramento_st_pacific,Sacramento St.,24,"Cotton, Jenessa",True,17,3,7,0.429,0,1,0,6,6,1,3,7,10,3,1,3,0,0,12
+2026-11-20_sacramento_st_pacific,Sacramento St.,5,"Abiara, Elizabeth",True,20,0,4,0,0,0,,5,6,0.833,6,6,12,4,0,1,1,1,5
+2026-11-20_sacramento_st_pacific,Sacramento St.,31,"Savic, Jelena",True,20,2,5,0.4,0,2,0,0,0,,1,3,4,0,0,0,1,0,4
+2026-11-20_sacramento_st_pacific,Sacramento St.,23,"Akridge, Koko",True,33,4,16,0.25,1,5,0.2,1,2,0.5,1,3,4,2,5,2,0,3,10
+2026-11-20_sacramento_st_pacific,Sacramento St.,2,"Picton, Natalie",True,36,4,14,0.286,2,8,0.25,0,0,,1,1,2,2,4,2,0,1,10
+2026-11-20_sacramento_st_pacific,Sacramento St.,10,"Paananen, Pinja",False,7,0,1,0,0,0,,0,0,,1,0,1,2,0,1,0,0,0
+2026-11-20_sacramento_st_pacific,Sacramento St.,35,"Hess, Alexis",False,14,1,5,0.2,1,5,0.2,1,2,0.5,0,2,2,2,1,0,0,1,4
+2026-11-20_sacramento_st_pacific,Sacramento St.,12,"Lual, Ajong",False,9,0,0,,0,0,,1,2,0.5,0,1,1,3,0,2,0,1,1
+2026-11-20_sacramento_st_pacific,Sacramento St.,20,"Magot, Achol",False,10,5,8,0.625,0,0,,2,5,0.4,1,0,1,2,0,0,0,0,12
+2026-11-20_sacramento_st_pacific,Sacramento St.,11,"Barlow, Jordan",False,2,0,1,0,0,0,,0,0,,0,0,0,1,0,0,0,0,0
+2026-11-20_sacramento_st_pacific,Sacramento St.,8,"Mandaquit, Jaety",False,11,0,1,0,0,0,,2,2,1,2,1,3,1,1,1,0,0,2
+2026-11-20_sacramento_st_pacific,Sacramento St.,14,"Fa'i, Tali",False,17,1,2,0.5,0,1,0,0,0,,3,0,3,1,0,0,0,0,2
+2026-11-20_sacramento_st_pacific,Sacramento St.,4,"Fontenberry, Jamiah",False,2,0,0,,0,0,,0,0,,0,1,1,0,0,0,0,0,0
+2026-11-20_sacramento_st_pacific,Sacramento St.,0,"Harmon, Jeniece",False,2,0,1,0,0,0,,1,2,0.5,1,0,1,0,0,0,0,0,1
+2026-11-20_sacramento_st_pacific,Sacramento St.,TM,TEAM,False,0,0,0,,0,0,,0,0,,4,4,8,0,0,1,0,0,0
+2026-11-20_uc_davis_california_baptist,California Baptist,4,"Hess, Reyleigh",True,22,3,8,0.375,1,3,0.333,0,0,,3,5,8,1,0,0,1,0,7
+2026-11-20_uc_davis_california_baptist,California Baptist,25,"Brecelj, Spela",True,30,4,12,0.333,1,3,0.333,0,0,,1,3,4,2,3,3,0,2,9
+2026-11-20_uc_davis_california_baptist,California Baptist,13,"Olsen, Lauren",True,38,8,19,0.421,2,7,0.286,7,8,0.875,1,5,6,1,3,3,0,6,25
+2026-11-20_uc_davis_california_baptist,California Baptist,11,"Alonso, Sofia",True,31,3,8,0.375,2,6,0.333,0,0,,1,7,8,3,4,2,0,1,8
+2026-11-20_uc_davis_california_baptist,California Baptist,24,"Briggs, Chloe",True,36,3,9,0.333,1,3,0.333,7,7,1,4,4,8,2,2,1,0,4,14
+2026-11-20_uc_davis_california_baptist,California Baptist,15,"Willardson, McKinley",False,17,2,8,0.25,0,4,0,0,4,0,3,3,6,2,1,2,0,0,4
+2026-11-20_uc_davis_california_baptist,California Baptist,3,"Agnew, Josie",False,26,3,8,0.375,0,3,0,2,2,1,2,0,2,3,1,3,1,2,8
+2026-11-20_uc_davis_california_baptist,California Baptist,TM,TEAM,False,0,0,0,,0,0,,0,0,,3,2,5,0,0,0,0,0,0
+2026-11-20_uc_davis_california_baptist,UC Davis,2,"Forsline, Marta",True,29,2,5,0.4,0,1,0,1,2,0.5,0,4,4,4,0,5,1,0,5
+2026-11-20_uc_davis_california_baptist,UC Davis,5,"Donnelly, Rebecca",True,35,11,21,0.524,4,12,0.333,3,3,1,4,1,5,3,0,1,0,1,29
+2026-11-20_uc_davis_california_baptist,UC Davis,23,"Lentfer, Sophie",True,22,1,3,0.333,0,1,0,0,0,,1,4,5,1,1,2,0,0,2
+2026-11-20_uc_davis_california_baptist,UC Davis,4,"Ziaka, Angeliki",True,30,2,7,0.286,1,5,0.2,0,0,,0,9,9,2,2,3,1,2,5
+2026-11-20_uc_davis_california_baptist,UC Davis,9,"Sussex, Avery",True,34,5,14,0.357,0,7,0,5,5,1,2,4,6,3,5,8,0,5,15
+2026-11-20_uc_davis_california_baptist,UC Davis,7,"Hicks, Taylor",False,7,0,3,0,0,1,0,0,0,,0,1,1,0,1,0,0,1,0
+2026-11-20_uc_davis_california_baptist,UC Davis,28,"Ensoll, Holly",False,4,1,2,0.5,0,0,,0,0,,2,0,2,0,0,1,0,0,2
+2026-11-20_uc_davis_california_baptist,UC Davis,8,"Bassett, Anna",False,25,2,7,0.286,2,6,0.333,0,0,,0,1,1,1,0,3,0,1,6
+2026-11-20_uc_davis_california_baptist,UC Davis,11,"Ersdala, Emmy",False,14,0,0,,0,0,,0,0,,0,2,2,0,0,0,0,0,0
+2026-11-20_uc_davis_california_baptist,UC Davis,TM,TEAM,False,0,0,0,,0,0,,0,0,,0,2,2,0,0,0,0,0,0
+2026-11-20_uc_santa_barbara_utah_tech,Utah Tech,21,"Stoker, Savannah",True,26,1,6,0.167,0,0,,0,0,,0,0,0,1,0,2,0,2,2
+2026-11-20_uc_santa_barbara_utah_tech,Utah Tech,35,"Dykstra, Kendall",True,25,1,5,0.2,0,1,0,0,0,,2,0,2,3,1,2,0,2,2
+2026-11-20_uc_santa_barbara_utah_tech,Utah Tech,9,"Bowen, Alyssa",True,23,3,6,0.5,2,4,0.5,2,4,0.5,2,3,5,1,0,3,0,2,10
+2026-11-20_uc_santa_barbara_utah_tech,Utah Tech,3,"Smith, Ava",True,28,0,5,0,0,2,0,0,0,,0,2,2,1,4,5,0,0,0
+2026-11-20_uc_santa_barbara_utah_tech,Utah Tech,4,"Zufelt, Sophia",True,28,1,5,0.2,0,4,0,2,2,1,0,3,3,2,1,1,0,1,4
+2026-11-20_uc_santa_barbara_utah_tech,Utah Tech,22,"Hess, Maci",False,6,2,2,1,1,1,1,0,0,,0,0,0,0,0,1,0,0,5
+2026-11-20_uc_santa_barbara_utah_tech,Utah Tech,8,"Cook, Aubrey",False,21,0,0,,0,0,,1,2,0.5,1,3,4,0,0,0,0,1,1
+2026-11-20_uc_santa_barbara_utah_tech,Utah Tech,33,"Gomez, Gabby",False,2,0,0,,0,0,,0,0,,0,0,0,1,0,0,0,0,0
+2026-11-20_uc_santa_barbara_utah_tech,Utah Tech,14,"Wood, Calyn",False,5,1,2,0.5,1,2,0.5,0,0,,0,1,1,0,0,0,0,0,3
+2026-11-20_uc_santa_barbara_utah_tech,Utah Tech,15,"Rhay, Maia",False,15,2,3,0.667,0,0,,0,0,,0,2,2,0,2,1,0,2,4
+2026-11-20_uc_santa_barbara_utah_tech,Utah Tech,12,"Taylor, Ellie",False,21,3,9,0.333,1,4,0.25,2,4,0.5,1,1,2,3,0,3,1,1,9
+2026-11-20_uc_santa_barbara_utah_tech,Utah Tech,TM,TEAM,False,0,0,0,,0,0,,0,0,,0,1,1,0,0,2,0,0,0
+2026-11-20_uc_santa_barbara_utah_tech,UC Santa Barbara,0,"Steiner, Nicole",True,19,3,5,0.6,0,0,,0,0,,3,5,8,3,1,2,1,0,6
+2026-11-20_uc_santa_barbara_utah_tech,UC Santa Barbara,2,"Borter, Zoe",True,31,3,14,0.214,1,6,0.167,3,4,0.75,3,2,5,1,1,4,0,0,10
+2026-11-20_uc_santa_barbara_utah_tech,UC Santa Barbara,24,"Zonzon-Huyghe, Naomy",True,18,1,1,1,0,0,,0,0,,1,1,2,3,0,3,0,2,2
+2026-11-20_uc_santa_barbara_utah_tech,UC Santa Barbara,15,"Andersen, Chauncey",True,26,1,4,0.25,1,2,0.5,0,0,,0,8,8,1,1,2,0,2,3
+2026-11-20_uc_santa_barbara_utah_tech,UC Santa Barbara,12,"Naro, Maddie",True,24,2,9,0.222,0,5,0,2,2,1,1,0,1,0,5,5,0,2,6
+2026-11-20_uc_santa_barbara_utah_tech,UC Santa Barbara,25,"Lipkin, Charlotte",False,15,5,6,0.833,4,5,0.8,1,1,1,0,1,1,1,1,0,0,0,15
+2026-11-20_uc_santa_barbara_utah_tech,UC Santa Barbara,21,"Albanese, Ava",False,2,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,1,0
+2026-11-20_uc_santa_barbara_utah_tech,UC Santa Barbara,10,"Anderson, Olivia",False,20,3,5,0.6,0,1,0,1,2,0.5,5,4,9,1,0,0,3,3,7
+2026-11-20_uc_santa_barbara_utah_tech,UC Santa Barbara,3,"Hashemian-Orr, Mauriana",False,22,5,5,1,0,0,,0,0,,0,2,2,3,3,1,0,0,10
+2026-11-20_uc_santa_barbara_utah_tech,UC Santa Barbara,32,"Shaw, Zoe",False,23,3,7,0.429,2,6,0.333,0,0,,0,0,0,0,1,1,0,3,8
+2026-11-20_uc_santa_barbara_utah_tech,UC Santa Barbara,TM,TEAM,False,0,0,0,,0,0,,0,0,,1,0,1,0,0,0,0,0,0
+2026-11-20_utah_utah_valley,Utah Valley,30,"Gentry, Elizabeth",True,30,2,7,0.286,1,3,0.333,2,5,0.4,1,6,7,3,1,3,0,3,7
+2026-11-20_utah_utah_valley,Utah Valley,24,"Johnson, Lauren",True,28,4,9,0.444,0,2,0,3,4,0.75,3,1,4,3,1,4,1,2,11
+2026-11-20_utah_utah_valley,Utah Valley,2,"Shreeve, Anna",True,13,1,4,0.25,0,0,,0,0,,0,0,0,0,0,0,0,0,2
+2026-11-20_utah_utah_valley,Utah Valley,5,"Blackham, Cambree",True,33,6,11,0.545,1,2,0.5,2,2,1,1,3,4,2,4,3,0,0,15
+2026-11-20_utah_utah_valley,Utah Valley,21,"Tanuvasa, Naia",True,14,2,5,0.4,0,2,0,0,0,,1,1,2,1,0,2,0,0,4
+2026-11-20_utah_utah_valley,Utah Valley,7,"Kitchen, Kendra",False,15,4,7,0.571,1,1,1,0,0,,0,1,1,3,0,1,2,1,9
+2026-11-20_utah_utah_valley,Utah Valley,20,"Johnson, Gracie",False,13,2,4,0.5,1,3,0.333,1,1,1,1,0,1,1,0,0,0,0,6
+2026-11-20_utah_utah_valley,Utah Valley,31,"Moultrie, Gabi",False,4,0,2,0,0,2,0,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-20_utah_utah_valley,Utah Valley,8,"Clark, Tabi",False,13,0,0,,0,0,,0,0,,2,0,2,2,0,0,0,0,0
+2026-11-20_utah_utah_valley,Utah Valley,0,"Stephens, Olivia",False,22,3,8,0.375,2,4,0.5,2,2,1,0,2,2,2,1,0,0,1,10
+2026-11-20_utah_utah_valley,Utah Valley,12,"McKenna, Maren",False,15,1,6,0.167,0,2,0,0,1,0,2,2,4,2,1,0,0,2,2
+2026-11-20_utah_utah_valley,Utah Valley,TM,TEAM,False,0,0,0,,0,0,,0,0,,1,4,5,0,0,1,0,0,0
+2026-11-20_utah_utah_valley,Utah,24,"Little, Rylee",True,22,2,4,0.5,0,0,,2,2,1,1,6,7,3,1,3,5,0,6
+2026-11-20_utah_utah_valley,Utah,12,"Evans, Chyra",True,21,2,3,0.667,0,1,0,0,1,0,1,5,6,4,3,1,1,1,4
+2026-11-20_utah_utah_valley,Utah,2,"Girardi, Lena",True,29,8,13,0.615,6,11,0.545,7,7,1,1,5,6,0,2,3,0,1,29
+2026-11-20_utah_utah_valley,Utah,7,"Conesa, Laia",True,20,3,5,0.6,2,3,0.667,0,0,,0,1,1,5,4,5,0,2,8
+2026-11-20_utah_utah_valley,Utah,5,"Barros, Filipa",True,33,2,6,0.333,1,4,0.25,1,1,1,1,2,3,1,5,1,0,0,6
+2026-11-20_utah_utah_valley,Utah,17,"Petrie, Emma",False,12,2,4,0.5,2,4,0.5,0,0,,1,0,1,1,1,0,0,0,6
+2026-11-20_utah_utah_valley,Utah,6,"Otto, Evelina",False,19,1,3,0.333,0,0,,2,2,1,2,2,4,1,2,1,1,2,4
+2026-11-20_utah_utah_valley,Utah,14,"Mafua, Kamryn",False,6,1,3,0.333,1,3,0.333,0,0,,0,0,0,0,0,0,0,1,3
+2026-11-20_utah_utah_valley,Utah,8,"Jones, Peyton",False,22,4,12,0.333,4,9,0.444,6,7,0.857,2,2,4,1,3,0,0,0,18
+2026-11-20_utah_utah_valley,Utah,22,"Todd, Ella",False,5,0,1,0,0,0,,2,2,1,0,1,1,0,0,0,0,0,2
+2026-11-20_utah_utah_valley,Utah,23,"Livingston, Elise",False,11,2,3,0.667,2,3,0.667,0,0,,0,0,0,1,1,0,0,0,6
+2026-11-20_utah_utah_valley,Utah,TM,TEAM,False,0,0,0,,0,0,,0,0,,2,3,5,0,0,1,0,0,0
+2026-11-21_san_diego_uc_irvine,UC Irvine,14,"Hanson, Summah",True,32,4,11,0.364,3,8,0.375,0,0,,1,7,8,3,0,1,0,2,11
+2026-11-21_san_diego_uc_irvine,UC Irvine,8,"Miller, Sarah",True,24,2,8,0.25,2,6,0.333,0,0,,3,1,4,1,2,0,0,1,6
+2026-11-21_san_diego_uc_irvine,UC Irvine,10,"Madsen, Lauryn",True,26,1,6,0.167,1,5,0.2,0,0,,2,0,2,2,2,2,2,5,3
+2026-11-21_san_diego_uc_irvine,UC Irvine,7,"Gallegos, Gracie",True,35,2,9,0.222,0,3,0,3,4,0.75,0,5,5,0,3,3,1,2,7
+2026-11-21_san_diego_uc_irvine,UC Irvine,12,"Nahum, Shirel",True,33,7,15,0.467,0,5,0,1,2,0.5,2,3,5,2,2,0,0,1,15
+2026-11-21_san_diego_uc_irvine,UC Irvine,13,"Stores, Nohe'alani",False,8,3,4,0.75,0,0,,0,0,,0,1,1,1,0,2,0,0,6
+2026-11-21_san_diego_uc_irvine,UC Irvine,23,"White, Delaney",False,22,2,6,0.333,1,5,0.2,0,0,,1,1,2,4,1,0,0,2,5
+2026-11-21_san_diego_uc_irvine,UC Irvine,1,"Grant, Ameerah",False,3,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,1,0
+2026-11-21_san_diego_uc_irvine,UC Irvine,21,"Asidanya, Makiah",False,18,0,4,0,0,2,0,0,0,,2,1,3,0,1,2,0,0,0
+2026-11-21_san_diego_uc_irvine,UC Irvine,TM,TEAM,False,0,0,0,,0,0,,0,0,,0,1,1,0,0,1,0,0,0
+2026-11-21_san_diego_uc_irvine,San Diego,15,"Ruse, Eva",True,33,3,11,0.273,0,1,0,2,5,0.4,5,6,11,1,1,3,2,0,8
+2026-11-21_san_diego_uc_irvine,San Diego,9,"Pemberton, Kiera",True,37,4,9,0.444,2,6,0.333,4,4,1,1,7,8,1,1,3,0,3,14
+2026-11-21_san_diego_uc_irvine,San Diego,24,"Owens, Olivia",True,36,3,9,0.333,1,4,0.25,0,0,,1,4,5,3,4,5,0,2,7
+2026-11-21_san_diego_uc_irvine,San Diego,6,"Ray, Kylie",True,36,3,10,0.3,0,0,,2,4,0.5,3,7,10,3,8,5,0,0,8
+2026-11-21_san_diego_uc_irvine,San Diego,11,"Wagner, Sammie",True,28,3,6,0.5,1,4,0.25,0,0,,0,3,3,2,3,1,0,1,7
+2026-11-21_san_diego_uc_irvine,San Diego,20,"Barnett, Braelynn",False,9,1,1,1,0,0,,0,0,,0,1,1,2,0,1,0,0,2
+2026-11-21_san_diego_uc_irvine,San Diego,3,"Amor, Lilly",False,21,4,5,0.8,4,5,0.8,0,0,,0,0,0,1,0,2,0,0,12
+2026-11-21_san_diego_uc_irvine,San Diego,TM,TEAM,False,0,0,0,,0,0,,0,0,,1,1,2,0,0,3,0,0,0
+2026-11-21_san_jose_state_long_beach_st,Long Beach St.,21,"Berry, Kailyn",True,37,8,21,0.381,1,6,0.167,0,0,,0,11,11,4,1,2,0,1,17
+2026-11-21_san_jose_state_long_beach_st,Long Beach St.,2,"Akot, Rosie",True,21,3,5,0.6,1,2,0.5,0,0,,0,7,7,3,0,8,1,2,7
+2026-11-21_san_jose_state_long_beach_st,Long Beach St.,23,"Arvai, Noemi",True,35,3,4,0.75,0,1,0,2,2,1,3,6,9,4,1,3,0,0,8
+2026-11-21_san_jose_state_long_beach_st,Long Beach St.,10,"Taylor-Smith, Ebony",True,36,4,5,0.8,3,4,0.75,0,0,,0,4,4,2,0,1,0,1,11
+2026-11-21_san_jose_state_long_beach_st,Long Beach St.,4,"Dias, Ashanti",True,35,3,9,0.333,2,3,0.667,6,6,1,0,2,2,2,5,7,0,0,14
+2026-11-21_san_jose_state_long_beach_st,Long Beach St.,15,"Kujovic, Danijela",False,22,0,2,0,0,2,0,2,2,1,0,0,0,4,2,1,0,0,2
+2026-11-21_san_jose_state_long_beach_st,Long Beach St.,14,"Fernandez, Lucia Chico",False,9,0,0,,0,0,,0,2,0,0,0,0,0,2,3,0,0,0
+2026-11-21_san_jose_state_long_beach_st,Long Beach St.,12,"Taulani, Malia",False,5,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-21_san_jose_state_long_beach_st,Long Beach St.,TM,TEAM,False,0,0,0,,0,0,,0,0,,1,2,3,0,0,2,0,0,0
+2026-11-21_san_jose_state_long_beach_st,San José State,5,"Tolliver, Maleyni",True,13,1,8,0.125,0,0,,0,0,,1,0,1,1,2,1,1,0,2
+2026-11-21_san_jose_state_long_beach_st,San José State,7,"Cerqueira, Cristina Sanchez",True,25,5,10,0.5,1,4,0.25,1,5,0.2,0,7,7,3,1,4,1,3,12
+2026-11-21_san_jose_state_long_beach_st,San José State,17,"Mace, Erika",True,39,3,8,0.375,0,1,0,3,4,0.75,1,1,2,3,8,5,0,2,9
+2026-11-21_san_jose_state_long_beach_st,San José State,2,"Lorenz, Kayla",True,29,4,6,0.667,3,5,0.6,0,0,,1,1,2,0,0,1,0,0,11
+2026-11-21_san_jose_state_long_beach_st,San José State,23,"Blacklock, Adlee",True,37,3,11,0.273,2,7,0.286,1,2,0.5,1,7,8,2,1,3,0,0,9
+2026-11-21_san_jose_state_long_beach_st,San José State,6,"Bargal, Tamar",False,14,4,5,0.8,2,2,1,0,0,,1,1,2,5,1,2,0,0,10
+2026-11-21_san_jose_state_long_beach_st,San José State,77,"Blagrove, Eve",False,19,1,4,0.25,0,2,0,1,1,1,0,0,0,3,0,1,0,1,3
+2026-11-21_san_jose_state_long_beach_st,San José State,22,"Rodriguez, Sydnie",False,24,0,4,0,0,4,0,5,6,0.833,0,3,3,2,1,2,0,3,5
+2026-11-21_san_jose_state_long_beach_st,San José State,TM,TEAM,False,0,0,0,,0,0,,0,0,,2,1,3,0,0,0,0,0,0
+2026-11-22_san_francisco_csu_bakersfield,CSU Bakersfield,13,"Johnson, Elizabeth",True,17,3,4,0.75,0,0,,3,3,1,0,0,0,3,1,2,0,2,9
+2026-11-22_san_francisco_csu_bakersfield,CSU Bakersfield,2,"Moore, Mydrea",True,29,3,6,0.5,0,0,,0,2,0,3,2,5,4,2,6,1,3,6
+2026-11-22_san_francisco_csu_bakersfield,CSU Bakersfield,1,"Moore, Dresha",True,36,8,12,0.667,0,0,,2,2,1,3,5,8,4,0,4,0,1,18
+2026-11-22_san_francisco_csu_bakersfield,CSU Bakersfield,3,"Mitchell, Elyse",True,19,3,7,0.429,2,5,0.4,0,0,,2,0,2,5,0,1,0,2,8
+2026-11-22_san_francisco_csu_bakersfield,CSU Bakersfield,23,"Johnson, Madison",True,32,3,9,0.333,1,4,0.25,0,0,,1,4,5,2,3,2,0,1,7
+2026-11-22_san_francisco_csu_bakersfield,CSU Bakersfield,11,"Ahmed, Sofia",False,5,0,1,0,0,0,,0,0,,0,0,0,1,0,0,0,0,0
+2026-11-22_san_francisco_csu_bakersfield,CSU Bakersfield,21,"Warren, Malohni",False,16,1,4,0.25,1,4,0.25,0,0,,0,0,0,0,1,1,1,0,3
+2026-11-22_san_francisco_csu_bakersfield,CSU Bakersfield,0,"Oliver, Aloni",False,10,0,1,0,0,0,,2,2,1,0,3,3,0,0,2,0,2,2
+2026-11-22_san_francisco_csu_bakersfield,CSU Bakersfield,15,"Curry, Faith",False,10,0,3,0,0,3,0,0,0,,0,0,0,1,0,1,0,0,0
+2026-11-22_san_francisco_csu_bakersfield,CSU Bakersfield,4,"Ortiz, Nseije",False,26,2,8,0.25,0,5,0,1,1,1,1,2,3,1,7,4,0,1,5
+2026-11-22_san_francisco_csu_bakersfield,CSU Bakersfield,TM,TEAM,False,0,0,0,,0,0,,0,0,,2,3,5,0,0,0,0,0,0
+2026-11-22_san_francisco_csu_bakersfield,San Francisco,12,"Tausova, Natasa",True,19,2,4,0.5,1,3,0.333,0,0,,1,1,2,1,3,1,0,3,5
+2026-11-22_san_francisco_csu_bakersfield,San Francisco,3,"Mourino, Noelia",True,13,0,1,0,0,0,,0,0,,2,0,2,2,0,2,1,0,0
+2026-11-22_san_francisco_csu_bakersfield,San Francisco,10,"Mi, Savi",True,17,4,8,0.5,2,6,0.333,3,3,1,0,1,1,1,2,3,0,0,13
+2026-11-22_san_francisco_csu_bakersfield,San Francisco,9,"Cargol, Aina",True,27,5,5,1,2,2,1,3,4,0.75,1,1,2,2,5,2,0,2,15
+2026-11-22_san_francisco_csu_bakersfield,San Francisco,23,"Edokpaigbe, Candy",True,27,6,9,0.667,0,0,,4,8,0.5,3,2,5,0,3,2,0,1,16
+2026-11-22_san_francisco_csu_bakersfield,San Francisco,24,"Yenes, Lucia",False,18,5,9,0.556,2,4,0.5,3,3,1,1,3,4,2,2,0,0,3,15
+2026-11-22_san_francisco_csu_bakersfield,San Francisco,33,"Burliga, Maria",False,18,3,5,0.6,1,1,1,0,0,,0,5,5,2,2,1,1,1,7
+2026-11-22_san_francisco_csu_bakersfield,San Francisco,8,"Beggs, Emilie",False,17,2,3,0.667,2,3,0.667,0,0,,0,2,2,2,1,4,0,1,6
+2026-11-22_san_francisco_csu_bakersfield,San Francisco,6,"Menguc, Belize Ibanez",False,8,0,1,0,0,1,0,0,2,0,1,1,2,1,1,1,0,1,0
+2026-11-22_san_francisco_csu_bakersfield,San Francisco,0,"Babaya, Ines",False,3,0,0,,0,0,,1,2,0.5,0,1,1,2,0,1,0,1,1
+2026-11-22_san_francisco_csu_bakersfield,San Francisco,5,"Queeley, Jayda",False,10,0,2,0,0,1,0,0,0,,0,0,0,1,1,0,1,0,0
+2026-11-22_san_francisco_csu_bakersfield,San Francisco,14,"McGuff, Keiryn",False,8,0,1,0,0,0,,0,0,,0,0,0,0,0,1,0,0,0
+2026-11-22_san_francisco_csu_bakersfield,San Francisco,22,"Tirado, Paula",False,15,1,7,0.143,1,3,0.333,0,0,,0,0,0,0,2,1,0,0,3
+2026-11-22_san_francisco_csu_bakersfield,San Francisco,TM,TEAM,False,0,0,0,,0,0,,0,0,,3,4,7,0,0,0,0,0,0
+2026-11-22_uc_riverside_idaho_state,Idaho State,24,"Hutka, Maggie",True,27,5,10,0.5,0,0,,1,3,0.333,3,3,6,0,1,1,0,2,11
+2026-11-22_uc_riverside_idaho_state,Idaho State,21,"Valentine, Clare",True,24,1,3,0.333,0,1,0,2,2,1,3,2,5,3,1,2,1,3,4
+2026-11-22_uc_riverside_idaho_state,Idaho State,4,"Radnjic, Bojana",True,19,4,6,0.667,2,3,0.667,0,0,,1,0,1,1,0,1,0,3,10
+2026-11-22_uc_riverside_idaho_state,Idaho State,2,"Caldwell, Aspen",True,29,3,12,0.25,0,2,0,1,2,0.5,0,2,2,2,6,4,0,1,7
+2026-11-22_uc_riverside_idaho_state,Idaho State,22,"Wilkerson, Jazzy",True,20,1,5,0.2,1,4,0.25,0,0,,0,4,4,1,3,0,0,0,3
+2026-11-22_uc_riverside_idaho_state,Idaho State,10,"Arnason, Krystal",False,25,4,6,0.667,0,0,,0,0,,1,2,3,3,0,2,0,3,8
+2026-11-22_uc_riverside_idaho_state,Idaho State,13,"Wolfram, Asa",False,4,1,3,0.333,0,0,,0,0,,0,0,0,0,0,1,0,0,2
+2026-11-22_uc_riverside_idaho_state,Idaho State,25,"Guen, Aziliz Le",False,0,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-22_uc_riverside_idaho_state,Idaho State,23,"Bryant, Emma",False,13,0,0,,0,0,,8,8,1,3,2,5,0,0,1,0,0,8
+2026-11-22_uc_riverside_idaho_state,Idaho State,7,"Vukona, Gia",False,11,1,1,1,0,0,,0,0,,0,1,1,2,0,0,0,2,2
+2026-11-22_uc_riverside_idaho_state,Idaho State,18,"Gauffrenet, Maeva",False,28,1,5,0.2,1,4,0.25,6,8,0.75,0,0,0,0,1,1,0,1,9
+2026-11-22_uc_riverside_idaho_state,Idaho State,TM,TEAM,False,0,0,0,,0,0,,0,0,,2,1,3,0,0,0,0,0,0
+2026-11-22_uc_riverside_idaho_state,UC Riverside,21,"Tallon, Lucia Moreno",True,13,0,0,,0,0,,1,2,0.5,2,0,2,3,0,0,0,0,1
+2026-11-22_uc_riverside_idaho_state,UC Riverside,7,"Parahi, Graecyn",True,36,4,6,0.667,0,1,0,0,0,,0,2,2,3,0,2,1,1,8
+2026-11-22_uc_riverside_idaho_state,UC Riverside,22,"Swanson, Taylor",True,19,0,3,0,0,0,,1,2,0.5,0,0,0,2,0,2,1,0,1
+2026-11-22_uc_riverside_idaho_state,UC Riverside,1,"Polk, Kaylani",True,30,3,6,0.5,1,2,0.5,0,0,,1,5,6,2,2,8,1,1,7
+2026-11-22_uc_riverside_idaho_state,UC Riverside,3,"Gamble, London",True,35,4,8,0.5,1,2,0.5,3,3,1,1,4,5,4,5,3,0,0,12
+2026-11-22_uc_riverside_idaho_state,UC Riverside,24,"Lloyd, Kyori",False,29,2,10,0.2,1,7,0.143,2,4,0.5,1,2,3,4,2,3,0,1,7
+2026-11-22_uc_riverside_idaho_state,UC Riverside,5,"Pateman, Amy",False,13,1,5,0.2,0,3,0,2,2,1,1,2,3,1,1,0,0,1,4
+2026-11-22_uc_riverside_idaho_state,UC Riverside,11,"Mejia, Maria",False,20,1,1,1,0,0,,0,0,,0,1,1,2,0,4,0,0,2
+2026-11-22_uc_riverside_idaho_state,UC Riverside,20,"Tse, Dylan",False,5,0,0,,0,0,,2,2,1,0,0,0,0,0,0,0,0,2
+2026-11-22_uc_riverside_idaho_state,UC Riverside,TM,TEAM,False,0,0,0,,0,0,,0,0,,2,4,6,0,0,1,0,0,0
+2026-11-22_washington_cal_poly,Cal Poly,23,"Ulmer, Dessi",True,27,4,10,0.4,0,1,0,0,0,,1,2,3,3,0,2,1,0,8
+2026-11-22_washington_cal_poly,Cal Poly,0,"Seipler, Ysabella Von",True,30,2,4,0.5,1,2,0.5,0,0,,1,3,4,3,1,1,0,0,5
+2026-11-22_washington_cal_poly,Cal Poly,4,"Tauro, Maddy",True,22,4,7,0.571,2,2,1,5,6,0.833,0,0,0,3,0,5,0,0,15
+2026-11-22_washington_cal_poly,Cal Poly,1,"Lee, Sumer",True,24,0,4,0,0,1,0,1,2,0.5,0,3,3,3,0,2,1,1,1
+2026-11-22_washington_cal_poly,Cal Poly,24,"Butcher, Madison",True,24,1,3,0.333,0,1,0,0,0,,0,0,0,1,1,0,0,0,2
+2026-11-22_washington_cal_poly,Cal Poly,47,"Knapp, Avery",False,23,0,1,0,0,0,,0,0,,0,0,0,0,1,1,0,0,0
+2026-11-22_washington_cal_poly,Cal Poly,6,"Most, Lena",False,18,4,8,0.5,0,3,0,0,0,,2,2,4,3,2,0,0,1,8
+2026-11-22_washington_cal_poly,Cal Poly,8,"Peiffer, Katie",False,6,1,4,0.25,1,3,0.333,0,0,,0,2,2,0,1,0,0,0,3
+2026-11-22_washington_cal_poly,Cal Poly,3,"Skrzyniarz, Ella",False,10,0,2,0,0,1,0,0,0,,0,0,0,1,1,1,0,0,0
+2026-11-22_washington_cal_poly,Cal Poly,2,"Alexander, Mecca",False,16,0,1,0,0,0,,0,0,,0,0,0,5,1,0,0,0,0
+2026-11-22_washington_cal_poly,Cal Poly,TM,TEAM,False,0,0,0,,0,0,,0,0,,1,2,3,0,0,1,0,0,0
+2026-11-22_washington_cal_poly,Washington,21,"McGaughy, Brynn",True,21,6,9,0.667,1,3,0.333,4,4,1,1,1,2,1,1,2,1,0,17
+2026-11-22_washington_cal_poly,Washington,18,"Trygger, Tilda",True,19,5,5,1,1,1,1,7,7,1,1,5,6,0,1,0,0,0,18
+2026-11-22_washington_cal_poly,Washington,3,"Coppinger, Devin",True,23,1,2,0.5,1,2,0.5,1,2,0.5,0,1,1,1,1,2,0,0,4
+2026-11-22_washington_cal_poly,Washington,2,"Howell, Avery",True,26,5,11,0.455,3,8,0.375,2,2,1,1,3,4,0,4,0,0,3,15
+2026-11-22_washington_cal_poly,Washington,0,"Sellers, Sayvia",True,25,3,7,0.429,3,5,0.6,0,0,,0,1,1,1,5,0,1,2,9
+2026-11-22_washington_cal_poly,Washington,8,"McLean, Daniella",False,14,1,1,1,0,0,,0,0,,1,1,2,1,0,1,1,0,2
+2026-11-22_washington_cal_poly,Washington,42,"Toman, Petra",False,13,1,4,0.25,0,3,0,0,0,,2,1,3,0,1,0,0,0,2
+2026-11-22_washington_cal_poly,Washington,25,"Garcia, Amayah",False,23,3,5,0.6,2,4,0.5,2,2,1,1,4,5,3,1,1,0,0,10
+2026-11-22_washington_cal_poly,Washington,1,"Carlson, Brooke",False,21,2,5,0.4,1,2,0.5,0,1,0,0,1,1,2,4,0,0,0,5
+2026-11-22_washington_cal_poly,Washington,24,"Huard, Macey",False,15,3,8,0.375,3,8,0.375,2,2,1,0,3,3,0,1,1,0,0,11
+2026-11-22_washington_cal_poly,Washington,TM,TEAM,False,0,0,0,,0,0,,0,0,,3,3,6,0,0,0,0,0,0
+2026-11-24_portland_state_cal_st_fullerton,Cal St. Fullerton,23,"Maxwell, Talia",True,28,3,8,0.375,0,0,,2,3,0.667,1,7,8,2,0,1,0,4,8
+2026-11-24_portland_state_cal_st_fullerton,Cal St. Fullerton,10,"Swindle, Dylan",True,37,6,12,0.5,3,6,0.5,5,5,1,1,1,2,1,3,0,0,0,20
+2026-11-24_portland_state_cal_st_fullerton,Cal St. Fullerton,5,"Sutisna, Maxine",True,20,3,5,0.6,1,1,1,1,3,0.333,0,0,0,3,0,1,0,1,8
+2026-11-24_portland_state_cal_st_fullerton,Cal St. Fullerton,4,"Falsdottir, Jana",True,31,4,8,0.5,1,4,0.25,0,0,,0,2,2,3,2,4,0,2,9
+2026-11-24_portland_state_cal_st_fullerton,Cal St. Fullerton,24,"Aragon, Juliana",True,33,5,8,0.625,2,3,0.667,6,7,0.857,0,1,1,0,5,4,0,1,18
+2026-11-24_portland_state_cal_st_fullerton,Cal St. Fullerton,12,"Dreessen, Alyssa",False,5,1,1,1,0,0,,0,0,,1,2,3,1,0,0,0,0,2
+2026-11-24_portland_state_cal_st_fullerton,Cal St. Fullerton,3,"Ffrench, Shadel",False,2,0,0,,0,0,,0,0,,0,3,3,0,0,0,0,0,0
+2026-11-24_portland_state_cal_st_fullerton,Cal St. Fullerton,33,"Wilcox, Anasia",False,5,0,2,0,0,0,,0,0,,0,0,0,2,0,0,0,0,0
+2026-11-24_portland_state_cal_st_fullerton,Cal St. Fullerton,2,"Cassell, Ashari",False,19,3,7,0.429,0,1,0,3,3,1,0,2,2,2,4,1,0,1,9
+2026-11-24_portland_state_cal_st_fullerton,Cal St. Fullerton,11,"King, Nyemah",False,1,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-24_portland_state_cal_st_fullerton,Cal St. Fullerton,1,"Moon, Mimi",False,19,4,8,0.5,0,2,0,0,0,,2,3,5,2,1,1,0,1,8
+2026-11-24_portland_state_cal_st_fullerton,Cal St. Fullerton,TM,TEAM,False,0,0,0,,0,0,,0,0,,3,0,3,0,0,0,0,0,0
+2026-11-24_portland_state_cal_st_fullerton,Portland State,33,"Dunn, Nihoa",True,33,8,10,0.8,0,0,,6,9,0.667,4,6,10,2,1,0,0,0,22
+2026-11-24_portland_state_cal_st_fullerton,Portland State,10,"Munk, Kirstine",True,13,1,5,0.2,0,0,,0,0,,3,2,5,2,2,1,0,0,2
+2026-11-24_portland_state_cal_st_fullerton,Portland State,0,"Colvin, Teagan",True,27,5,16,0.312,0,4,0,0,0,,4,3,7,5,5,3,0,2,10
+2026-11-24_portland_state_cal_st_fullerton,Portland State,12,"Brown, Kyleigh",True,39,10,16,0.625,5,7,0.714,4,4,1,1,2,3,4,3,5,1,1,29
+2026-11-24_portland_state_cal_st_fullerton,Portland State,3,"Torres-Kahapea, Laynee",True,33,4,13,0.308,2,2,1,1,2,0.5,0,4,4,2,4,2,0,3,11
+2026-11-24_portland_state_cal_st_fullerton,Portland State,23,"Zuniga, Emma",False,27,1,1,1,0,0,,0,0,,0,4,4,2,1,0,2,0,2
+2026-11-24_portland_state_cal_st_fullerton,Portland State,5,"Collins, Liv",False,3,0,0,,0,0,,0,0,,1,0,1,1,0,0,0,1,0
+2026-11-24_portland_state_cal_st_fullerton,Portland State,25,"Barhoum, Sara",False,25,1,4,0.25,0,3,0,1,2,0.5,0,2,2,1,1,2,0,1,3
+2026-11-24_portland_state_cal_st_fullerton,Portland State,TM,TEAM,False,0,0,0,,0,0,,0,0,,2,1,3,0,0,0,0,0,0
+2026-11-24_uc_san_diego_whittier,Whittier,20,"Owens, Armani",True,21,3,9,0.333,0,1,0,2,2,1,2,3,5,3,0,3,0,1,8
+2026-11-24_uc_san_diego_whittier,Whittier,15,"Perkins, Kennedy",True,29,0,9,0,0,7,0,0,0,,4,1,5,1,1,5,0,2,0
+2026-11-24_uc_san_diego_whittier,Whittier,12,"Castagna, Delaney",True,16,0,2,0,0,0,,1,6,0.167,1,2,3,1,1,0,0,0,1
+2026-11-24_uc_san_diego_whittier,Whittier,7,"Valencia, Alexia",True,20,0,7,0,0,1,0,0,0,,0,4,4,0,0,5,0,0,0
+2026-11-24_uc_san_diego_whittier,Whittier,23,"Rosales, Yaneli",True,35,0,9,0,0,5,0,6,7,0.857,2,3,5,0,0,5,1,1,6
+2026-11-24_uc_san_diego_whittier,Whittier,44,"Butler, Arianna",False,7,1,2,0.5,0,0,,0,0,,0,2,2,2,0,1,0,0,2
+2026-11-24_uc_san_diego_whittier,Whittier,2,"Beltran, Helen Rosales",False,19,1,3,0.333,1,3,0.333,0,0,,0,1,1,1,0,1,0,0,3
+2026-11-24_uc_san_diego_whittier,Whittier,5,"Borgna, Jayden",False,13,0,1,0,0,0,,1,2,0.5,0,1,1,2,0,0,0,1,1
+2026-11-24_uc_san_diego_whittier,Whittier,25,"Lopez, Aliyah",False,10,1,2,0.5,0,0,,0,0,,2,0,2,0,0,0,0,0,2
+2026-11-24_uc_san_diego_whittier,Whittier,24,"Blum, Isabella",False,12,1,5,0.2,0,1,0,0,0,,1,0,1,2,0,4,0,1,2
+2026-11-24_uc_san_diego_whittier,Whittier,21,"Nitta, Lanakila",False,18,1,4,0.25,0,1,0,0,0,,1,0,1,1,0,1,0,0,2
+2026-11-24_uc_san_diego_whittier,Whittier,TM,TEAM,False,0,0,0,,0,0,,0,0,,1,2,3,0,0,1,0,0,0
+2026-11-24_uc_san_diego_whittier,UC San Diego,11,"Condron, Erin",True,13,4,7,0.571,0,0,,0,0,,0,4,4,1,1,0,2,2,8
+2026-11-24_uc_san_diego_whittier,UC San Diego,13,"Feiman, Lev",True,18,4,6,0.667,0,1,0,0,0,,1,2,3,3,3,2,0,3,8
+2026-11-24_uc_san_diego_whittier,UC San Diego,22,"Cummins, Alexandra",True,25,5,8,0.625,4,7,0.571,0,0,,0,5,5,1,0,0,0,1,14
+2026-11-24_uc_san_diego_whittier,UC San Diego,10,"Maxie, Dymonique",True,14,3,4,0.75,1,2,0.5,2,2,1,1,1,2,0,4,0,0,2,9
+2026-11-24_uc_san_diego_whittier,UC San Diego,12,"Smith, Rosa",True,17,2,8,0.25,1,7,0.143,2,2,1,0,1,1,1,5,0,0,1,7
+2026-11-24_uc_san_diego_whittier,UC San Diego,3,"Jones, Tatum",False,11,1,1,1,0,0,,1,2,0.5,1,0,1,2,0,0,2,0,3
+2026-11-24_uc_san_diego_whittier,UC San Diego,0,"Gbemuotor, Jite",False,13,2,2,1,0,0,,1,1,1,0,7,7,3,1,1,2,1,5
+2026-11-24_uc_san_diego_whittier,UC San Diego,21,"Roberts, Megan",False,17,6,11,0.545,6,11,0.545,0,0,,0,1,1,0,0,1,0,0,18
+2026-11-24_uc_san_diego_whittier,UC San Diego,20,"Sin, Sadie",False,18,4,8,0.5,2,5,0.4,0,0,,1,2,3,0,5,0,1,2,10
+2026-11-24_uc_san_diego_whittier,UC San Diego,8,"Mulvanny, Noelle",False,18,2,3,0.667,0,0,,1,2,0.5,2,3,5,1,1,1,1,1,5
+2026-11-24_uc_san_diego_whittier,UC San Diego,7,"Cook, Emma",False,18,3,7,0.429,0,1,0,2,2,1,0,2,2,1,3,0,1,4,8
+2026-11-24_uc_san_diego_whittier,UC San Diego,2,"Fairwell, Michaela",False,18,4,6,0.667,1,1,1,3,4,0.75,1,6,7,3,5,2,1,2,12
+2026-11-24_uc_san_diego_whittier,UC San Diego,TM,TEAM,False,0,0,0,,0,0,,0,0,,4,1,5,0,0,0,0,0,0
+2026-11-24_utah_valley_byu,BYU,3,"Yussuf, Bolanle",True,11,2,3,0.667,0,0,,0,0,,1,1,2,3,0,2,1,3,4
+2026-11-24_utah_valley_byu,BYU,7,"Hamlin, Olivia",True,23,4,14,0.286,1,7,0.143,6,6,1,1,1,2,2,0,1,0,0,15
+2026-11-24_utah_valley_byu,BYU,24,"Cannon, Brinley",True,25,5,7,0.714,3,4,0.75,2,2,1,1,2,3,1,6,0,0,2,15
+2026-11-24_utah_valley_byu,BYU,11,"Gibb, Delaney",True,25,1,10,0.1,1,7,0.143,0,0,,0,2,2,2,3,4,0,2,3
+2026-11-24_utah_valley_byu,BYU,10,"Woolston, Kailey",True,29,4,10,0.4,4,9,0.444,0,1,0,1,7,8,0,0,3,0,0,12
+2026-11-24_utah_valley_byu,BYU,30,"Traore, Mariam",False,12,2,2,1,0,0,,0,2,0,5,2,7,2,3,1,1,1,4
+2026-11-24_utah_valley_byu,BYU,12,"Sakalas, Stella",False,4,2,2,1,2,2,1,0,0,,0,1,1,2,0,0,0,1,6
+2026-11-24_utah_valley_byu,BYU,6,"Seumanutafa, Vahayliah",False,1,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-24_utah_valley_byu,BYU,1,"Notoa, Prasayus",False,18,2,5,0.4,1,2,0.5,0,0,,2,2,4,2,6,1,0,1,5
+2026-11-24_utah_valley_byu,BYU,2,"Benally, Sydney",False,29,3,8,0.375,2,4,0.5,0,0,,1,4,5,2,4,3,0,0,8
+2026-11-24_utah_valley_byu,BYU,14,"Taylor, Kambree",False,23,2,7,0.286,1,4,0.25,0,1,0,4,5,9,3,2,1,1,1,5
+2026-11-24_utah_valley_byu,BYU,TM,TEAM,False,0,0,0,,0,0,,0,0,,2,4,6,0,0,0,0,0,0
+2026-11-24_utah_valley_byu,Utah Valley,30,"Gentry, Elizabeth",True,32,3,8,0.375,0,2,0,4,4,1,2,8,10,2,1,2,2,1,10
+2026-11-24_utah_valley_byu,Utah Valley,24,"Johnson, Lauren",True,31,2,11,0.182,1,5,0.2,2,4,0.5,2,2,4,2,1,2,1,2,7
+2026-11-24_utah_valley_byu,Utah Valley,2,"Shreeve, Anna",True,30,2,7,0.286,1,3,0.333,1,2,0.5,0,2,2,1,2,3,0,1,6
+2026-11-24_utah_valley_byu,Utah Valley,5,"Blackham, Cambree",True,36,2,8,0.25,0,4,0,4,4,1,2,0,2,2,6,2,0,0,8
+2026-11-24_utah_valley_byu,Utah Valley,21,"Tanuvasa, Naia",True,26,2,4,0.5,1,2,0.5,0,0,,0,7,7,3,1,4,0,3,5
+2026-11-24_utah_valley_byu,Utah Valley,7,"Kitchen, Kendra",False,10,0,1,0,0,0,,0,0,,0,1,1,2,0,2,0,0,0
+2026-11-24_utah_valley_byu,Utah Valley,20,"Johnson, Gracie",False,8,0,3,0,0,2,0,2,2,1,1,1,2,0,0,0,1,0,2
+2026-11-24_utah_valley_byu,Utah Valley,8,"Clark, Tabi",False,13,2,4,0.5,2,3,0.667,0,0,,0,2,2,1,0,0,0,0,6
+2026-11-24_utah_valley_byu,Utah Valley,0,"Stephens, Olivia",False,8,0,2,0,0,1,0,2,2,1,1,0,1,1,0,1,0,0,2
+2026-11-24_utah_valley_byu,Utah Valley,12,"McKenna, Maren",False,6,1,4,0.25,0,2,0,0,0,,0,0,0,1,0,0,0,1,2
+2026-11-24_utah_valley_byu,Utah Valley,TM,TEAM,False,0,0,0,,0,0,,0,0,,0,2,2,0,0,1,0,0,0
+2026-11-25_portland_uc_santa_barbara,UC Santa Barbara,0,"Steiner, Nicole",True,23,1,3,0.333,0,0,,0,4,0,1,1,2,3,0,5,0,0,2
+2026-11-25_portland_uc_santa_barbara,UC Santa Barbara,2,"Borter, Zoe",True,37,8,12,0.667,4,6,0.667,3,5,0.6,2,1,3,3,3,7,0,0,23
+2026-11-25_portland_uc_santa_barbara,UC Santa Barbara,7,"Flores, Karisma",True,19,6,12,0.5,3,6,0.5,0,0,,1,0,1,5,1,8,0,2,15
+2026-11-25_portland_uc_santa_barbara,UC Santa Barbara,24,"Zonzon-Huyghe, Naomy",True,32,0,2,0,0,1,0,3,4,0.75,3,3,6,2,1,0,0,1,3
+2026-11-25_portland_uc_santa_barbara,UC Santa Barbara,12,"Naro, Maddie",True,37,0,3,0,0,3,0,0,0,,0,5,5,0,3,2,0,3,0
+2026-11-25_portland_uc_santa_barbara,UC Santa Barbara,25,"Lipkin, Charlotte",False,1,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-25_portland_uc_santa_barbara,UC Santa Barbara,10,"Anderson, Olivia",False,16,0,4,0,0,0,,4,4,1,0,3,3,5,0,3,1,0,4
+2026-11-25_portland_uc_santa_barbara,UC Santa Barbara,11,"Heyn, Sarah",False,0,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-25_portland_uc_santa_barbara,UC Santa Barbara,15,"Andersen, Chauncey",False,24,6,11,0.545,1,5,0.2,3,6,0.5,1,7,8,5,0,1,1,0,16
+2026-11-25_portland_uc_santa_barbara,UC Santa Barbara,3,"Hashemian-Orr, Mauriana",False,3,1,2,0.5,0,1,0,0,0,,0,0,0,1,1,1,0,0,2
+2026-11-25_portland_uc_santa_barbara,UC Santa Barbara,32,"Shaw, Zoe",False,8,0,1,0,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-25_portland_uc_santa_barbara,UC Santa Barbara,TM,TEAM,False,0,0,0,,0,0,,0,0,,0,1,1,0,0,1,0,0,0
+2026-11-25_portland_uc_santa_barbara,Portland,20,"Spear, Lainey",True,28,8,12,0.667,0,3,0,6,11,0.545,0,0,0,2,1,2,0,2,22
+2026-11-25_portland_uc_santa_barbara,Portland,44,"Dalan, Julia",True,25,4,4,1,0,0,,2,2,1,2,4,6,1,1,2,4,0,10
+2026-11-25_portland_uc_santa_barbara,Portland,22,"Mogel, Rhyan",True,33,4,8,0.5,0,0,,4,4,1,2,3,5,1,4,3,0,5,12
+2026-11-25_portland_uc_santa_barbara,Portland,2,"Ananiev, Dyani",True,18,2,6,0.333,2,5,0.4,0,0,,0,1,1,5,2,1,0,3,6
+2026-11-25_portland_uc_santa_barbara,Portland,3,"Dallow, Florence",True,25,1,7,0.143,0,1,0,4,4,1,0,3,3,3,2,4,0,2,6
+2026-11-25_portland_uc_santa_barbara,Portland,9,"Kennedy, Jada",False,10,0,1,0,0,0,,2,2,1,0,2,2,2,0,2,0,0,2
+2026-11-25_portland_uc_santa_barbara,Portland,4,"Hokianga, Pahlyss",False,14,0,0,,0,0,,6,7,0.857,2,0,2,3,2,1,0,0,6
+2026-11-25_portland_uc_santa_barbara,Portland,1,"Mangan, Sara",False,31,2,5,0.4,0,1,0,0,0,,1,3,4,3,2,1,0,1,4
+2026-11-25_portland_uc_santa_barbara,Portland,12,"Smith, Brynn",False,5,2,4,0.5,0,1,0,0,0,,0,1,1,1,0,0,0,0,4
+2026-11-25_portland_uc_santa_barbara,Portland,7,"Barbosa, Tiffany",False,11,1,5,0.2,0,2,0,1,2,0.5,0,3,3,3,1,1,0,2,3
+2026-11-25_portland_uc_santa_barbara,Portland,TM,TEAM,False,0,0,0,,0,0,,0,0,,0,2,2,0,0,2,0,0,0
+2026-11-27_california_baptist_idaho,Idaho,8,"Salave'a, Keanna",True,29,7,13,0.538,0,0,,0,0,,3,4,7,3,0,3,2,0,14
+2026-11-27_california_baptist_idaho,Idaho,14,"Kangur, Katlin",True,17,1,3,0.333,0,2,0,0,0,,1,3,4,1,1,3,1,0,2
+2026-11-27_california_baptist_idaho,Idaho,37,"Pinheiro, Ana",True,25,2,8,0.25,1,5,0.2,6,6,1,2,2,4,3,4,3,1,2,11
+2026-11-27_california_baptist_idaho,Idaho,5,"Uriarte, Ella",True,32,5,13,0.385,1,7,0.143,0,0,,1,1,2,3,4,1,0,2,11
+2026-11-27_california_baptist_idaho,Idaho,4,"Hassmann, Hope",True,34,5,11,0.455,1,2,0.5,0,0,,1,3,4,3,4,2,0,3,11
+2026-11-27_california_baptist_idaho,Idaho,24,"Riddell, Aniyah",False,11,1,1,1,0,0,,0,0,,0,3,3,3,0,0,0,0,2
+2026-11-27_california_baptist_idaho,Idaho,10,"Boesel, Jacey",False,26,6,11,0.545,4,6,0.667,2,2,1,1,7,8,4,3,1,0,1,18
+2026-11-27_california_baptist_idaho,Idaho,32,"Pukis, Brynna",False,17,2,7,0.286,2,6,0.333,0,0,,0,3,3,4,0,0,0,0,6
+2026-11-27_california_baptist_idaho,Idaho,23,"Silva, Ana Beatriz Passos Alves da",False,9,1,5,0.2,0,3,0,0,0,,1,1,2,1,1,2,0,0,2
+2026-11-27_california_baptist_idaho,Idaho,TM,TEAM,False,0,0,0,,0,0,,0,0,,5,2,7,0,0,0,0,0,0
+2026-11-27_california_baptist_idaho,California Baptist,4,"Hess, Reyleigh",True,15,0,2,0,0,2,0,0,0,,0,2,2,0,0,1,1,0,0
+2026-11-27_california_baptist_idaho,California Baptist,25,"Brecelj, Spela",True,28,4,10,0.4,1,6,0.167,0,0,,1,3,4,2,1,3,1,0,9
+2026-11-27_california_baptist_idaho,California Baptist,13,"Olsen, Lauren",True,38,7,15,0.467,0,4,0,1,3,0.333,0,5,5,3,0,3,0,1,15
+2026-11-27_california_baptist_idaho,California Baptist,11,"Alonso, Sofia",True,30,4,12,0.333,1,4,0.25,1,2,0.5,0,6,6,3,4,1,0,1,10
+2026-11-27_california_baptist_idaho,California Baptist,24,"Briggs, Chloe",True,37,4,9,0.444,1,5,0.2,7,8,0.875,1,3,4,2,1,3,2,0,16
+2026-11-27_california_baptist_idaho,California Baptist,15,"Willardson, McKinley",False,19,5,10,0.5,0,4,0,0,0,,5,1,6,1,0,2,0,0,10
+2026-11-27_california_baptist_idaho,California Baptist,3,"Agnew, Josie",False,27,2,5,0.4,0,3,0,2,4,0.5,4,3,7,2,2,2,0,3,6
+2026-11-27_california_baptist_idaho,California Baptist,12,"Grieger, Sienna",False,6,1,2,0.5,1,2,0.5,0,0,,0,0,0,0,0,1,0,0,3
+2026-11-27_california_baptist_idaho,California Baptist,TM,TEAM,False,0,0,0,,0,0,,0,0,,3,4,7,0,0,1,0,0,0
+2026-11-27_csun_st_thomas,St. Thomas,14,"McCall, Autumn",True,18,0,2,0,0,2,0,2,2,1,0,1,1,0,0,0,0,3,2
+2026-11-27_csun_st_thomas,St. Thomas,24,"Sand, Alyssa",True,29,7,17,0.412,1,4,0.25,2,4,0.5,2,9,11,1,0,3,1,2,17
+2026-11-27_csun_st_thomas,St. Thomas,21,"Voll, Samantha",True,28,4,10,0.4,1,5,0.2,2,4,0.5,4,4,8,2,4,2,0,2,11
+2026-11-27_csun_st_thomas,St. Thomas,30,"Hauge, Laura",True,17,1,6,0.167,1,4,0.25,0,0,,0,0,0,1,3,0,0,0,3
+2026-11-27_csun_st_thomas,St. Thomas,12,"Werner, Mikayla",True,27,3,10,0.3,0,2,0,1,2,0.5,3,2,5,2,2,1,0,0,7
+2026-11-27_csun_st_thomas,St. Thomas,13,"Rath, Jayci",False,25,3,6,0.5,2,4,0.5,0,0,,1,3,4,1,1,0,0,1,8
+2026-11-27_csun_st_thomas,St. Thomas,32,"Gardner, Savanah",False,0,0,1,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-27_csun_st_thomas,St. Thomas,52,"McGowan, Savannah",False,21,5,10,0.5,0,1,0,0,0,,4,2,6,1,1,1,0,0,10
+2026-11-27_csun_st_thomas,St. Thomas,3,"Kovacic, Maya",False,7,0,0,,0,0,,0,0,,0,1,1,1,1,0,0,1,0
+2026-11-27_csun_st_thomas,St. Thomas,22,"Vallance, Abbey",False,28,1,6,0.167,0,2,0,0,0,,0,1,1,0,1,1,0,0,2
+2026-11-27_csun_st_thomas,St. Thomas,TM,TEAM,False,0,0,0,,0,0,,0,0,,1,2,3,0,0,1,0,0,0
+2026-11-27_csun_st_thomas,CSUN,34,"Bernard, Nadia",True,18,1,3,0.333,0,0,,0,0,,1,2,3,2,0,2,2,0,2
+2026-11-27_csun_st_thomas,CSUN,16,"Cocuzza, Carlotta",True,26,4,6,0.667,0,0,,0,1,0,1,5,6,3,1,6,0,1,8
+2026-11-27_csun_st_thomas,CSUN,2,"White, Saray",True,20,1,3,0.333,1,1,1,1,2,0.5,1,4,5,2,1,3,1,0,4
+2026-11-27_csun_st_thomas,CSUN,8,"Filemu, Kira-May",True,33,4,11,0.364,2,7,0.286,0,0,,0,5,5,3,2,3,0,1,10
+2026-11-27_csun_st_thomas,CSUN,33,"Nazário, Rita",True,37,4,9,0.444,3,7,0.429,3,3,1,0,4,4,2,2,4,0,2,14
+2026-11-27_csun_st_thomas,CSUN,21,"Canadell, Jana",False,3,1,1,1,0,0,,0,0,,0,0,0,0,0,1,0,1,2
+2026-11-27_csun_st_thomas,CSUN,15,"Nweze, Princess Okafor",False,22,3,6,0.5,0,0,,0,2,0,2,4,6,2,0,1,0,1,6
+2026-11-27_csun_st_thomas,CSUN,6,"Kabada, Hodaya",False,26,2,8,0.25,0,5,0,0,0,,0,6,6,0,0,1,0,1,4
+2026-11-27_csun_st_thomas,CSUN,1,"Moody, Amya",False,15,2,8,0.25,0,2,0,0,0,,0,0,0,1,2,0,0,1,4
+2026-11-27_csun_st_thomas,CSUN,TM,TEAM,False,0,0,0,,0,0,,0,0,,6,2,8,0,0,0,0,0,0
+2026-11-27_uc_irvine_jacksonville_state,Jacksonville State,34,"Ward, Camden",True,29,1,8,0.125,0,0,,2,4,0.5,3,4,7,2,0,3,2,0,4
+2026-11-27_uc_irvine_jacksonville_state,Jacksonville State,6,"Jackson, Solene",True,22,1,1,1,0,0,,4,6,0.667,1,2,3,0,0,4,0,0,6
+2026-11-27_uc_irvine_jacksonville_state,Jacksonville State,1,"Corporan, Kamryn",True,24,2,8,0.25,0,1,0,2,2,1,0,4,4,3,4,7,0,2,6
+2026-11-27_uc_irvine_jacksonville_state,Jacksonville State,21,"Thornsbury, Kyera",True,32,3,5,0.6,1,1,1,2,2,1,0,5,5,3,2,2,0,2,9
+2026-11-27_uc_irvine_jacksonville_state,Jacksonville State,11,"Monson, Emily",True,27,4,9,0.444,0,1,0,0,0,,0,2,2,5,0,2,0,0,8
+2026-11-27_uc_irvine_jacksonville_state,Jacksonville State,10,"Skog, Anna",False,9,0,1,0,0,0,,0,0,,1,0,1,0,0,0,0,0,0
+2026-11-27_uc_irvine_jacksonville_state,Jacksonville State,33,"Hänsel, Meja",False,9,0,2,0,0,2,0,0,0,,0,1,1,0,1,2,0,1,0
+2026-11-27_uc_irvine_jacksonville_state,Jacksonville State,13,"Jiménez, Rocio",False,5,1,2,0.5,0,0,,0,0,,0,0,0,0,0,0,0,0,2
+2026-11-27_uc_irvine_jacksonville_state,Jacksonville State,9,"Chnina, Kayna",False,4,0,2,0,0,0,,0,0,,1,0,1,0,0,1,0,0,0
+2026-11-27_uc_irvine_jacksonville_state,Jacksonville State,5,"Fernandez, Nahia",False,7,0,1,0,0,1,0,0,0,,0,1,1,2,0,0,0,0,0
+2026-11-27_uc_irvine_jacksonville_state,Jacksonville State,0,"Morales, Gabby",False,32,1,8,0.125,1,8,0.125,0,0,,0,3,3,2,2,5,0,2,3
+2026-11-27_uc_irvine_jacksonville_state,Jacksonville State,TM,TEAM,False,0,0,0,,0,0,,0,0,,2,6,8,0,0,1,0,0,0
+2026-11-27_uc_irvine_jacksonville_state,UC Irvine,14,"Hanson, Summah",True,21,1,7,0.143,0,4,0,0,0,,2,3,5,2,0,0,1,4,2
+2026-11-27_uc_irvine_jacksonville_state,UC Irvine,23,"White, Delaney",True,22,5,8,0.625,4,7,0.571,1,1,1,1,2,3,2,5,0,0,0,15
+2026-11-27_uc_irvine_jacksonville_state,UC Irvine,10,"Madsen, Lauryn",True,18,2,4,0.5,2,4,0.5,0,0,,0,1,1,1,0,2,0,3,6
+2026-11-27_uc_irvine_jacksonville_state,UC Irvine,7,"Gallegos, Gracie",True,20,5,10,0.5,0,2,0,2,3,0.667,0,3,3,0,4,0,0,0,12
+2026-11-27_uc_irvine_jacksonville_state,UC Irvine,2,"Young, Ahrray",True,21,2,9,0.222,0,1,0,2,2,1,0,4,4,0,1,0,0,2,6
+2026-11-27_uc_irvine_jacksonville_state,UC Irvine,15,"Hanson, Alleah",False,5,1,1,1,0,0,,0,0,,0,2,2,0,0,1,1,1,2
+2026-11-27_uc_irvine_jacksonville_state,UC Irvine,13,"Stores, Nohe'alani",False,9,2,2,1,0,0,,0,0,,1,2,3,1,0,0,0,3,4
+2026-11-27_uc_irvine_jacksonville_state,UC Irvine,1,"Grant, Ameerah",False,7,2,2,1,0,0,,3,4,0.75,0,0,0,1,1,1,0,2,7
+2026-11-27_uc_irvine_jacksonville_state,UC Irvine,8,"Miller, Sarah",False,23,3,8,0.375,2,5,0.4,2,2,1,0,1,1,4,1,1,0,0,10
+2026-11-27_uc_irvine_jacksonville_state,UC Irvine,22,"Noa, Reese",False,6,0,0,,0,0,,0,0,,0,0,0,0,0,1,0,1,0
+2026-11-27_uc_irvine_jacksonville_state,UC Irvine,21,"Asidanya, Makiah",False,17,3,5,0.6,2,3,0.667,0,0,,0,3,3,4,2,1,0,2,8
+2026-11-27_uc_irvine_jacksonville_state,UC Irvine,12,"Nahum, Shirel",False,21,4,8,0.5,1,2,0.5,2,2,1,1,2,3,1,4,1,0,2,11
+2026-11-27_uc_irvine_jacksonville_state,UC Irvine,11,"Hernandez, Haley",False,10,1,1,1,0,0,,0,0,,0,0,0,1,1,2,0,0,2
+2026-11-27_uc_irvine_jacksonville_state,UC Irvine,TM,TEAM,False,0,0,0,,0,0,,0,0,,1,5,6,0,0,0,0,0,0
+2026-11-28_arizona_state_csu_bakersfield,CSU Bakersfield,13,"Johnson, Elizabeth",True,17,4,5,0.8,0,0,,1,1,1,5,4,9,4,0,0,0,1,9
+2026-11-28_arizona_state_csu_bakersfield,CSU Bakersfield,2,"Moore, Mydrea",True,21,2,7,0.286,0,2,0,0,0,,2,0,2,5,1,0,0,0,4
+2026-11-28_arizona_state_csu_bakersfield,CSU Bakersfield,1,"Moore, Dresha",True,24,4,13,0.308,0,0,,3,4,0.75,1,4,5,3,0,6,1,1,11
+2026-11-28_arizona_state_csu_bakersfield,CSU Bakersfield,23,"Johnson, Madison",True,29,0,5,0,0,2,0,0,0,,0,3,3,1,5,3,0,1,0
+2026-11-28_arizona_state_csu_bakersfield,CSU Bakersfield,0,"Oliver, Aloni",True,15,2,4,0.5,0,1,0,1,1,1,0,1,1,1,0,5,1,1,5
+2026-11-28_arizona_state_csu_bakersfield,CSU Bakersfield,11,"Ahmed, Sofia",False,8,1,1,1,0,0,,0,2,0,0,2,2,0,1,0,0,1,2
+2026-11-28_arizona_state_csu_bakersfield,CSU Bakersfield,5,"Hudson, Hunter",False,9,0,2,0,0,0,,0,0,,1,0,1,1,0,0,0,0,0
+2026-11-28_arizona_state_csu_bakersfield,CSU Bakersfield,21,"Warren, Malohni",False,15,0,2,0,0,2,0,0,0,,0,0,0,1,0,0,0,0,0
+2026-11-28_arizona_state_csu_bakersfield,CSU Bakersfield,3,"Mitchell, Elyse",False,22,1,9,0.111,0,5,0,0,0,,1,1,2,0,1,2,0,0,2
+2026-11-28_arizona_state_csu_bakersfield,CSU Bakersfield,15,"Curry, Faith",False,15,0,3,0,0,1,0,0,0,,0,1,1,1,0,0,0,0,0
+2026-11-28_arizona_state_csu_bakersfield,CSU Bakersfield,4,"Ortiz, Nseije",False,25,3,6,0.5,2,4,0.5,0,0,,1,1,2,2,2,3,0,1,8
+2026-11-28_arizona_state_csu_bakersfield,CSU Bakersfield,TM,TEAM,False,0,0,0,,0,0,,0,0,,1,2,3,0,0,1,0,0,0
+2026-11-28_arizona_state_csu_bakersfield,Arizona State,14,"Carrera, Heloisa",True,20,5,6,0.833,0,0,,3,3,1,4,5,9,1,0,1,1,2,13
+2026-11-28_arizona_state_csu_bakersfield,Arizona State,21,"Brackens, McKinna",True,18,6,7,0.857,1,1,1,2,2,1,2,3,5,1,3,0,1,2,15
+2026-11-28_arizona_state_csu_bakersfield,Arizona State,10,"Lower, Averie",True,19,3,7,0.429,2,5,0.4,0,0,,0,0,0,0,1,2,0,2,8
+2026-11-28_arizona_state_csu_bakersfield,Arizona State,4,"Jones, Rashunda",True,23,2,5,0.4,0,1,0,3,4,0.75,0,1,1,0,3,1,1,2,7
+2026-11-28_arizona_state_csu_bakersfield,Arizona State,2,"Whitehorn, Ruby",True,21,1,8,0.125,0,0,,2,2,1,2,2,4,0,0,3,1,0,4
+2026-11-28_arizona_state_csu_bakersfield,Arizona State,25,"Darrington, Ayanna-Sarai",False,12,3,6,0.5,0,0,,1,2,0.5,4,2,6,3,0,2,0,0,7
+2026-11-28_arizona_state_csu_bakersfield,Arizona State,7,"Fantini, Martina",False,9,2,2,1,0,0,,0,2,0,2,1,3,1,0,0,0,0,4
+2026-11-28_arizona_state_csu_bakersfield,Arizona State,5,"Sanders, Quin'Nya Gray de",False,15,4,6,0.667,0,0,,1,1,1,0,4,4,2,3,4,0,1,9
+2026-11-28_arizona_state_csu_bakersfield,Arizona State,22,"Ryan, Ella",False,14,0,2,0,0,1,0,0,0,,0,2,2,1,0,0,0,1,0
+2026-11-28_arizona_state_csu_bakersfield,Arizona State,24,"Davenport, Deborah",False,20,1,7,0.143,0,4,0,0,0,,0,2,2,4,0,2,0,0,2
+2026-11-28_arizona_state_csu_bakersfield,Arizona State,1,"Williams, Amaya",False,14,1,3,0.333,0,0,,0,0,,0,2,2,2,2,0,0,1,2
+2026-11-28_arizona_state_csu_bakersfield,Arizona State,0,"Morson, Madison",False,15,3,5,0.6,0,1,0,0,0,,0,0,0,0,1,0,0,1,6
+2026-11-28_arizona_state_csu_bakersfield,Arizona State,TM,TEAM,False,0,0,0,,0,0,,0,0,,2,5,7,0,0,1,0,0,0
+2026-11-28_california_baptist_st_thomas,St. Thomas,14,"McCall, Autumn",True,17,2,3,0.667,1,1,1,0,0,,0,2,2,0,0,0,0,0,5
+2026-11-28_california_baptist_st_thomas,St. Thomas,24,"Sand, Alyssa",True,32,3,10,0.3,1,2,0.5,2,3,0.667,2,8,10,2,2,2,0,4,9
+2026-11-28_california_baptist_st_thomas,St. Thomas,21,"Voll, Samantha",True,27,1,1,1,1,1,1,0,0,,0,1,1,3,1,3,0,2,3
+2026-11-28_california_baptist_st_thomas,St. Thomas,30,"Hauge, Laura",True,22,2,9,0.222,0,6,0,2,2,1,1,2,3,0,1,1,0,0,6
+2026-11-28_california_baptist_st_thomas,St. Thomas,12,"Werner, Mikayla",True,32,7,12,0.583,0,0,,2,2,1,1,4,5,2,4,3,0,0,16
+2026-11-28_california_baptist_st_thomas,St. Thomas,13,"Rath, Jayci",False,20,2,7,0.286,2,7,0.286,0,0,,0,1,1,0,0,1,0,0,6
+2026-11-28_california_baptist_st_thomas,St. Thomas,32,"Gardner, Savanah",False,9,2,4,0.5,1,2,0.5,0,0,,0,3,3,0,1,1,0,0,5
+2026-11-28_california_baptist_st_thomas,St. Thomas,52,"McGowan, Savannah",False,7,0,2,0,0,0,,0,0,,2,4,6,0,1,0,0,0,0
+2026-11-28_california_baptist_st_thomas,St. Thomas,3,"Kovacic, Maya",False,8,2,2,1,1,1,1,0,0,,0,1,1,0,0,1,0,0,5
+2026-11-28_california_baptist_st_thomas,St. Thomas,22,"Vallance, Abbey",False,26,2,6,0.333,2,4,0.5,0,0,,1,2,3,0,1,3,0,3,6
+2026-11-28_california_baptist_st_thomas,St. Thomas,TM,TEAM,False,0,0,0,,0,0,,0,0,,1,2,3,0,0,0,0,0,0
+2026-11-28_california_baptist_st_thomas,California Baptist,25,"Brecelj, Spela",True,34,5,10,0.5,1,1,1,2,2,1,4,5,9,3,1,0,0,0,13
+2026-11-28_california_baptist_st_thomas,California Baptist,15,"Willardson, McKinley",True,29,5,12,0.417,1,3,0.333,0,0,,3,9,12,3,0,2,1,1,11
+2026-11-28_california_baptist_st_thomas,California Baptist,13,"Olsen, Lauren",True,33,5,19,0.263,1,7,0.143,0,0,,0,0,0,0,5,1,0,2,11
+2026-11-28_california_baptist_st_thomas,California Baptist,11,"Alonso, Sofia",True,32,3,9,0.333,2,7,0.286,0,0,,0,6,6,3,4,5,0,2,8
+2026-11-28_california_baptist_st_thomas,California Baptist,24,"Briggs, Chloe",True,20,2,6,0.333,0,1,0,0,0,,2,0,2,1,4,0,0,1,4
+2026-11-28_california_baptist_st_thomas,California Baptist,4,"Hess, Reyleigh",False,14,0,4,0,0,2,0,0,0,,0,2,2,0,0,0,1,1,0
+2026-11-28_california_baptist_st_thomas,California Baptist,3,"Agnew, Josie",False,27,4,6,0.667,2,3,0.667,0,0,,1,2,3,0,2,3,0,3,10
+2026-11-28_california_baptist_st_thomas,California Baptist,12,"Grieger, Sienna",False,11,1,5,0.2,1,5,0.2,0,0,,0,0,0,0,0,1,0,0,3
+2026-11-28_california_baptist_st_thomas,California Baptist,TM,TEAM,False,0,0,0,,0,0,,0,0,,6,2,8,0,0,0,0,0,0
+2026-11-28_csun_idaho,Idaho,8,"Salave'a, Keanna",True,25,6,12,0.5,2,2,1,0,3,0,3,2,5,1,6,3,0,3,14
+2026-11-28_csun_idaho,Idaho,14,"Kangur, Katlin",True,27,4,6,0.667,0,1,0,0,0,,0,3,3,1,1,0,0,1,8
+2026-11-28_csun_idaho,Idaho,37,"Pinheiro, Ana",True,23,3,9,0.333,3,6,0.5,5,6,0.833,3,9,12,2,2,1,1,4,14
+2026-11-28_csun_idaho,Idaho,5,"Uriarte, Ella",True,28,6,10,0.6,3,5,0.6,0,0,,1,6,7,2,3,0,0,1,15
+2026-11-28_csun_idaho,Idaho,4,"Hassmann, Hope",True,23,7,11,0.636,2,4,0.5,2,5,0.4,0,4,4,1,7,2,0,2,18
+2026-11-28_csun_idaho,Idaho,24,"Riddell, Aniyah",False,12,0,2,0,0,1,0,0,2,0,1,0,1,2,1,5,0,1,0
+2026-11-28_csun_idaho,Idaho,11,"Nettleton, Bailey",False,9,2,5,0.4,1,4,0.25,0,0,,0,1,1,2,0,0,0,0,5
+2026-11-28_csun_idaho,Idaho,10,"Boesel, Jacey",False,16,0,2,0,0,1,0,0,0,,3,4,7,1,3,1,0,2,0
+2026-11-28_csun_idaho,Idaho,1,"Groot, Reese de",False,4,0,2,0,0,0,,0,0,,1,1,2,1,0,0,0,0,0
+2026-11-28_csun_idaho,Idaho,32,"Pukis, Brynna",False,22,3,9,0.333,2,8,0.25,0,0,,0,1,1,2,1,0,0,0,8
+2026-11-28_csun_idaho,Idaho,23,"Silva, Ana Beatriz Passos Alves da",False,11,3,4,0.75,0,0,,0,0,,1,2,3,1,0,2,0,0,6
+2026-11-28_csun_idaho,Idaho,TM,TEAM,False,0,0,0,,0,0,,0,0,,5,2,7,0,0,0,0,0,0
+2026-11-28_csun_idaho,CSUN,34,"Bernard, Nadia",True,19,3,5,0.6,0,0,,1,1,1,1,3,4,2,0,0,3,0,7
+2026-11-28_csun_idaho,CSUN,16,"Cocuzza, Carlotta",True,22,1,7,0.143,0,1,0,0,0,,0,0,0,3,2,6,0,1,2
+2026-11-28_csun_idaho,CSUN,2,"White, Saray",True,18,1,7,0.143,0,2,0,2,2,1,1,2,3,4,2,0,2,0,4
+2026-11-28_csun_idaho,CSUN,8,"Filemu, Kira-May",True,29,1,9,0.111,1,5,0.2,1,2,0.5,1,3,4,1,0,1,0,1,4
+2026-11-28_csun_idaho,CSUN,33,"Nazário, Rita",True,26,1,4,0.25,1,3,0.333,2,2,1,0,0,0,1,2,2,0,1,5
+2026-11-28_csun_idaho,CSUN,23,"Contreras, Maya",False,2,1,1,1,0,0,,0,0,,0,2,2,0,0,0,1,0,2
+2026-11-28_csun_idaho,CSUN,21,"Canadell, Jana",False,14,3,8,0.375,3,8,0.375,0,0,,0,3,3,0,1,5,0,0,9
+2026-11-28_csun_idaho,CSUN,15,"Nweze, Princess Okafor",False,24,3,5,0.6,0,0,,0,1,0,2,6,8,3,0,2,1,0,6
+2026-11-28_csun_idaho,CSUN,6,"Kabada, Hodaya",False,21,3,6,0.5,2,4,0.5,0,0,,0,3,3,2,2,2,1,0,8
+2026-11-28_csun_idaho,CSUN,1,"Moody, Amya",False,22,1,7,0.143,0,2,0,1,2,0.5,0,1,1,0,1,1,0,0,3
+2026-11-28_csun_idaho,CSUN,3,"Zambie, Sibelle",False,3,0,1,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-28_csun_idaho,CSUN,TM,TEAM,False,0,0,0,,0,0,,0,0,,4,2,6,0,0,1,0,0,0
+2026-11-28_idaho_state_utah_valley,Utah Valley,30,"Gentry, Elizabeth",True,20,0,0,,0,0,,1,2,0.5,3,2,5,3,1,3,0,1,1
+2026-11-28_idaho_state_utah_valley,Utah Valley,24,"Johnson, Lauren",True,33,3,13,0.231,0,3,0,2,2,1,6,3,9,4,2,3,0,5,8
+2026-11-28_idaho_state_utah_valley,Utah Valley,2,"Shreeve, Anna",True,29,5,14,0.357,1,4,0.25,2,2,1,0,2,2,0,0,3,1,2,13
+2026-11-28_idaho_state_utah_valley,Utah Valley,5,"Blackham, Cambree",True,38,3,8,0.375,1,2,0.5,4,6,0.667,1,8,9,4,2,5,0,2,11
+2026-11-28_idaho_state_utah_valley,Utah Valley,21,"Tanuvasa, Naia",True,30,4,8,0.5,1,3,0.333,0,0,,0,2,2,1,0,6,0,5,9
+2026-11-28_idaho_state_utah_valley,Utah Valley,7,"Kitchen, Kendra",False,17,1,6,0.167,0,1,0,0,0,,4,1,5,2,0,3,0,3,2
+2026-11-28_idaho_state_utah_valley,Utah Valley,20,"Johnson, Gracie",False,7,0,0,,0,0,,2,2,1,0,1,1,2,0,1,1,0,2
+2026-11-28_idaho_state_utah_valley,Utah Valley,8,"Clark, Tabi",False,11,1,2,0.5,1,2,0.5,0,0,,0,0,0,2,0,3,0,1,3
+2026-11-28_idaho_state_utah_valley,Utah Valley,0,"Stephens, Olivia",False,6,1,3,0.333,0,1,0,0,0,,1,0,1,1,0,0,0,2,2
+2026-11-28_idaho_state_utah_valley,Utah Valley,12,"McKenna, Maren",False,9,0,3,0,0,3,0,1,2,0.5,0,1,1,1,1,1,0,1,1
+2026-11-28_idaho_state_utah_valley,Utah Valley,TM,TEAM,False,0,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-28_idaho_state_utah_valley,Idaho State,10,"Arnason, Krystal",True,33,2,6,0.333,0,2,0,2,4,0.5,4,1,5,3,0,2,2,3,6
+2026-11-28_idaho_state_utah_valley,Idaho State,13,"Wolfram, Asa",True,29,6,11,0.545,0,0,,2,2,1,2,3,5,2,0,4,3,4,14
+2026-11-28_idaho_state_utah_valley,Idaho State,21,"Valentine, Clare",True,25,2,8,0.25,0,4,0,0,0,,2,1,3,1,1,2,1,1,4
+2026-11-28_idaho_state_utah_valley,Idaho State,4,"Radnjic, Bojana",True,18,0,1,0,0,0,,2,2,1,0,2,2,1,2,1,2,1,2
+2026-11-28_idaho_state_utah_valley,Idaho State,2,"Caldwell, Aspen",True,35,5,9,0.556,1,3,0.333,4,6,0.667,2,10,12,2,4,9,0,2,15
+2026-11-28_idaho_state_utah_valley,Idaho State,25,"Guen, Aziliz Le",False,10,0,2,0,0,0,,0,0,,0,1,1,3,0,2,0,1,0
+2026-11-28_idaho_state_utah_valley,Idaho State,23,"Bryant, Emma",False,6,0,1,0,0,0,,0,0,,1,0,1,3,0,3,0,1,0
+2026-11-28_idaho_state_utah_valley,Idaho State,7,"Vukona, Gia",False,9,0,1,0,0,1,0,0,0,,0,2,2,0,1,2,0,0,0
+2026-11-28_idaho_state_utah_valley,Idaho State,18,"Gauffrenet, Maeva",False,21,1,4,0.25,1,4,0.25,4,4,1,1,1,2,3,1,2,0,3,7
+2026-11-28_idaho_state_utah_valley,Idaho State,22,"Wilkerson, Jazzy",False,14,1,4,0.25,0,3,0,0,0,,0,1,1,2,1,3,0,0,2
+2026-11-28_idaho_state_utah_valley,Idaho State,TM,TEAM,False,0,0,0,,0,0,,0,0,,0,1,1,0,0,1,0,0,0
+2026-11-28_northern_arizona_uc_san_diego,UC San Diego,11,"Condron, Erin",True,28,5,8,0.625,0,0,,8,8,1,1,5,6,1,1,2,2,1,18
+2026-11-28_northern_arizona_uc_san_diego,UC San Diego,13,"Feiman, Lev",True,27,6,11,0.545,0,1,0,4,4,1,2,1,3,1,4,2,0,3,16
+2026-11-28_northern_arizona_uc_san_diego,UC San Diego,22,"Cummins, Alexandra",True,27,5,9,0.556,3,6,0.5,0,0,,2,1,3,1,1,1,1,2,13
+2026-11-28_northern_arizona_uc_san_diego,UC San Diego,10,"Maxie, Dymonique",True,22,6,11,0.545,1,3,0.333,1,1,1,0,3,3,0,4,1,0,1,14
+2026-11-28_northern_arizona_uc_san_diego,UC San Diego,12,"Smith, Rosa",True,17,1,3,0.333,0,1,0,3,3,1,0,0,0,1,4,0,0,2,5
+2026-11-28_northern_arizona_uc_san_diego,UC San Diego,3,"Jones, Tatum",False,4,0,0,,0,0,,0,2,0,0,0,0,1,0,2,0,0,0
+2026-11-28_northern_arizona_uc_san_diego,UC San Diego,0,"Gbemuotor, Jite",False,6,3,4,0.75,0,0,,0,0,,1,0,1,1,0,1,0,0,6
+2026-11-28_northern_arizona_uc_san_diego,UC San Diego,21,"Roberts, Megan",False,4,0,0,,0,0,,0,0,,0,1,1,1,0,0,0,1,0
+2026-11-28_northern_arizona_uc_san_diego,UC San Diego,20,"Sin, Sadie",False,23,3,7,0.429,2,5,0.4,2,2,1,0,0,0,2,1,1,0,3,10
+2026-11-28_northern_arizona_uc_san_diego,UC San Diego,8,"Mulvanny, Noelle",False,8,0,0,,0,0,,0,0,,0,1,1,3,0,0,0,0,0
+2026-11-28_northern_arizona_uc_san_diego,UC San Diego,7,"Cook, Emma",False,11,0,2,0,0,0,,0,0,,0,1,1,4,0,1,0,2,0
+2026-11-28_northern_arizona_uc_san_diego,UC San Diego,2,"Fairwell, Michaela",False,23,5,8,0.625,1,4,0.25,4,5,0.8,2,3,5,1,1,1,2,1,15
+2026-11-28_northern_arizona_uc_san_diego,UC San Diego,TM,TEAM,False,0,0,0,,0,0,,0,0,,0,5,5,0,0,0,0,0,0
+2026-11-28_northern_arizona_uc_san_diego,Northern Arizona,12,"Bullard, Leah",True,29,8,13,0.615,0,0,,0,2,0,4,5,9,2,4,3,0,0,16
+2026-11-28_northern_arizona_uc_san_diego,Northern Arizona,7,"Davis, Layla",True,23,1,5,0.2,0,1,0,0,0,,3,1,4,2,5,2,0,0,2
+2026-11-28_northern_arizona_uc_san_diego,Northern Arizona,4,"Cordis, Shayla",True,32,3,8,0.375,1,4,0.25,0,0,,0,2,2,1,3,4,0,2,7
+2026-11-28_northern_arizona_uc_san_diego,Northern Arizona,1,"Harris, Alyssa",True,7,0,0,,0,0,,0,0,,0,0,0,2,0,1,0,0,0
+2026-11-28_northern_arizona_uc_san_diego,Northern Arizona,3,"Watts, Madison",True,22,6,10,0.6,1,1,1,2,3,0.667,2,4,6,3,1,1,0,2,15
+2026-11-28_northern_arizona_uc_san_diego,Northern Arizona,0,"Dasovich, Emma",False,15,4,6,0.667,0,2,0,0,0,,0,0,0,5,1,1,0,0,8
+2026-11-28_northern_arizona_uc_san_diego,Northern Arizona,23,"Lizama, Alondra",False,13,0,1,0,0,1,0,3,4,0.75,1,1,2,1,1,1,0,0,3
+2026-11-28_northern_arizona_uc_san_diego,Northern Arizona,2,"Moore, Olivia",False,22,2,8,0.25,1,6,0.167,0,0,,0,2,2,0,2,2,0,1,5
+2026-11-28_northern_arizona_uc_san_diego,Northern Arizona,5,"Johnson, Naomi",False,3,0,0,,0,0,,0,0,,0,1,1,0,0,1,0,0,0
+2026-11-28_northern_arizona_uc_san_diego,Northern Arizona,11,"Smith, Aaliyah",False,27,4,8,0.5,1,4,0.25,1,1,1,0,3,3,2,5,7,0,1,10
+2026-11-28_northern_arizona_uc_san_diego,Northern Arizona,24,"Silas, Micayla",False,7,1,2,0.5,1,1,1,0,0,,0,1,1,2,0,2,0,0,3
+2026-11-28_northern_arizona_uc_san_diego,Northern Arizona,TM,TEAM,False,0,0,0,,0,0,,0,0,,3,2,5,0,0,0,0,0,0
+2026-11-28_portland_long_beach_st,Long Beach St.,21,"Berry, Kailyn",True,29,6,13,0.462,2,6,0.333,3,4,0.75,3,3,6,3,0,2,0,2,17
+2026-11-28_portland_long_beach_st,Long Beach St.,2,"Akot, Rosie",True,14,1,4,0.25,0,1,0,0,0,,0,1,1,5,1,1,0,1,2
+2026-11-28_portland_long_beach_st,Long Beach St.,23,"Arvai, Noemi",True,34,4,5,0.8,1,2,0.5,5,5,1,0,1,1,0,5,4,0,1,14
+2026-11-28_portland_long_beach_st,Long Beach St.,10,"Taylor-Smith, Ebony",True,37,4,13,0.308,2,11,0.182,0,0,,0,3,3,3,2,4,0,0,10
+2026-11-28_portland_long_beach_st,Long Beach St.,4,"Dias, Ashanti",True,26,0,3,0,0,1,0,0,0,,0,0,0,3,2,4,0,0,0
+2026-11-28_portland_long_beach_st,Long Beach St.,15,"Kujovic, Danijela",False,16,1,5,0.2,0,1,0,0,0,,3,0,3,1,3,4,2,0,2
+2026-11-28_portland_long_beach_st,Long Beach St.,30,"Reyes, Aryanna",False,15,1,5,0.2,1,4,0.25,0,0,,0,0,0,2,0,2,0,0,3
+2026-11-28_portland_long_beach_st,Long Beach St.,14,"Fernandez, Lucia Chico",False,16,1,3,0.333,0,2,0,2,2,1,0,0,0,2,1,3,0,0,4
+2026-11-28_portland_long_beach_st,Long Beach St.,12,"Taulani, Malia",False,13,0,1,0,0,0,,1,2,0.5,0,0,0,0,2,0,0,0,1
+2026-11-28_portland_long_beach_st,Long Beach St.,TM,TEAM,False,0,0,0,,0,0,,0,0,,3,4,7,0,0,1,0,0,0
+2026-11-28_portland_long_beach_st,Portland,20,"Spear, Lainey",True,14,3,10,0.3,1,4,0.25,4,4,1,1,1,2,3,3,0,0,1,11
+2026-11-28_portland_long_beach_st,Portland,44,"Dalan, Julia",True,14,6,7,0.857,0,0,,0,0,,1,1,2,2,1,1,1,0,12
+2026-11-28_portland_long_beach_st,Portland,22,"Mogel, Rhyan",True,16,0,1,0,0,0,,3,4,0.75,2,2,4,0,5,1,0,1,3
+2026-11-28_portland_long_beach_st,Portland,2,"Ananiev, Dyani",True,13,1,3,0.333,1,2,0.5,0,0,,0,2,2,1,1,1,0,1,3
+2026-11-28_portland_long_beach_st,Portland,3,"Dallow, Florence",True,16,3,4,0.75,0,1,0,0,0,,0,3,3,1,2,0,0,1,6
+2026-11-28_portland_long_beach_st,Portland,00,"Bayo, Goundo Diakite",False,12,2,4,0.5,0,0,,1,1,1,1,1,2,2,1,1,0,0,5
+2026-11-28_portland_long_beach_st,Portland,42,"Zimmerman, Ella",False,13,6,6,1,0,0,,1,1,1,1,3,4,2,0,1,0,0,13
+2026-11-28_portland_long_beach_st,Portland,9,"Kennedy, Jada",False,14,2,5,0.4,0,0,,4,4,1,2,1,3,1,2,0,2,2,8
+2026-11-28_portland_long_beach_st,Portland,4,"Hokianga, Pahlyss",False,21,3,6,0.5,1,2,0.5,4,4,1,0,3,3,3,6,5,0,1,11
+2026-11-28_portland_long_beach_st,Portland,1,"Mangan, Sara",False,13,5,5,1,2,2,1,0,0,,0,0,0,2,2,1,0,2,12
+2026-11-28_portland_long_beach_st,Portland,12,"Smith, Brynn",False,18,4,6,0.667,2,4,0.5,0,0,,0,1,1,3,4,1,0,2,10
+2026-11-28_portland_long_beach_st,Portland,14,"Monahan, Caitlin",False,16,2,5,0.4,2,3,0.667,2,2,1,1,2,3,0,3,1,0,3,8
+2026-11-28_portland_long_beach_st,Portland,7,"Barbosa, Tiffany",False,20,0,1,0,0,0,,2,2,1,2,3,5,0,5,0,0,0,2
+2026-11-28_portland_long_beach_st,Portland,TM,TEAM,False,0,0,0,,0,0,,0,0,,3,2,5,0,0,1,0,0,0
+2026-11-28_portland_state_uc_santa_barbara,UC Santa Barbara,0,"Steiner, Nicole",True,19,3,5,0.6,0,0,,0,0,,2,3,5,4,2,1,0,2,6
+2026-11-28_portland_state_uc_santa_barbara,UC Santa Barbara,2,"Borter, Zoe",True,34,7,19,0.368,1,6,0.167,1,2,0.5,0,1,1,1,3,2,0,2,16
+2026-11-28_portland_state_uc_santa_barbara,UC Santa Barbara,7,"Flores, Karisma",True,22,4,10,0.4,1,5,0.2,1,2,0.5,0,0,0,0,0,2,1,2,10
+2026-11-28_portland_state_uc_santa_barbara,UC Santa Barbara,24,"Zonzon-Huyghe, Naomy",True,32,2,7,0.286,0,2,0,1,2,0.5,2,2,4,3,1,1,0,3,5
+2026-11-28_portland_state_uc_santa_barbara,UC Santa Barbara,12,"Naro, Maddie",True,37,7,13,0.538,2,6,0.333,0,0,,1,4,5,0,2,0,0,2,16
+2026-11-28_portland_state_uc_santa_barbara,UC Santa Barbara,25,"Lipkin, Charlotte",False,4,0,1,0,0,1,0,0,0,,0,1,1,0,0,0,0,0,0
+2026-11-28_portland_state_uc_santa_barbara,UC Santa Barbara,10,"Anderson, Olivia",False,19,1,5,0.2,0,0,,0,0,,3,5,8,4,3,0,1,0,2
+2026-11-28_portland_state_uc_santa_barbara,UC Santa Barbara,11,"Heyn, Sarah",False,2,0,1,0,0,1,0,0,0,,0,0,0,1,0,0,0,0,0
+2026-11-28_portland_state_uc_santa_barbara,UC Santa Barbara,15,"Andersen, Chauncey",False,18,1,5,0.2,0,2,0,1,2,0.5,3,1,4,3,2,1,0,1,3
+2026-11-28_portland_state_uc_santa_barbara,UC Santa Barbara,32,"Shaw, Zoe",False,13,0,0,,0,0,,0,0,,0,0,0,0,1,0,0,0,0
+2026-11-28_portland_state_uc_santa_barbara,UC Santa Barbara,TM,TEAM,False,0,0,0,,0,0,,0,0,,2,0,2,0,0,1,0,0,0
+2026-11-28_portland_state_uc_santa_barbara,Portland State,33,"Dunn, Nihoa",True,28,7,10,0.7,0,1,0,0,0,,2,7,9,2,0,5,0,1,14
+2026-11-28_portland_state_uc_santa_barbara,Portland State,10,"Munk, Kirstine",True,26,0,0,,0,0,,3,4,0.75,3,3,6,2,1,4,1,0,3
+2026-11-28_portland_state_uc_santa_barbara,Portland State,0,"Colvin, Teagan",True,27,0,7,0,0,0,,0,2,0,1,2,3,1,2,4,0,0,0
+2026-11-28_portland_state_uc_santa_barbara,Portland State,12,"Brown, Kyleigh",True,36,2,9,0.222,1,2,0.5,4,4,1,2,1,3,0,3,2,0,0,9
+2026-11-28_portland_state_uc_santa_barbara,Portland State,3,"Torres-Kahapea, Laynee",True,25,2,4,0.5,1,1,1,3,4,0.75,1,8,9,1,2,2,0,0,8
+2026-11-28_portland_state_uc_santa_barbara,Portland State,23,"Zuniga, Emma",False,24,1,4,0.25,0,2,0,3,4,0.75,0,1,1,1,0,2,1,0,5
+2026-11-28_portland_state_uc_santa_barbara,Portland State,5,"Collins, Liv",False,9,0,2,0,0,1,0,0,0,,0,0,0,1,0,1,0,0,0
+2026-11-28_portland_state_uc_santa_barbara,Portland State,2,"Jaekel, Ryme",False,1,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-28_portland_state_uc_santa_barbara,Portland State,25,"Barhoum, Sara",False,24,3,6,0.5,2,5,0.4,0,0,,0,2,2,2,2,3,0,0,8
+2026-11-28_portland_state_uc_santa_barbara,Portland State,TM,TEAM,False,0,0,0,,0,0,,0,0,,3,5,8,0,0,3,0,0,0
+2026-11-28_uc_irvine_utah_state,Utah State,7,"Ogun, Nicole",True,23,4,8,0.5,0,0,,4,4,1,0,7,7,1,0,2,1,1,12
+2026-11-28_uc_irvine_utah_state,Utah State,15,"Mancini, Sami",True,11,1,2,0.5,0,0,,0,0,,0,2,2,0,1,2,0,0,2
+2026-11-28_uc_irvine_utah_state,Utah State,20,"Rookstool, Kylani",True,28,6,13,0.462,4,10,0.4,4,4,1,0,1,1,4,0,4,0,0,20
+2026-11-28_uc_irvine_utah_state,Utah State,4,"Thompson, Lisa",True,17,4,5,0.8,0,0,,3,4,0.75,0,3,3,1,0,5,0,2,11
+2026-11-28_uc_irvine_utah_state,Utah State,3,"Gayles, Aaliyah",True,36,2,4,0.5,1,1,1,2,3,0.667,0,8,8,1,2,2,1,0,7
+2026-11-28_uc_irvine_utah_state,Utah State,25,"Galea, Danika",False,11,0,1,0,0,0,,0,0,,0,0,0,2,1,0,0,0,0
+2026-11-28_uc_irvine_utah_state,Utah State,5,"Horsley, Addy",False,15,1,2,0.5,1,1,1,0,0,,0,0,0,3,2,0,0,0,3
+2026-11-28_uc_irvine_utah_state,Utah State,1,"Roco, Catalina",False,3,0,0,,0,0,,0,0,,0,0,0,0,0,2,0,0,0
+2026-11-28_uc_irvine_utah_state,Utah State,21,"Montanana, Mirembe Twehamye",False,21,0,1,0,0,0,,0,0,,0,2,2,1,0,3,0,0,0
+2026-11-28_uc_irvine_utah_state,Utah State,8,"Lopez, Aitana Rosello",False,8,1,1,1,0,0,,0,0,,0,0,0,0,0,1,1,0,2
+2026-11-28_uc_irvine_utah_state,Utah State,10,"Hayes, Acacia",False,27,1,2,0.5,1,1,1,2,2,1,0,1,1,3,1,5,0,0,5
+2026-11-28_uc_irvine_utah_state,Utah State,TM,TEAM,False,0,0,0,,0,0,,0,0,,1,3,4,0,0,1,0,0,0
+2026-11-28_uc_irvine_utah_state,UC Irvine,14,"Hanson, Summah",True,19,0,2,0,0,2,0,0,0,,1,1,2,4,0,0,1,2,0
+2026-11-28_uc_irvine_utah_state,UC Irvine,23,"White, Delaney",True,24,4,7,0.571,1,4,0.25,4,4,1,0,1,1,4,4,1,0,1,13
+2026-11-28_uc_irvine_utah_state,UC Irvine,10,"Madsen, Lauryn",True,14,2,3,0.667,2,3,0.667,0,0,,0,0,0,2,1,1,0,4,6
+2026-11-28_uc_irvine_utah_state,UC Irvine,7,"Gallegos, Gracie",True,33,8,14,0.571,1,2,0.5,5,6,0.833,1,5,6,2,1,2,0,4,22
+2026-11-28_uc_irvine_utah_state,UC Irvine,2,"Young, Ahrray",True,31,2,7,0.286,0,1,0,2,2,1,0,2,2,2,1,1,0,1,6
+2026-11-28_uc_irvine_utah_state,UC Irvine,13,"Stores, Nohe'alani",False,15,5,10,0.5,0,0,,0,0,,2,3,5,4,0,1,0,1,10
+2026-11-28_uc_irvine_utah_state,UC Irvine,1,"Grant, Ameerah",False,5,0,0,,0,0,,3,4,0.75,0,0,0,0,0,1,0,1,3
+2026-11-28_uc_irvine_utah_state,UC Irvine,8,"Miller, Sarah",False,15,1,6,0.167,1,3,0.333,0,0,,0,2,2,0,1,0,0,0,3
+2026-11-28_uc_irvine_utah_state,UC Irvine,21,"Asidanya, Makiah",False,9,1,3,0.333,1,1,1,0,0,,0,0,0,2,0,0,0,1,3
+2026-11-28_uc_irvine_utah_state,UC Irvine,12,"Nahum, Shirel",False,29,3,8,0.375,0,2,0,2,2,1,1,3,4,1,2,2,1,1,8
+2026-11-28_uc_irvine_utah_state,UC Irvine,11,"Hernandez, Haley",False,6,0,0,,0,0,,0,0,,0,1,1,0,0,0,0,1,0
+2026-11-28_uc_irvine_utah_state,UC Irvine,TM,TEAM,False,0,0,0,,0,0,,0,0,,3,0,3,0,0,0,0,0,0
+2026-11-29_arizona_sacramento_st,Sacramento St.,24,"Cotton, Jenessa",True,20,3,10,0.3,0,1,0,0,0,,0,6,6,3,1,2,0,1,6
+2026-11-29_arizona_sacramento_st,Sacramento St.,5,"Abiara, Elizabeth",True,24,4,8,0.5,0,0,,0,0,,4,5,9,3,1,4,0,0,8
+2026-11-29_arizona_sacramento_st,Sacramento St.,31,"Savic, Jelena",True,21,1,3,0.333,1,2,0.5,0,0,,0,0,0,1,0,1,0,0,3
+2026-11-29_arizona_sacramento_st,Sacramento St.,23,"Akridge, Koko",True,38,1,12,0.083,1,6,0.167,3,4,0.75,0,1,1,3,3,5,0,0,6
+2026-11-29_arizona_sacramento_st,Sacramento St.,2,"Picton, Natalie",True,35,4,6,0.667,2,3,0.667,0,0,,1,2,3,1,1,6,0,1,10
+2026-11-29_arizona_sacramento_st,Sacramento St.,10,"Paananen, Pinja",False,2,0,1,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-29_arizona_sacramento_st,Sacramento St.,35,"Hess, Alexis",False,13,1,4,0.25,1,4,0.25,0,0,,0,0,0,2,2,3,0,0,3
+2026-11-29_arizona_sacramento_st,Sacramento St.,12,"Lual, Ajong",False,4,0,2,0,0,0,,0,0,,0,0,0,1,0,1,0,0,0
+2026-11-29_arizona_sacramento_st,Sacramento St.,20,"Magot, Achol",False,8,0,1,0,0,0,,1,2,0.5,3,3,6,5,0,1,0,0,1
+2026-11-29_arizona_sacramento_st,Sacramento St.,8,"Mandaquit, Jaety",False,22,3,6,0.5,2,4,0.5,0,0,,0,1,1,1,3,1,1,1,8
+2026-11-29_arizona_sacramento_st,Sacramento St.,14,"Fa'i, Tali",False,13,1,3,0.333,1,2,0.5,0,0,,0,4,4,1,0,1,1,1,3
+2026-11-29_arizona_sacramento_st,Sacramento St.,TM,TEAM,False,0,0,0,,0,0,,0,0,,3,3,6,0,0,3,0,0,0
+2026-11-29_arizona_sacramento_st,Arizona,8,"Raulusaityte, Gerda",True,23,1,5,0.2,0,1,0,0,2,0,2,6,8,2,1,1,0,0,2
+2026-11-29_arizona_sacramento_st,Arizona,5,"Ladwig, Molly",True,27,2,7,0.286,0,3,0,5,6,0.833,2,0,2,1,3,1,0,1,9
+2026-11-29_arizona_sacramento_st,Arizona,25,"Morris, Aliyahna",True,34,5,13,0.385,0,1,0,3,3,1,0,3,3,3,2,3,0,4,13
+2026-11-29_arizona_sacramento_st,Arizona,3,"Sugapong, Sumayah",True,25,4,10,0.4,0,2,0,4,4,1,0,4,4,4,0,3,0,2,12
+2026-11-29_arizona_sacramento_st,Arizona,52,"Gray, Dionna",True,36,1,4,0.25,0,0,,0,0,,3,4,7,0,0,1,0,4,2
+2026-11-29_arizona_sacramento_st,Arizona,10,"Hinder, Callie",False,4,1,2,0.5,0,0,,0,0,,0,2,2,0,0,0,0,0,2
+2026-11-29_arizona_sacramento_st,Arizona,40,"Williams, Breanna",False,14,4,8,0.5,0,0,,2,2,1,2,1,3,3,0,2,0,0,10
+2026-11-29_arizona_sacramento_st,Arizona,34,"Green, Jasleen",False,10,1,3,0.333,0,0,,2,2,1,1,0,1,1,0,2,0,0,4
+2026-11-29_arizona_sacramento_st,Arizona,12,"Presser-Palmer, Makayla",False,17,1,4,0.25,0,0,,2,2,1,1,3,4,1,0,2,1,0,4
+2026-11-29_arizona_sacramento_st,Arizona,2,"Finley, Arynn",False,10,1,2,0.5,0,0,,0,0,,1,2,3,1,0,1,0,0,2
+2026-11-29_arizona_sacramento_st,Arizona,TM,TEAM,False,0,0,0,,0,0,,0,0,,1,1,2,0,0,0,0,0,0
+2026-11-29_quinnipiac_csu_bakersfield,CSU Bakersfield,2,"Moore, Mydrea",True,32,8,11,0.727,0,0,,5,6,0.833,3,3,6,3,1,2,0,3,21
+2026-11-29_quinnipiac_csu_bakersfield,CSU Bakersfield,1,"Moore, Dresha",True,28,2,7,0.286,0,0,,0,0,,0,5,5,4,3,4,1,2,4
+2026-11-29_quinnipiac_csu_bakersfield,CSU Bakersfield,23,"Johnson, Madison",True,36,2,4,0.5,1,2,0.5,3,4,0.75,0,3,3,3,4,4,0,1,8
+2026-11-29_quinnipiac_csu_bakersfield,CSU Bakersfield,0,"Oliver, Aloni",True,16,2,4,0.5,0,2,0,4,4,1,0,2,2,0,0,1,0,1,8
+2026-11-29_quinnipiac_csu_bakersfield,CSU Bakersfield,4,"Ortiz, Nseije",True,33,2,6,0.333,2,6,0.333,0,0,,0,4,4,0,4,2,0,1,6
+2026-11-29_quinnipiac_csu_bakersfield,CSU Bakersfield,13,"Johnson, Elizabeth",False,14,2,5,0.4,0,0,,0,0,,1,4,5,4,3,2,1,1,4
+2026-11-29_quinnipiac_csu_bakersfield,CSU Bakersfield,11,"Ahmed, Sofia",False,1,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-29_quinnipiac_csu_bakersfield,CSU Bakersfield,5,"Hudson, Hunter",False,5,0,0,,0,0,,0,0,,0,0,0,2,0,0,0,0,0
+2026-11-29_quinnipiac_csu_bakersfield,CSU Bakersfield,21,"Warren, Malohni",False,15,1,5,0.2,1,5,0.2,0,0,,0,1,1,1,0,1,1,1,3
+2026-11-29_quinnipiac_csu_bakersfield,CSU Bakersfield,3,"Mitchell, Elyse",False,19,1,7,0.143,1,6,0.167,0,0,,3,3,6,0,0,2,0,0,3
+2026-11-29_quinnipiac_csu_bakersfield,CSU Bakersfield,15,"Curry, Faith",False,1,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,1,0
+2026-11-29_quinnipiac_csu_bakersfield,CSU Bakersfield,TM,TEAM,False,0,0,0,,0,0,,0,0,,0,0,0,0,0,1,0,0,0
+2026-11-29_quinnipiac_csu_bakersfield,Quinnipiac,0,"Thomas, Lilly",True,20,3,6,0.5,0,0,,2,2,1,3,0,3,4,1,3,0,0,8
+2026-11-29_quinnipiac_csu_bakersfield,Quinnipiac,4,"Thomas, Ava",True,29,5,14,0.357,2,7,0.286,1,2,0.5,1,2,3,3,2,3,0,2,13
+2026-11-29_quinnipiac_csu_bakersfield,Quinnipiac,2,"Hopson, Kayla",True,29,1,6,0.167,0,1,0,3,4,0.75,2,6,8,5,1,5,0,0,5
+2026-11-29_quinnipiac_csu_bakersfield,Quinnipiac,15,"Snyder, Elle",True,28,2,6,0.333,1,4,0.25,2,4,0.5,3,3,6,2,2,2,0,0,7
+2026-11-29_quinnipiac_csu_bakersfield,Quinnipiac,10,"Kealy, Maria",True,18,1,3,0.333,0,1,0,0,0,,0,2,2,0,0,1,0,2,2
+2026-11-29_quinnipiac_csu_bakersfield,Quinnipiac,12,"Alston, Mya",False,13,1,7,0.143,0,3,0,0,0,,1,0,1,2,0,1,0,0,2
+2026-11-29_quinnipiac_csu_bakersfield,Quinnipiac,1,"Washington, Leila",False,19,1,5,0.2,1,3,0.333,1,2,0.5,1,3,4,2,1,2,0,1,4
+2026-11-29_quinnipiac_csu_bakersfield,Quinnipiac,11,"Mullings, Imani",False,0,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-11-29_quinnipiac_csu_bakersfield,Quinnipiac,3,"Dulin, Payton",False,9,1,2,0.5,0,0,,0,1,0,1,1,2,0,0,0,0,0,2
+2026-11-29_quinnipiac_csu_bakersfield,Quinnipiac,24,"Sollenne, Ava",False,35,2,5,0.4,2,5,0.4,0,0,,0,2,2,2,2,2,0,1,6
+2026-11-29_quinnipiac_csu_bakersfield,Quinnipiac,TM,TEAM,False,0,0,0,,0,0,,0,0,,2,4,6,0,0,1,0,0,0
+2026-11-29_uc_riverside_la_sierra,La Sierra,11,"Guzman, Nicole",True,20,0,3,0,0,2,0,0,0,,1,0,1,3,0,6,0,1,0
+2026-11-29_uc_riverside_la_sierra,La Sierra,4,"Turner, Isabella",True,31,2,5,0.4,0,1,0,0,0,,1,1,2,4,1,2,0,0,4
+2026-11-29_uc_riverside_la_sierra,La Sierra,2,"Valdivia, Angeline",True,28,2,7,0.286,1,5,0.2,0,0,,0,0,0,1,0,5,0,1,5
+2026-11-29_uc_riverside_la_sierra,La Sierra,8,"Garrett, Yasmine",True,25,4,10,0.4,0,3,0,3,3,1,1,5,6,2,2,6,0,1,11
+2026-11-29_uc_riverside_la_sierra,La Sierra,6,"Watson, Akilah",True,30,1,5,0.2,0,3,0,3,6,0.5,1,4,5,2,1,1,1,2,5
+2026-11-29_uc_riverside_la_sierra,La Sierra,5,"Ortiz, Melanie",False,29,6,13,0.462,1,3,0.333,1,2,0.5,0,2,2,1,1,2,0,2,14
+2026-11-29_uc_riverside_la_sierra,La Sierra,0,"Sagarra, Haylie",False,27,0,2,0,0,2,0,1,2,0.5,0,2,2,3,3,4,0,3,1
+2026-11-29_uc_riverside_la_sierra,La Sierra,1,"Peters, Ty",False,10,0,0,,0,0,,3,4,0.75,0,0,0,0,0,1,0,0,3
+2026-11-29_uc_riverside_la_sierra,La Sierra,TM,TEAM,False,0,0,0,,0,0,,0,0,,1,7,8,0,0,1,0,0,0
+2026-11-29_uc_riverside_la_sierra,UC Riverside,21,"Tallon, Lucia Moreno",True,17,4,5,0.8,0,1,0,1,1,1,1,4,5,3,0,0,0,0,9
+2026-11-29_uc_riverside_la_sierra,UC Riverside,7,"Parahi, Graecyn",True,21,3,7,0.429,0,3,0,0,0,,1,4,5,3,4,0,1,4,6
+2026-11-29_uc_riverside_la_sierra,UC Riverside,22,"Swanson, Taylor",True,29,4,14,0.286,0,1,0,4,4,1,1,3,4,1,0,4,0,2,12
+2026-11-29_uc_riverside_la_sierra,UC Riverside,1,"Polk, Kaylani",True,34,10,11,0.909,4,4,1,1,4,0.25,2,5,7,1,7,3,1,4,25
+2026-11-29_uc_riverside_la_sierra,UC Riverside,3,"Gamble, London",True,27,4,15,0.267,1,6,0.167,1,2,0.5,2,1,3,2,2,4,0,4,10
+2026-11-29_uc_riverside_la_sierra,UC Riverside,10,"Mehmedovic, Harisa",False,23,2,3,0.667,0,0,,1,2,0.5,1,5,6,5,0,3,0,1,5
+2026-11-29_uc_riverside_la_sierra,UC Riverside,5,"Pateman, Amy",False,8,0,0,,0,0,,0,0,,0,1,1,1,4,5,0,0,0
+2026-11-29_uc_riverside_la_sierra,UC Riverside,32,"Mack, Morgan",False,13,0,1,0,0,1,0,0,0,,1,1,2,3,1,0,0,0,0
+2026-11-29_uc_riverside_la_sierra,UC Riverside,11,"Mejia, Maria",False,14,2,3,0.667,0,0,,1,4,0.25,2,1,3,0,1,1,0,2,5
+2026-11-29_uc_riverside_la_sierra,UC Riverside,20,"Tse, Dylan",False,14,2,3,0.667,2,3,0.667,0,0,,1,1,2,1,0,1,0,0,6
+2026-11-29_uc_riverside_la_sierra,UC Riverside,TM,TEAM,False,0,0,0,,0,0,,0,0,,3,1,4,0,0,0,0,0,0
+2026-11-30_long_beach_st_hope_international,Hope International,25,"Austin, Amira",True,28,10,22,0.455,1,3,0.333,4,4,1,2,9,11,3,0,0,0,1,25
+2026-11-30_long_beach_st_hope_international,Hope International,0,"Brinkman, Faith",True,30,2,5,0.4,1,3,0.333,1,5,0.2,0,3,3,1,2,1,0,0,6
+2026-11-30_long_beach_st_hope_international,Hope International,24,"Chuang, Nicole",True,33,3,11,0.273,1,6,0.167,2,3,0.667,0,0,0,2,3,2,0,0,9
+2026-11-30_long_beach_st_hope_international,Hope International,55,"Javier, Andrea",True,28,0,1,0,0,0,,0,0,,0,1,1,3,6,2,0,0,0
+2026-11-30_long_beach_st_hope_international,Hope International,10,"Perez-Sandi, Aaliyah",True,19,0,3,0,0,2,0,0,0,,0,2,2,1,0,3,0,1,0
+2026-11-30_long_beach_st_hope_international,Hope International,2,"Flournoy, Kailani",False,17,0,1,0,0,1,0,0,0,,1,3,4,0,1,1,1,0,0
+2026-11-30_long_beach_st_hope_international,Hope International,23,"Arreola, Jordan",False,23,2,7,0.286,1,3,0.333,0,1,0,2,3,5,0,2,0,0,0,5
+2026-11-30_long_beach_st_hope_international,Hope International,33,"Parks, N'Dya",False,22,5,8,0.625,0,1,0,5,5,1,2,6,8,0,0,3,0,0,15
+2026-11-30_long_beach_st_hope_international,Hope International,TM,TEAM,False,0,0,0,,0,0,,0,0,,3,2,5,0,0,0,0,0,0
+2026-11-30_long_beach_st_hope_international,Long Beach St.,21,"Berry, Kailyn",True,33,9,23,0.391,4,12,0.333,2,2,1,0,9,9,0,5,0,0,1,24
+2026-11-30_long_beach_st_hope_international,Long Beach St.,2,"Akot, Rosie",True,14,3,7,0.429,0,1,0,1,1,1,3,5,8,4,2,0,2,1,7
+2026-11-30_long_beach_st_hope_international,Long Beach St.,23,"Arvai, Noemi",True,37,7,10,0.7,0,2,0,0,0,,1,7,8,4,4,1,1,4,14
+2026-11-30_long_beach_st_hope_international,Long Beach St.,10,"Taylor-Smith, Ebony",True,29,4,11,0.364,3,9,0.333,2,2,1,0,0,0,0,1,1,0,0,13
+2026-11-30_long_beach_st_hope_international,Long Beach St.,4,"Dias, Ashanti",True,33,2,6,0.333,0,1,0,1,2,0.5,0,1,1,0,5,2,0,0,5
+2026-11-30_long_beach_st_hope_international,Long Beach St.,15,"Kujovic, Danijela",False,34,3,5,0.6,1,2,0.5,0,0,,1,2,3,0,2,0,0,0,7
+2026-11-30_long_beach_st_hope_international,Long Beach St.,30,"Reyes, Aryanna",False,7,0,1,0,0,1,0,0,0,,0,1,1,2,0,0,0,1,0
+2026-11-30_long_beach_st_hope_international,Long Beach St.,14,"Fernandez, Lucia Chico",False,11,0,2,0,0,0,,0,2,0,0,2,2,3,1,0,0,0,0
+2026-11-30_long_beach_st_hope_international,Long Beach St.,12,"Taulani, Malia",False,2,0,0,,0,0,,0,0,,0,0,0,1,0,0,0,0,0
+2026-11-30_long_beach_st_hope_international,Long Beach St.,TM,TEAM,False,0,0,0,,0,0,,0,0,,2,2,4,0,0,0,0,0,0
+2026-12-03_cal_poly_csun,CSUN,34,"Bernard, Nadia",True,33,3,5,0.6,0,0,,0,0,,4,10,14,3,2,2,3,1,6
+2026-12-03_cal_poly_csun,CSUN,16,"Cocuzza, Carlotta",True,28,2,6,0.333,0,0,,5,8,0.625,1,0,1,2,4,2,0,2,9
+2026-12-03_cal_poly_csun,CSUN,1,"Moody, Amya",True,17,1,3,0.333,0,0,,0,0,,0,3,3,1,0,2,0,1,2
+2026-12-03_cal_poly_csun,CSUN,8,"Filemu, Kira-May",True,31,5,8,0.625,5,6,0.833,4,4,1,1,5,6,1,3,0,1,2,19
+2026-12-03_cal_poly_csun,CSUN,33,"Nazário, Rita",True,22,2,7,0.286,2,7,0.286,0,0,,1,0,1,2,4,2,0,2,6
+2026-12-03_cal_poly_csun,CSUN,23,"Contreras, Maya",False,3,0,0,,0,0,,1,2,0.5,0,0,0,0,0,0,0,0,1
+2026-12-03_cal_poly_csun,CSUN,21,"Canadell, Jana",False,6,1,2,0.5,0,0,,0,0,,1,0,1,1,0,2,0,1,2
+2026-12-03_cal_poly_csun,CSUN,15,"Nweze, Princess Okafor",False,20,2,3,0.667,0,0,,0,4,0,0,2,2,2,0,2,0,0,4
+2026-12-03_cal_poly_csun,CSUN,6,"Kabada, Hodaya",False,18,1,3,0.333,1,2,0.5,0,0,,0,3,3,2,0,4,0,0,3
+2026-12-03_cal_poly_csun,CSUN,2,"White, Saray",False,19,3,6,0.5,1,3,0.333,4,4,1,1,2,3,3,0,2,0,0,11
+2026-12-03_cal_poly_csun,CSUN,3,"Zambie, Sibelle",False,3,1,2,0.5,1,1,1,0,0,,0,0,0,0,0,0,0,0,3
+2026-12-03_cal_poly_csun,CSUN,TM,TEAM,False,0,0,0,,0,0,,0,0,,2,4,6,0,0,1,0,0,0
+2026-12-03_cal_poly_csun,Cal Poly,21,"Vail, Dulci",True,20,3,5,0.6,0,1,0,2,2,1,1,0,1,5,0,1,0,1,8
+2026-12-03_cal_poly_csun,Cal Poly,9,"Perez, Nora",True,22,2,8,0.25,0,1,0,1,3,0.333,1,2,3,4,1,1,0,0,5
+2026-12-03_cal_poly_csun,Cal Poly,6,"Most, Lena",True,25,0,9,0,0,4,0,0,0,,2,0,2,3,1,3,0,2,0
+2026-12-03_cal_poly_csun,Cal Poly,1,"Lee, Sumer",True,32,4,10,0.4,0,3,0,0,0,,0,2,2,2,3,0,0,0,8
+2026-12-03_cal_poly_csun,Cal Poly,24,"Butcher, Madison",True,21,0,3,0,0,1,0,0,0,,0,1,1,1,0,2,0,0,0
+2026-12-03_cal_poly_csun,Cal Poly,23,"Ulmer, Dessi",False,13,2,5,0.4,0,0,,0,0,,2,2,4,3,0,1,0,0,4
+2026-12-03_cal_poly_csun,Cal Poly,47,"Knapp, Avery",False,17,1,2,0.5,0,0,,2,2,1,0,3,3,2,1,1,0,2,4
+2026-12-03_cal_poly_csun,Cal Poly,0,"Seipler, Ysabella Von",False,16,1,4,0.25,0,3,0,0,0,,1,4,5,1,1,1,0,0,2
+2026-12-03_cal_poly_csun,Cal Poly,3,"Skrzyniarz, Ella",False,8,1,4,0.25,1,4,0.25,0,0,,0,0,0,0,0,1,0,0,3
+2026-12-03_cal_poly_csun,Cal Poly,2,"Alexander, Mecca",False,26,3,5,0.6,0,0,,2,2,1,0,1,1,2,1,0,0,2,8
+2026-12-03_cal_poly_csun,Cal Poly,TM,TEAM,False,0,0,0,,0,0,,0,0,,3,2,5,0,0,1,0,0,0
+2026-12-03_sacramento_st_cal_st_fullerton,Cal St. Fullerton,23,"Maxwell, Talia",True,27,7,14,0.5,0,1,0,4,5,0.8,1,4,5,1,0,0,0,0,18
+2026-12-03_sacramento_st_cal_st_fullerton,Cal St. Fullerton,10,"Swindle, Dylan",True,40,5,14,0.357,1,8,0.125,3,4,0.75,3,3,6,0,2,1,0,2,14
+2026-12-03_sacramento_st_cal_st_fullerton,Cal St. Fullerton,5,"Sutisna, Maxine",True,10,0,1,0,0,0,,0,0,,0,1,1,1,0,2,0,0,0
+2026-12-03_sacramento_st_cal_st_fullerton,Cal St. Fullerton,4,"Falsdottir, Jana",True,40,5,15,0.333,3,9,0.333,2,2,1,0,1,1,1,4,3,0,4,15
+2026-12-03_sacramento_st_cal_st_fullerton,Cal St. Fullerton,24,"Aragon, Juliana",True,36,3,6,0.5,1,2,0.5,1,2,0.5,1,3,4,2,1,0,0,0,8
+2026-12-03_sacramento_st_cal_st_fullerton,Cal St. Fullerton,12,"Dreessen, Alyssa",False,8,0,1,0,0,0,,0,0,,1,0,1,1,0,0,0,2,0
+2026-12-03_sacramento_st_cal_st_fullerton,Cal St. Fullerton,3,"Ffrench, Shadel",False,1,0,0,,0,0,,0,0,,0,0,0,1,1,1,0,0,0
+2026-12-03_sacramento_st_cal_st_fullerton,Cal St. Fullerton,33,"Wilcox, Anasia",False,4,0,1,0,0,0,,0,0,,0,0,0,2,0,2,0,0,0
+2026-12-03_sacramento_st_cal_st_fullerton,Cal St. Fullerton,22,"Carranza, Bernadette",False,1,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-12-03_sacramento_st_cal_st_fullerton,Cal St. Fullerton,2,"Cassell, Ashari",False,27,4,5,0.8,2,2,1,4,5,0.8,0,2,2,2,2,3,0,2,14
+2026-12-03_sacramento_st_cal_st_fullerton,Cal St. Fullerton,11,"King, Nyemah",False,3,0,0,,0,0,,0,0,,0,1,1,0,0,0,0,0,0
+2026-12-03_sacramento_st_cal_st_fullerton,Cal St. Fullerton,1,"Moon, Mimi",False,3,0,1,0,0,1,0,0,0,,0,1,1,2,0,0,0,1,0
+2026-12-03_sacramento_st_cal_st_fullerton,Cal St. Fullerton,TM,TEAM,False,0,0,0,,0,0,,0,0,,3,1,4,0,0,1,0,0,0
+2026-12-03_sacramento_st_cal_st_fullerton,Sacramento St.,35,"Hess, Alexis",True,21,4,8,0.5,0,3,0,2,2,1,0,1,1,2,0,3,0,0,10
+2026-12-03_sacramento_st_cal_st_fullerton,Sacramento St.,5,"Abiara, Elizabeth",True,21,2,5,0.4,0,0,,0,0,,2,5,7,1,2,2,1,0,4
+2026-12-03_sacramento_st_cal_st_fullerton,Sacramento St.,31,"Savic, Jelena",True,15,2,4,0.5,1,3,0.333,0,0,,0,0,0,0,1,1,0,0,5
+2026-12-03_sacramento_st_cal_st_fullerton,Sacramento St.,23,"Akridge, Koko",True,39,6,10,0.6,2,6,0.333,1,1,1,0,5,5,2,3,7,1,1,15
+2026-12-03_sacramento_st_cal_st_fullerton,Sacramento St.,2,"Picton, Natalie",True,38,3,8,0.375,0,2,0,4,4,1,0,3,3,3,6,3,0,1,10
+2026-12-03_sacramento_st_cal_st_fullerton,Sacramento St.,10,"Paananen, Pinja",False,9,1,1,1,1,1,1,0,0,,0,0,0,1,0,0,0,0,3
+2026-12-03_sacramento_st_cal_st_fullerton,Sacramento St.,24,"Cotton, Jenessa",False,6,0,1,0,0,0,,0,0,,1,1,2,3,0,4,0,0,0
+2026-12-03_sacramento_st_cal_st_fullerton,Sacramento St.,12,"Lual, Ajong",False,3,0,1,0,0,0,,0,0,,0,1,1,1,0,1,0,0,0
+2026-12-03_sacramento_st_cal_st_fullerton,Sacramento St.,20,"Magot, Achol",False,10,4,5,0.8,0,0,,0,0,,2,2,4,2,0,2,3,0,8
+2026-12-03_sacramento_st_cal_st_fullerton,Sacramento St.,8,"Mandaquit, Jaety",False,25,2,5,0.4,0,0,,2,4,0.5,1,2,3,1,0,2,0,2,6
+2026-12-03_sacramento_st_cal_st_fullerton,Sacramento St.,14,"Fa'i, Tali",False,13,0,1,0,0,0,,0,0,,0,2,2,1,0,1,0,1,0
+2026-12-03_sacramento_st_cal_st_fullerton,Sacramento St.,TM,TEAM,False,0,0,0,,0,0,,0,0,,3,4,7,0,0,0,0,0,0
+2026-12-03_uc_riverside_uc_irvine,UC Irvine,14,"Hanson, Summah",True,23,0,5,0,0,3,0,0,0,,3,4,7,3,1,2,0,0,0
+2026-12-03_uc_riverside_uc_irvine,UC Irvine,10,"Madsen, Lauryn",True,33,3,5,0.6,1,3,0.333,0,0,,2,0,2,1,2,0,0,2,7
+2026-12-03_uc_riverside_uc_irvine,UC Irvine,12,"Nahum, Shirel",True,30,5,11,0.455,2,4,0.5,9,10,0.9,1,7,8,4,1,6,0,3,21
+2026-12-03_uc_riverside_uc_irvine,UC Irvine,7,"Gallegos, Gracie",True,29,2,8,0.25,1,4,0.25,0,0,,0,4,4,1,2,1,0,0,5
+2026-12-03_uc_riverside_uc_irvine,UC Irvine,2,"Young, Ahrray",True,30,4,13,0.308,1,3,0.333,2,4,0.5,1,5,6,1,1,1,0,2,11
+2026-12-03_uc_riverside_uc_irvine,UC Irvine,13,"Stores, Nohe'alani",False,13,2,2,1,0,0,,2,3,0.667,1,1,2,2,0,1,0,0,6
+2026-12-03_uc_riverside_uc_irvine,UC Irvine,9,"Hernandez, Daniela Falcon",False,4,0,0,,0,0,,1,2,0.5,0,0,0,0,0,0,0,0,1
+2026-12-03_uc_riverside_uc_irvine,UC Irvine,23,"White, Delaney",False,15,1,7,0.143,0,2,0,3,4,0.75,0,3,3,2,1,1,0,1,5
+2026-12-03_uc_riverside_uc_irvine,UC Irvine,8,"Miller, Sarah",False,16,0,3,0,0,1,0,0,0,,1,0,1,2,0,0,0,2,0
+2026-12-03_uc_riverside_uc_irvine,UC Irvine,21,"Asidanya, Makiah",False,6,1,2,0.5,0,1,0,0,0,,0,0,0,0,0,1,1,0,2
+2026-12-03_uc_riverside_uc_irvine,UC Irvine,11,"Hernandez, Haley",False,1,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-12-03_uc_riverside_uc_irvine,UC Irvine,TM,TEAM,False,0,0,0,,0,0,,0,0,,3,0,3,0,0,0,0,0,0
+2026-12-03_uc_riverside_uc_irvine,UC Riverside,21,"Tallon, Lucia Moreno",True,8,0,1,0,0,1,0,0,0,,0,3,3,0,1,0,0,0,0
+2026-12-03_uc_riverside_uc_irvine,UC Riverside,7,"Parahi, Graecyn",True,38,4,8,0.5,3,6,0.5,0,0,,0,4,4,2,0,1,0,2,11
+2026-12-03_uc_riverside_uc_irvine,UC Riverside,22,"Swanson, Taylor",True,32,0,9,0,0,2,0,4,4,1,1,5,6,4,1,3,0,1,4
+2026-12-03_uc_riverside_uc_irvine,UC Riverside,1,"Polk, Kaylani",True,33,3,8,0.375,2,5,0.4,5,6,0.833,0,2,2,3,5,4,0,1,13
+2026-12-03_uc_riverside_uc_irvine,UC Riverside,3,"Gamble, London",True,25,3,8,0.375,2,4,0.5,0,0,,2,2,4,3,1,7,0,0,8
+2026-12-03_uc_riverside_uc_irvine,UC Riverside,35,"White, Alana",False,16,2,3,0.667,0,1,0,1,2,0.5,4,4,8,2,1,5,0,3,5
+2026-12-03_uc_riverside_uc_irvine,UC Riverside,10,"Mehmedovic, Harisa",False,17,1,2,0.5,0,0,,0,0,,0,3,3,2,0,1,0,1,2
+2026-12-03_uc_riverside_uc_irvine,UC Riverside,5,"Pateman, Amy",False,1,0,0,,0,0,,0,0,,0,0,0,0,0,1,0,0,0
+2026-12-03_uc_riverside_uc_irvine,UC Riverside,11,"Mejia, Maria",False,9,1,3,0.333,0,0,,0,0,,0,3,3,1,0,0,0,0,2
+2026-12-03_uc_riverside_uc_irvine,UC Riverside,20,"Tse, Dylan",False,21,2,4,0.5,1,2,0.5,0,0,,0,1,1,1,2,0,0,0,5
+2026-12-03_uc_riverside_uc_irvine,UC Riverside,TM,TEAM,False,0,0,0,,0,0,,0,0,,1,3,4,0,0,1,0,0,0
+2026-12-03_uc_san_diego_california_baptist,California Baptist,25,"Brecelj, Spela",True,15,0,8,0,0,2,0,0,0,,0,3,3,3,0,3,0,1,0
+2026-12-03_uc_san_diego_california_baptist,California Baptist,15,"Willardson, McKinley",True,21,4,11,0.364,0,1,0,0,0,,3,9,12,2,1,0,1,5,8
+2026-12-03_uc_san_diego_california_baptist,California Baptist,13,"Olsen, Lauren",True,28,6,14,0.429,5,8,0.625,2,2,1,1,4,5,1,1,2,1,3,19
+2026-12-03_uc_san_diego_california_baptist,California Baptist,11,"Alonso, Sofia",True,24,3,4,0.75,1,2,0.5,0,0,,0,2,2,2,6,3,1,0,7
+2026-12-03_uc_san_diego_california_baptist,California Baptist,24,"Briggs, Chloe",True,18,2,5,0.4,2,4,0.5,0,0,,0,0,0,0,1,3,1,0,6
+2026-12-03_uc_san_diego_california_baptist,California Baptist,4,"Hess, Reyleigh",False,16,0,5,0,0,4,0,0,0,,0,2,2,1,3,0,0,0,0
+2026-12-03_uc_san_diego_california_baptist,California Baptist,21,"Haw, Paula",False,10,1,2,0.5,0,0,,1,2,0.5,0,2,2,1,1,2,3,1,3
+2026-12-03_uc_san_diego_california_baptist,California Baptist,22,"Klages, Bella",False,10,1,3,0.333,0,1,0,0,0,,1,3,4,0,0,0,0,0,2
+2026-12-03_uc_san_diego_california_baptist,California Baptist,7,"Linder, Ella",False,5,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-12-03_uc_san_diego_california_baptist,California Baptist,3,"Agnew, Josie",False,22,1,8,0.125,1,6,0.167,2,2,1,0,2,2,3,0,4,0,0,5
+2026-12-03_uc_san_diego_california_baptist,California Baptist,1,"McQuiston, Novelle",False,9,1,4,0.25,1,4,0.25,0,0,,0,2,2,0,0,1,0,0,3
+2026-12-03_uc_san_diego_california_baptist,California Baptist,32,"Fuente, Marta De La",False,10,0,1,0,0,1,0,0,0,,0,2,2,2,1,2,0,1,0
+2026-12-03_uc_san_diego_california_baptist,California Baptist,12,"Grieger, Sienna",False,12,0,3,0,0,3,0,0,0,,0,0,0,0,0,0,0,0,0
+2026-12-03_uc_san_diego_california_baptist,California Baptist,TM,TEAM,False,0,0,0,,0,0,,0,0,,5,3,8,0,0,0,0,0,0
+2026-12-03_uc_san_diego_california_baptist,UC San Diego,11,"Condron, Erin",True,32,5,10,0.5,0,1,0,1,2,0.5,4,11,15,0,1,2,2,2,11
+2026-12-03_uc_san_diego_california_baptist,UC San Diego,13,"Feiman, Lev",True,28,6,14,0.429,1,3,0.333,0,1,0,2,9,11,1,5,4,0,2,13
+2026-12-03_uc_san_diego_california_baptist,UC San Diego,22,"Cummins, Alexandra",True,17,1,7,0.143,1,4,0.25,0,0,,0,1,1,2,0,1,0,0,3
+2026-12-03_uc_san_diego_california_baptist,UC San Diego,10,"Maxie, Dymonique",True,30,2,7,0.286,1,1,1,7,8,0.875,1,2,3,1,8,2,2,1,12
+2026-12-03_uc_san_diego_california_baptist,UC San Diego,12,"Smith, Rosa",True,32,4,10,0.4,2,7,0.286,1,2,0.5,1,5,6,1,2,1,0,3,11
+2026-12-03_uc_san_diego_california_baptist,UC San Diego,3,"Jones, Tatum",False,1,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-12-03_uc_san_diego_california_baptist,UC San Diego,0,"Gbemuotor, Jite",False,4,0,1,0,0,0,,0,0,,1,2,3,0,0,0,1,1,0
+2026-12-03_uc_san_diego_california_baptist,UC San Diego,20,"Sin, Sadie",False,29,7,13,0.538,3,8,0.375,2,2,1,2,1,3,2,1,2,0,3,19
+2026-12-03_uc_san_diego_california_baptist,UC San Diego,8,"Mulvanny, Noelle",False,4,0,0,,0,0,,0,0,,0,0,0,0,0,0,1,0,0
+2026-12-03_uc_san_diego_california_baptist,UC San Diego,7,"Cook, Emma",False,4,0,2,0,0,0,,0,0,,0,0,0,0,0,0,0,1,0
+2026-12-03_uc_san_diego_california_baptist,UC San Diego,2,"Fairwell, Michaela",False,19,2,7,0.286,0,2,0,2,2,1,0,3,3,1,1,1,1,0,6
+2026-12-03_uc_san_diego_california_baptist,UC San Diego,TM,TEAM,False,0,0,0,,0,0,,0,0,,1,5,6,0,0,0,0,0,0
+2026-12-03_uc_santa_barbara_csu_bakersfield,CSU Bakersfield,2,"Moore, Mydrea",True,32,7,15,0.467,0,0,,4,4,1,1,1,2,0,2,2,0,1,18
+2026-12-03_uc_santa_barbara_csu_bakersfield,CSU Bakersfield,1,"Moore, Dresha",True,27,4,8,0.5,0,0,,0,0,,1,0,1,5,1,1,0,0,8
+2026-12-03_uc_santa_barbara_csu_bakersfield,CSU Bakersfield,23,"Johnson, Madison",True,32,1,4,0.25,0,1,0,0,0,,0,5,5,0,5,3,0,2,2
+2026-12-03_uc_santa_barbara_csu_bakersfield,CSU Bakersfield,0,"Oliver, Aloni",True,20,1,3,0.333,0,1,0,3,4,0.75,1,2,3,2,1,4,0,1,5
+2026-12-03_uc_santa_barbara_csu_bakersfield,CSU Bakersfield,4,"Ortiz, Nseije",True,18,0,1,0,0,1,0,0,0,,0,1,1,2,1,4,0,0,0
+2026-12-03_uc_santa_barbara_csu_bakersfield,CSU Bakersfield,13,"Johnson, Elizabeth",False,24,1,7,0.143,0,0,,0,0,,3,4,7,2,1,1,0,2,2
+2026-12-03_uc_santa_barbara_csu_bakersfield,CSU Bakersfield,11,"Ahmed, Sofia",False,2,0,1,0,0,0,,0,0,,0,0,0,0,0,1,0,0,0
+2026-12-03_uc_santa_barbara_csu_bakersfield,CSU Bakersfield,5,"Hudson, Hunter",False,4,0,0,,0,0,,0,0,,1,0,1,1,0,2,0,0,0
+2026-12-03_uc_santa_barbara_csu_bakersfield,CSU Bakersfield,22,"Kendrick, DJ",False,2,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-12-03_uc_santa_barbara_csu_bakersfield,CSU Bakersfield,21,"Warren, Malohni",False,25,1,4,0.25,1,4,0.25,0,0,,0,1,1,1,1,0,0,0,3
+2026-12-03_uc_santa_barbara_csu_bakersfield,CSU Bakersfield,3,"Mitchell, Elyse",False,13,1,3,0.333,1,2,0.5,0,0,,0,1,1,0,1,1,0,0,3
+2026-12-03_uc_santa_barbara_csu_bakersfield,CSU Bakersfield,15,"Curry, Faith",False,1,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-12-03_uc_santa_barbara_csu_bakersfield,CSU Bakersfield,TM,TEAM,False,0,0,0,,0,0,,0,0,,2,1,3,0,0,2,0,0,0
+2026-12-03_uc_santa_barbara_csu_bakersfield,UC Santa Barbara,0,"Steiner, Nicole",True,25,2,8,0.25,0,0,,1,1,1,7,5,12,2,2,2,0,0,5
+2026-12-03_uc_santa_barbara_csu_bakersfield,UC Santa Barbara,2,"Borter, Zoe",True,27,4,9,0.444,2,6,0.333,4,4,1,0,1,1,2,2,0,0,0,14
+2026-12-03_uc_santa_barbara_csu_bakersfield,UC Santa Barbara,7,"Flores, Karisma",True,29,5,14,0.357,1,5,0.2,2,2,1,0,4,4,0,1,0,1,4,13
+2026-12-03_uc_santa_barbara_csu_bakersfield,UC Santa Barbara,24,"Zonzon-Huyghe, Naomy",True,13,3,3,1,0,0,,0,1,0,3,0,3,3,0,2,0,0,6
+2026-12-03_uc_santa_barbara_csu_bakersfield,UC Santa Barbara,12,"Naro, Maddie",True,25,4,9,0.444,3,5,0.6,2,2,1,1,2,3,0,2,3,0,2,13
+2026-12-03_uc_santa_barbara_csu_bakersfield,UC Santa Barbara,25,"Lipkin, Charlotte",False,15,0,0,,0,0,,0,0,,0,0,0,1,0,1,0,1,0
+2026-12-03_uc_santa_barbara_csu_bakersfield,UC Santa Barbara,21,"Albanese, Ava",False,1,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0
+2026-12-03_uc_santa_barbara_csu_bakersfield,UC Santa Barbara,10,"Anderson, Olivia",False,14,1,2,0.5,0,0,,0,0,,2,3,5,4,2,3,3,2,2
+2026-12-03_uc_santa_barbara_csu_bakersfield,UC Santa Barbara,11,"Heyn, Sarah",False,8,1,1,1,0,0,,0,0,,0,0,0,0,0,0,0,1,2
+2026-12-03_uc_santa_barbara_csu_bakersfield,UC Santa Barbara,15,"Andersen, Chauncey",False,23,4,5,0.8,3,4,0.75,2,2,1,0,3,3,0,1,1,0,1,13
+2026-12-03_uc_santa_barbara_csu_bakersfield,UC Santa Barbara,32,"Shaw, Zoe",False,20,0,2,0,0,1,0,2,2,1,0,0,0,0,0,1,0,1,2
+2026-12-03_uc_santa_barbara_csu_bakersfield,UC Santa Barbara,TM,TEAM,False,0,0,0,,0,0,,0,0,,0,4,4,0,0,3,0,0,0
+2026-12-03_utah_valley_long_beach_st,Long Beach St.,21,"Berry, Kailyn",True,20,2,5,0.4,0,2,0,2,2,1,0,4,4,3,1,1,0,0,6
+2026-12-03_utah_valley_long_beach_st,Long Beach St.,2,"Akot, Rosie",True,15,1,3,0.333,1,1,1,2,4,0.5,1,7,8,4,0,1,1,0,5
+2026-12-03_utah_valley_long_beach_st,Long Beach St.,23,"Arvai, Noemi",True,24,0,3,0,0,2,0,0,0,,1,0,1,2,0,2,0,1,0
+2026-12-03_utah_valley_long_beach_st,Long Beach St.,10,"Taylor-Smith, Ebony",True,24,0,4,0,0,4,0,0,0,,0,3,3,1,1,4,0,0,0
+2026-12-03_utah_valley_long_beach_st,Long Beach St.,4,"Dias, Ashanti",True,26,2,4,0.5,0,1,0,0,0,,1,3,4,1,2,5,1,0,4
+2026-12-03_utah_valley_long_beach_st,Long Beach St.,3,"Proctor, Fia",False,13,1,3,0.333,0,1,0,1,2,0.5,0,1,1,3,1,1,1,0,3
+2026-12-03_utah_valley_long_beach_st,Long Beach St.,15,"Kujovic, Danijela",False,32,1,7,0.143,0,3,0,3,4,0.75,1,1,2,4,2,1,1,1,5
+2026-12-03_utah_valley_long_beach_st,Long Beach St.,30,"Reyes, Aryanna",False,17,3,5,0.6,3,5,0.6,3,3,1,0,1,1,1,0,3,0,0,12
+2026-12-03_utah_valley_long_beach_st,Long Beach St.,14,"Fernandez, Lucia Chico",False,3,0,0,,0,0,,0,0,,0,1,1,1,0,1,0,0,0
+2026-12-03_utah_valley_long_beach_st,Long Beach St.,12,"Taulani, Malia",False,5,0,2,0,0,1,0,0,0,,0,1,1,1,0,0,0,1,0
+2026-12-03_utah_valley_long_beach_st,Long Beach St.,0,"Furch, Amber",False,21,2,4,0.5,1,2,0.5,3,4,0.75,1,3,4,4,3,10,0,1,8
+2026-12-03_utah_valley_long_beach_st,Long Beach St.,TM,TEAM,False,0,0,0,,0,0,,0,0,,1,0,1,0,0,0,0,0,0
+2026-12-03_utah_valley_long_beach_st,Utah Valley,30,"Gentry, Elizabeth",True,25,5,12,0.417,0,2,0,9,11,0.818,7,3,10,1,1,1,0,0,19
+2026-12-03_utah_valley_long_beach_st,Utah Valley,24,"Johnson, Lauren",True,23,5,12,0.417,2,4,0.5,1,1,1,1,2,3,0,4,0,2,1,13
+2026-12-03_utah_valley_long_beach_st,Utah Valley,2,"Shreeve, Anna",True,20,3,9,0.333,0,2,0,1,2,0.5,5,0,5,3,3,1,0,3,7
+2026-12-03_utah_valley_long_beach_st,Utah Valley,5,"Blackham, Cambree",True,26,1,1,1,1,1,1,2,2,1,0,5,5,3,3,3,1,6,5
+2026-12-03_utah_valley_long_beach_st,Utah Valley,21,"Tanuvasa, Naia",True,23,1,8,0.125,0,4,0,0,0,,1,5,6,3,4,1,0,1,2
+2026-12-03_utah_valley_long_beach_st,Utah Valley,15,"Leeson, Evie",False,6,0,1,0,0,0,,0,0,,0,1,1,2,0,0,0,0,0
+2026-12-03_utah_valley_long_beach_st,Utah Valley,7,"Kitchen, Kendra",False,12,1,2,0.5,0,0,,2,2,1,0,0,0,0,0,0,0,0,4
+2026-12-03_utah_valley_long_beach_st,Utah Valley,20,"Johnson, Gracie",False,11,3,4,0.75,1,1,1,0,0,,1,2,3,3,0,2,0,1,7
+2026-12-03_utah_valley_long_beach_st,Utah Valley,31,"Moultrie, Gabi",False,8,0,4,0,0,3,0,0,0,,0,2,2,0,0,0,0,0,0
+2026-12-03_utah_valley_long_beach_st,Utah Valley,8,"Clark, Tabi",False,17,1,4,0.25,0,2,0,2,2,1,0,4,4,3,1,0,1,1,4
+2026-12-03_utah_valley_long_beach_st,Utah Valley,0,"Stephens, Olivia",False,15,2,4,0.5,1,2,0.5,3,4,0.75,1,0,1,1,2,2,1,0,8
+2026-12-03_utah_valley_long_beach_st,Utah Valley,6,"Stedman, Heather",False,2,0,0,,0,0,,0,0,,0,0,0,1,0,0,0,1,0
+2026-12-03_utah_valley_long_beach_st,Utah Valley,12,"McKenna, Maren",False,12,1,2,0.5,1,2,0.5,5,6,0.833,1,0,1,2,2,0,0,3,8
+2026-12-03_utah_valley_long_beach_st,Utah Valley,TM,TEAM,False,0,0,0,,0,0,,0,0,,0,0,0,0,0,0,0,0,0

@@ -35,7 +35,7 @@ season = json.load(open(SEASON_PATH, encoding="utf-8"))
 ds = B.Dataset(ESPN_DIR, source="espn")
 
 
-def match_roster_to_box(roster_players, pids):
+def match_roster_to_box(roster_players, pids, jerseys=None):
     """roster index -> box pid. Strict name match first, then a looser (nickname /
     compound surname) match only when both sides are still unclaimed and the match is
     unique. Returns (matches, kinds)."""
@@ -54,6 +54,30 @@ def match_roster_to_box(roster_players, pids):
             continue
         hits = {pid for pid, pp in parts.items() if pid not in used
                 and any(nm.relaxed_same_person(sp, pp) for sp in B.name_splits(p["name"]))}
+        if len(hits) == 1:
+            pid = next(iter(hits))
+            matches[i], kinds[i] = pid, "name variant"
+            used.add(pid)
+    # Compound surnames split differently by roster and ESPN ("Lucia Moreno" vs
+    # "Tallon, Lucia Moreno" = Lucia Moreno Tallon): one full name's words are the
+    # leading words of the other. Needs the same jersey and a unique unclaimed hit.
+    def words(name):
+        if "," in name:
+            last, first = name.split(",", 1)
+            name = first + " " + last
+        return [nm.letters(w) for w in name.split() if nm.letters(w)]
+    for i, p in enumerate(roster_players):
+        if i in matches:
+            continue
+        rw, rj = words(p["name"]), str(p.get("jersey", "")).strip()
+        if len(rw) < 2 or not rj:
+            continue
+        hits = set()
+        for pid in pids - used:
+            bw = words(pid)
+            short, long_ = (rw, bw) if len(rw) <= len(bw) else (bw, rw)
+            if len(short) >= 2 and long_[:len(short)] == short and rj in (jerseys or {}).get(pid, set()):
+                hits.add(pid)
         if len(hits) == 1:
             pid = next(iter(hits))
             matches[i], kinds[i] = pid, "name variant"
@@ -89,7 +113,10 @@ for key, cfg in B.TEAMS.items():
 
     # roster (from the zero-filled base) <-> box score players
     roster = json.loads(json.dumps(season["teams"][key]["roster_2026_27"]))
-    matches, kinds = match_roster_to_box(roster["players"], set(pids.values()))
+    jerseys = collections.defaultdict(set)
+    for r in bx_all[bx_all.player != "TEAM"].itertuples():
+        jerseys[pids[r.player]].add(str(r.jersey).strip().removesuffix(".0"))
+    matches, kinds = match_roster_to_box(roster["players"], set(pids.values()), jerseys)
     sm = res["_season_minutes"]
     returning_pid = set()
     for i, p in enumerate(roster["players"]):
