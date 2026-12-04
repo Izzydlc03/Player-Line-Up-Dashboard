@@ -52,6 +52,14 @@ box scores, substitutions), not from per-school sites.
   both final scores and reproduces the team's own box score shots. Quarter splits also
   require the splits to add up to the final score. Skipped games and the reason are listed
   in each team's `data_quality` (shown in the app under "How reliable is this team's data?").
-- TS%, eFG% and USG% for 2026-27 are computed from box scores; ORtg, DRtg and BPM come from a
-  national model and are not available for 2026-27.
+- TS%, eFG% and USG% for 2026-27 are computed from box scores. ORtg, DRtg, BPM and PORPAG are
+  Bart Torvik's 2026-27 ratings (D1 games only), read from `data/bart_2027_player_stats.csv`.
+  Refresh that file in the Player-Overview-Dashboard repo and copy it here before rebuilding:
+
+      python3 ../pod/scripts/fetch_bart_wbb_player_stats.py 2026-27
+      cp ../pod/data/bart_2027_player_stats.csv data/
+      python3 build_season_2026_27.py && python3 build_season_games_2026_27.py
+
+  Players match Bart by name, else by same jersey with a compatible name (listed in the
+  app's data-quality notes). Players who have only faced non-D1 teams have no rating.
 - `python3 tools/compare_sources.py <dirA> <dirB>` cross-checks two scrapes of the same season.

@@ -412,6 +412,11 @@ def process_team(key, cfg, ds, national_rows, only_games=None, debug=None, sampl
     jersey = {pid: g.jersey.mode().iloc[0] for pid, g in box_t.groupby("pid")}
     activity = ["fg_a", "ft_a", "reb", "ast", "stl", "blk", "to", "pf", "pts"]
     played_mask = (box_t["min"].fillna(0) > 0) | (box_t[activity].fillna(0) > 0).any(axis=1)
+    # A player who checked in for a few seconds can have 0 minutes and no stats in the box
+    # score; count the game if the play-by-play names her (exact box spelling, so this only
+    # applies where both files use the same names, as ESPN's do).
+    in_pbp = {(g, t, p) for g, t, p in ds.pbp[["game_id", "team", "player"]].dropna().itertuples(index=False)}
+    played_mask |= pd.Series([(g, T, p) in in_pbp for g, p in zip(box_t.game_id, box_t.player)], index=box_t.index)
     gp = box_t[played_mask].groupby("pid").game_id.nunique().to_dict()
     pts = box_t.groupby("pid").pts.sum().to_dict()
     box_min = box_t.groupby(["game_id", "pid"])["min"].sum().to_dict()

@@ -561,6 +561,9 @@
     if (q.inferred_missing_subs) items.push(q.inferred_missing_subs+' missing substitution(s) inferred from a player recording a play while fewer than five were tracked.');
     if (q.quarters_excluded && q.quarters_excluded.length) items.push('Quarter-by-quarter scoring leaves out '+q.quarters_excluded.length+' game(s) whose play-by-play totals do not add up to the final score: '+q.quarters_excluded.map(esc).join(', ')+'.');
     if (q.unattributed_pct) items.push(q.unattributed_pct+'% of game time could not be assigned to a five-player lineup and is left out.');
+    if (q.bart_rated) items.push('ORtg, DRtg and BPM (Bart Torvik, D1 games only) are available for <b>'+q.bart_rated.players+' of '+q.bart_rated.of+'</b> players'+
+      (q.bart_rated.players < q.bart_rated.of ? '; players who have only faced non-D1 opponents have no rating' : '')+'.' +
+      (q.bart_jersey_matches && q.bart_jersey_matches.length ? ' Matched by jersey number where the names differ: '+q.bart_jersey_matches.map(esc).join(', ')+'.' : ''));
     var html = '<ul><li>'+items.join('</li><li>')+'</li></ul>';
     if (q.excluded.length){
       html += '<b>Left out of lineup stats:</b><ul>' + q.excluded.map(function(e){ return '<li>'+esc(e.game_id)+' — '+esc(e.reason)+(e.scope ? ' (player scoring still counted)' : '')+'</li>'; }).join('') + '</ul>';
@@ -686,7 +689,7 @@
   function renderPlayers(){
     var key = state.team, t = teamData(key), v = PL_VIEWS[state.plView];
     $('#plTitle').textContent = t.name + ' — player stats';
-    $('#plHint').textContent = v.hint + ((state.plView === 'efficiency' && liveSeason()) ? ' For 2026\u201327, TS%, eFG% and USG% are computed from box scores; ORtg, DRtg and BPM come from a national model and are not available yet.' : '');
+    $('#plHint').textContent = v.hint + ((state.plView === 'efficiency' && liveSeason()) ? ' For 2026\u201327, TS%, eFG% and USG% are computed from box scores; ORtg, DRtg and BPM are Bart Torvik\u2019s ratings, which count D1 games only and are noisy this early in the season.' : '');
     $$('#plSeg button').forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-pl') === state.plView); });
 
     var sc = v.cols.filter(function(c){ return c.k === state.plSort.key; })[0];

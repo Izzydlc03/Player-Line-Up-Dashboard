@@ -13,7 +13,10 @@ the scrape stay zero-filled and flagged no_games.
 What is and is not available for 2026-27:
   * TS%, eFG% and USG% are computed from box scores (verified against the national
     2025-26 values: median difference < 1 point). ORtg, DRtg, BPM and PORPAG come from
-    the national model and are not published for 2026-27, so they stay empty.
+    Bart Torvik's 2026-27 player ratings (data/bart_2027_player_stats.csv, written by the
+    Player-Overview-Dashboard's scripts/fetch_bart_wbb_player_stats.py). Bart rates D1
+    games only; players are matched strictly by name, else by same jersey + compatible
+    name when unique. Unmatched players keep empty ratings.
   * Exhibitions are not in the ESPN game list, so they are not counted.
 """
 import collections
@@ -33,6 +36,57 @@ SEASON_PATH = os.path.join(HERE, "data", "season_2026-27.json")
 D = json.load(open(os.path.join(HERE, "data", "dashboard_data.json"), encoding="utf-8"))
 season = json.load(open(SEASON_PATH, encoding="utf-8"))
 ds = B.Dataset(ESPN_DIR, source="espn")
+BART_PATH = os.path.join(HERE, "data", "bart_2027_player_stats.csv")
+BART = pd.read_csv(BART_PATH, dtype={"num": str}) if os.path.exists(BART_PATH) else None
+
+
+def full_name_words(name):
+    """'Tallon, Lucia Moreno' -> ['LUCIA', 'MORENO', 'TALLON']; 'Lucia Moreno' -> ['LUCIA', 'MORENO']."""
+    if "," in name:
+        last, first = name.split(",", 1)
+        name = first + " " + last
+    return [nm.letters(w) for w in name.split() if nm.letters(w)]
+
+
+def leading_words_match(a, b):
+    """Compound surnames split differently: one full name's words (2+) are the other's leading words."""
+    wa, wb = full_name_words(a), full_name_words(b)
+    short, long_ = (wa, wb) if len(wa) <= len(wb) else (wb, wa)
+    return len(short) >= 2 and long_[:len(short)] == short
+
+
+def bart_ratings(cfg, box_t, jerseys, quality):
+    """pid -> Bart row for this team. Same rule as build_lineup_data.match_national: a box
+    player maps to a row only if exactly one row fits (nm.same_person over every split of
+    the Bart name) and no other player claims that row. Players still unmatched may then
+    match on the same jersey with a compatible name (nm.relaxed_same_person), again only
+    when exactly one unclaimed row fits."""
+    if BART is None:
+        return {}
+    rows = list(BART[BART.team == cfg["national"]].itertuples())
+    if not rows:
+        return {}
+    pids = sorted(set(box_t.pid))
+    hits = {pid: [r for r in rows if any(nm.same_person(nm.parse(pid), sp) for sp in B.name_splits(r.name))]
+            for pid in pids}
+    claims = collections.Counter(str(h[0].id) for h in hits.values() if len(h) == 1)
+    out = {pid: h[0] for pid, h in hits.items() if len(h) == 1 and claims[str(h[0].id)] == 1}
+    for pid, h in hits.items():
+        if len(h) > 1 or (len(h) == 1 and claims[str(h[0].id)] > 1):
+            quality.setdefault("bart_ambiguous", []).append(B.display_name(pid))
+    used = {str(r.id) for r in out.values()}
+    for pid in pids:
+        if pid in out or pid in quality.get("bart_ambiguous", []):
+            continue
+        js = jerseys.get(pid, set())
+        cand = [r for r in rows if str(r.id) not in used and str(r.num) in js
+                and (any(nm.relaxed_same_person(nm.parse(pid), sp) for sp in B.name_splits(r.name))
+                     or leading_words_match(pid, r.name))]
+        if len(cand) == 1:
+            out[pid] = cand[0]
+            used.add(str(cand[0].id))
+            quality.setdefault("bart_jersey_matches", []).append(f"{B.display_name(pid)} = {cand[0].name} (#{cand[0].num})")
+    return out
 
 
 def match_roster_to_box(roster_players, pids, jerseys=None):
@@ -132,15 +186,29 @@ for key, cfg in B.TEAMS.items():
         if v["gp"] and pid not in set(matches.values()):
             review.append(f"{key}: box player '{pid}' ({v['gp']} gp, {v['min']:.0f} min) has no roster match")
 
-    # player table: attach class/position and box-derived advanced numbers
+    # Bart Torvik 2026-27 ratings (D1 games only)
+    box_t = bx_all[bx_all.player != "TEAM"].copy()
+    box_t["pid"] = box_t.player.map(pids)
+    dq = res["data_quality"]
+    bart = bart_ratings(cfg, box_t, jerseys, dq)
+
+    def fnum(v):
+        return None if v is None or pd.isna(v) else round(float(v), 3)
+
+    # player table: attach class/position, box-derived TS/eFG/USG and Bart ratings
     pid_by_name = {B.display_name(pid): pid for pid in sm}
     roster_by_pid = {matches[i]: roster["players"][i] for i in matches}
     for rp in res["roster_players"]:
         pid = pid_by_name.get(rp["name"])
         rr = roster_by_pid.get(pid, {})
         a = adv.get(pid, {})
+        br = bart.get(pid)
         rp["adv"] = {"cls": rr.get("cls", ""), "pos": rr.get("pos", ""), "ts": a.get("ts"), "efg": a.get("efg"), "usg": a.get("usg"),
-                     "bpm": None, "adjoe": None, "drtg": None, "porpag": None, "box_derived": True}
+                     "bpm": fnum(br.bpm) if br is not None else None, "adjoe": fnum(br.adjoe) if br is not None else None,
+                     "drtg": fnum(br.drtg) if br is not None else None, "porpag": fnum(br.porpag) if br is not None else None,
+                     "bart_d1_gp": int(br.gp) if br is not None and not pd.isna(br.gp) else None, "box_derived": True}
+        if br is not None and not pd.isna(br.ppg) and abs(float(br.ppg) - rp["ppg"]) > 0.15:
+            dq.setdefault("bart_ppg_mismatches", []).append({"player": rp["name"], "ours": rp["ppg"], "bart": round(float(br.ppg), 2)})
         if rr.get("jersey"):
             rp["jersey"] = rr["jersey"]
 
@@ -152,6 +220,8 @@ for key, cfg in B.TEAMS.items():
         l["new_names"] = sorted(B.display_name(p) for p in l["player_ids"] if p not in returning_pid)
         l.pop("departed_names", None)
 
+    dq["bart_rated"] = {"players": sum(1 for rp in res["roster_players"] if rp["adv"]["bpm"] is not None),
+                        "of": len(res["roster_players"])}
     team = season["teams"][key]
     team.update({k: res[k] for k in ("kpis", "team_quarters", "roster_players", "lineups", "lineup_total_minutes_considered",
                                      "team_avg_per40", "data_quality")})
@@ -176,7 +246,7 @@ season["meta"].update({
     "no_games_yet": not loaded, "built": date.today().isoformat(), "source": "ESPN (espn_scraper.py)",
     "games_loaded": int(len(ds.idx)), "games_through": max(all_dates) if all_dates else None,
     "teams_with_games": loaded,
-    "notes": "Exhibitions are not counted. TS%, eFG% and USG% are computed from box scores; ORtg, DRtg and BPM are not available for 2026-27.",
+    "notes": "Exhibitions are not counted. TS%, eFG% and USG% are computed from box scores; ORtg, DRtg, BPM and PORPAG are Bart Torvik's 2026-27 ratings, which count D1 games only.",
 })
 with open(SEASON_PATH, "w", encoding="utf-8") as f:
     json.dump(season, f, ensure_ascii=False, separators=(",", ":"))
