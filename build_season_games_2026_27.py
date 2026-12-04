@@ -91,7 +91,7 @@ def game_list(T):
         if T not in (g.home_team, g.away_team):
             continue
         home = g.home_team == T
-        out.append({"date": g.date, "opp": g.away_team if home else g.home_team,
+        out.append({"id": g.game_id, "date": g.date, "opp": g.away_team if home else g.home_team,
                     "loc": "N" if g.home_away_neutral == "neutral" else ("H" if home else "A"),
                     "pf": int(g.home_score if home else g.away_score), "pa": int(g.away_score if home else g.home_score),
                     "conf": bool(g.is_conference_game)})

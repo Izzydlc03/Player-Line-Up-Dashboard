@@ -1028,13 +1028,18 @@
     $('#progInsight').style.display = '';
     var m = gs.map(function(g){ return g.pf-g.pa; });
     var roll = m.map(function(_,i){ var s = m.slice(Math.max(0,i-4), i+1); return s.reduce(function(a,b){ return a+b; },0)/s.length; });
-    var W=720, H=250, pl=34, pr=8, pt=12, pb=24;
+    var exById = {};
+    if (state.season === '2026-27') ((teamData(key).data_quality || {}).excluded || []).forEach(function(e){ exById[e.game_id] = e; });
+    var exOf = function(g){ return g.id ? exById[g.id] : null; };
+    var hasEx = gs.some(exOf);
+    var W=720, H=250, pl=34, pr=8, pt=hasEx ? 30 : 12, pb=24;
     var maxAbs = Math.ceil((Math.max.apply(null, m.map(Math.abs).concat(roll.map(Math.abs))) + 1) / 10) * 10;
     var n = gs.length, bw = (W-pl-pr)/n, y0 = pt + (H-pt-pb)/2, scale = (H-pt-pb)/2/maxAbs;
     var bars = gs.map(function(g,i){
       var v = m[i], h = Math.abs(v)*scale, x = pl + i*bw + bw*0.18;
       var y = v>=0 ? y0-h : y0;
-      return '<rect class="gbar" x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" width="'+(bw*0.64).toFixed(1)+'" height="'+Math.max(h,1).toFixed(1)+'" rx="2" '+
+      var star = exOf(g) ? '<text x="'+(pl+i*bw+bw/2).toFixed(1)+'" y="26" text-anchor="middle" font-size="24" font-weight="700" fill="var(--chart-axis)">*</text>' : '';
+      return star + '<rect class="gbar" x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" width="'+(bw*0.64).toFixed(1)+'" height="'+Math.max(h,1).toFixed(1)+'" rx="2" '+
         'fill="'+(v>=0?'var(--good)':'var(--critical)')+'" opacity=".78" data-i="'+i+'"></rect>';
     }).join('');
     var line = roll.map(function(v,i){ return (i?'L':'M')+(pl+i*bw+bw/2).toFixed(1)+','+(y0-v*scale).toFixed(1); }).join(' ');
@@ -1054,7 +1059,8 @@
     $$('.gbar', $('#progChart')).forEach(function(b){
       b.addEventListener('mousemove', function(e){
         var g = gs[+b.getAttribute('data-i')];
-        showTip(e.clientX, e.clientY, '<b>'+(g.pf>g.pa?'W':'L')+' '+g.pf+'–'+g.pa+'</b> '+(g.loc==='H'?'vs':g.loc==='A'?'at':'vs (neutral)')+' '+esc(g.opp)+' · '+g.date);
+        showTip(e.clientX, e.clientY, '<b>'+(g.pf>g.pa?'W':'L')+' '+g.pf+'–'+g.pa+'</b> '+(g.loc==='H'?'vs':g.loc==='A'?'at':'vs (neutral)')+' '+esc(g.opp)+' · '+g.date+
+          (exOf(g) ? '<br>* Left out of lineup stats: '+esc(plainExclusion(exOf(g)))+'.' : ''));
       });
       b.addEventListener('mouseleave', hideTip);
     });
@@ -1077,8 +1083,26 @@
       splitRow('Conference', pick(function(g){ return g.conf; })) + splitRow('Non-conference', pick(function(g){ return !g.conf; })) +
       splitRow('Last 5', gs.slice(-5)) + splitRow('Last 10', gs.slice(-10)) +
       splitRow('Decided by 5 or less', pick(function(g){ return Math.abs(g.pf-g.pa)<=5; }));
-    $('#progNote').textContent = gs.length < total
-      ? 'This team’s schedule is only partly in the scraped data ('+gs.length+' of '+total+' games), so these numbers cover those games only.' : '';
+    var notes = gs.filter(exOf).map(function(g){
+      return '* '+(g.loc==='H'?'vs':g.loc==='A'?'at':'vs')+' '+esc(g.opp)+' ('+fmtShortDate(g.date)+'): left out of lineup stats because '+esc(plainExclusion(exOf(g)))+
+        '. The result still counts in the record and the splits above.';
+    });
+    if (gs.length < total) notes.unshift('This team’s schedule is only partly in the scraped data ('+gs.length+' of '+total+' games), so these numbers cover those games only.');
+    $('#progNote').innerHTML = notes.join('<br>');
+  }
+  function fmtShortDate(d){
+    return ['','Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+d.slice(5,7)]+' '+(+d.slice(8,10));
+  }
+  // Plain-English version of a data_quality.excluded reason from the build scripts.
+  function plainExclusion(e){
+    var r = String(e.reason || '');
+    if (/differ from the box score/.test(r)) return 'its play-by-play shot counts don’t match the box score';
+    if (/^no play-by-play/.test(r)) return 'ESPN has no play-by-play for it';
+    if (/no scores in play-by-play/.test(r)) return 'its play-by-play has no scores';
+    if (/final score does not match/.test(r)) return 'its play-by-play final score doesn’t match the official score';
+    if (/unmatched names/.test(r)) return 'some play-by-play names couldn’t be matched to the box score';
+    if (/starters/.test(r)) return 'the starting five couldn’t be identified';
+    return r || 'its play-by-play didn’t check out against the box score';
   }
 
   /* ---- Matchup / scouting view ---- */
